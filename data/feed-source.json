@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-11-28T15:00:12.326Z",
+  "updatedAt": "2026-11-28T23:16:40.106Z",
   "language": "Telugu",
   "news": [
+    {
+      "id": "https://www.123telugu.com/mnews/hit-4-update-revealed-by-sailesh-kolanu-prp.html",
+      "title": "HIT 4 update revealed by Sailesh Kolanu",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు HIT 4 update revealed by Sailesh Kolanu...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/hit-4-update-revealed-by-sailesh-kolanu-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/01/Sailesh-Kolanu.webp",
+      "publishedAt": "2026-11-28T19:31:59.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/nani-we-are-coming-to-sell-you-love-with-alias-rukmini-prp.html",
+      "title": "Nani: We are coming to sell you love with Alias Rukmini",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Nani: We are coming to sell you love with...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/nani-we-are-coming-to-sell-you-love-with-alias-rukmini-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Nani-1.webp",
+      "publishedAt": "2026-11-28T18:30:42.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/445113/this-is-why-sai-pallavi-is-different",
+      "title": "This Is Why, Sai Pallavi Is Different!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/445113/this-is-why-sai-pallavi-is-different",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/sai-pallavi-negativity.jpg",
+      "publishedAt": "2026-11-28T18:15:07.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/445108/nani-holds-the-clapboard-nithiin-holds-the-umbrella",
+      "title": "Nani Holds The Clapboard, Nithiin Holds The Umbrella!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/445108/nani-holds-the-clapboard-nithiin-holds-the-umbrella",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/nani-nithiin-.jpg",
+      "publishedAt": "2026-11-28T18:08:58.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/445079/pawans-big-success-after-13-years-but-he-should-speed-up-now",
+      "title": "Pawan’s Big Success After 13 Years, But He Should Speed Up Now!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/445079/pawans-big-success-after-13-years-but-he-should-speed-up-now",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/pavan-sadhineni-.jpg",
+      "publishedAt": "2026-11-28T17:38:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/bunny-vas-clears-the-air-says-idupu-kayitham-is-not-a-serious-film-avd.html",
+      "title": "Bunny Vas clears the air says Idupu Kayitham is not a serious film",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Bunny Vas clears the air says Idupu...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/bunny-vas-clears-the-air-says-idupu-kayitham-is-not-a-serious-film-avd.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/07/Idupu-Kayitham.webp",
+      "publishedAt": "2026-11-28T17:30:15.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/445089/karthik-dandus-three-year-wait-is-riding-on-vrushakarma",
+      "title": "Karthik Dandu's Three-Year Wait Bets Big on Vrushakarma",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/445089/karthik-dandus-three-year-wait-is-riding-on-vrushakarma",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/karthik-vrushakarma.jpg",
+      "publishedAt": "2026-11-28T16:23:12.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/445063/boyapati-shivers-at-youngsters-tall-statements",
+      "title": "Boyapati Shivers at Youngsters’ Tall Statements",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/445063/boyapati-shivers-at-youngsters-tall-statements",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2025/12/boyapati-akhanda-2-.jpg",
+      "publishedAt": "2026-11-28T15:07:55.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
     {
       "id": "https://www.cinejosh.com/news/1/131612/interesting-update-on-legacy.html",
       "title": "Interesting update on Legacy",
@@ -102,6 +190,17 @@
       "category": "Telugu Cinema"
     },
     {
+      "id": "https://www.cinejosh.com/news/1/131608/idupu-kayitham-ullipoola-song-gives-energetic-treat.html",
+      "title": "Idupu Kayitham: Ullipoola song gives energetic treat",
+      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Ullipoola song from Idupu Kayitham out Idupu Kayitham: Ullipoola song gives energetic treat By Rambabu Updated at: 2026-11-28...",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/131608/idupu-kayitham-ullipoola-song-gives-energetic-treat.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/idupu-kayitham-ullipoola-song-gives-energetic-treat-1795869342657-1795869342892.jpg",
+      "publishedAt": "2026-11-28T12:35:53.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
       "id": "https://www.gulte.com/movienews/445020/bhogi-clears-route-for-aots-second-weekend-run",
       "title": "Bhogi Clears Route For AOT's Second Weekend Run!",
       "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
@@ -157,50 +256,6 @@
       "category": "Telugu Cinema"
     },
     {
-      "id": "https://www.gulte.com/movienews/444988/chay-and-karthik-set-the-bar-sky-high-for-vrushakarma",
-      "title": "Chay and Karthik Set the Bar Sky High for Vrushakarma",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/444988/chay-and-karthik-set-the-bar-sky-high-for-vrushakarma",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/naga-Chaitanya-karthik-dandu.jpg",
-      "publishedAt": "2026-11-28T09:09:51.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/444967/director-brings-editor-to-set-daily-a-blessing-for-producers",
-      "title": "Director Brings Editor to Set Daily, a Blessing for Producers!",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/444967/director-brings-editor-to-set-daily-a-blessing-for-producers",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/dandoora-director-alias-Rukmini.jpg",
-      "publishedAt": "2026-11-28T07:15:02.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/444945/ullipoola-from-idupu-kayitham-another-chartbuster-song",
-      "title": "Ullipoola from Idupu Kayitham: Another Chartbuster Song",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/444945/ullipoola-from-idupu-kayitham-another-chartbuster-song",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/Idupu-Kayitham.jpg",
-      "publishedAt": "2026-11-28T06:37:08.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/444924/vishwambhara-to-take-fauzi-date-fauzi-to-take-varanasi-date",
-      "title": "Vishwambhara To Take Fauzi Date & Fauzi To Take Varanasi Date?",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/444924/vishwambhara-to-take-fauzi-date-fauzi-to-take-varanasi-date",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/vishwambhara-fauzi-varanasi.jpg",
-      "publishedAt": "2026-11-28T05:09:44.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
       "id": "https://www.cinejosh.com/news/1/131603/anil-ravipudi-comingup-with-film-on-ramayana.html",
       "title": "Anil Ravipudi comingup with film on Ramayana",
       "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Will Hit Machine create Mythological Sensation Anil Ravipudi comingup with film on Ramayana By Rambabu Updated at: 2026-11-28...",
@@ -219,28 +274,6 @@
       "url": "https://www.telugu360.com/varanasi-update-loading/",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/08/Varanasi-2.jpg",
       "publishedAt": "2026-11-28T04:34:05.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/alias-rukmini-reason-behind-selecting-the-bollywood-heroine-revealed-prp.html",
-      "title": "Alias Rukmini: Reason behind selecting the Bollywood heroine revealed",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Alias Rukmini: Reason behind selecting the...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/alias-rukmini-reason-behind-selecting-the-bollywood-heroine-revealed-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Alias-Rukmini-3.webp",
-      "publishedAt": "2026-11-28T04:30:14.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/444891/after-sridevi-jaya-prada-jaya-sudha-its-satvika-veeravalli",
-      "title": "After Sridevi, Jaya Prada & Jaya Sudha It's Satvika Veeravalli",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/444891/after-sridevi-jaya-prada-jaya-sudha-its-satvika-veeravalli",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/Rajamouli-satvika-.jpg",
-      "publishedAt": "2026-11-28T03:40:23.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -298,62 +331,9 @@
       "publishedAt": "2026-11-27T20:31:46.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/summer-holidays-ott-release-telugu-family-drama-locks-streaming-date-prp.html",
-      "title": "Summer Holidays OTT release: Telugu family drama locks streaming date",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Summer Holidays OTT release: Telugu family...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/summer-holidays-ott-release-telugu-family-drama-locks-streaming-date-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/summer.jpg",
-      "publishedAt": "2026-11-27T19:30:06.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/star-heroine-gains-12-kilos-for-her-new-film-prp.html",
-      "title": "Star heroine gains 12 kilos for her new film",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Star heroine gains 12 kilos for her new...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/star-heroine-gains-12-kilos-for-her-new-film-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/eetha.webp",
-      "publishedAt": "2026-11-27T17:31:15.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/buzz-gv-prakash-to-score-music-for-balakrishna-koratala-siva-film-avd.html",
-      "title": "Buzz: GV Prakash to score music for Balakrishna-Koratala Siva film?",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Buzz: GV Prakash to score music for Balakrishna-Koratala Siva...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/buzz-gv-prakash-to-score-music-for-balakrishna-koratala-siva-film-avd.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/balakrishna.webp",
-      "publishedAt": "2026-11-27T16:30:07.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
     }
   ],
   "trailers": [
-    {
-      "id": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/moonwalk-trailer-prabhudevas-babootty-finds-himself-in-a-comic-mess-ar-rahmans-acting-debut-as-an-angry-director-promises-fun/articleshow/136239374.cms",
-      "title": "'Moonwalk' trailer: Prabhudeva's Babootty finds himself in a comic mess; AR Rahman's acting debut as an angry director promises fun",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/moonwalk-trailer-prabhudevas-babootty-finds-himself-in-a-comic-mess-ar-rahmans-acting-debut-as-an-angry-director-promises-fun/articleshow/136239374.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136239379,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-trailer-the-naga-chaitanya-starrer-amd-karthik-varma-dandu-directorial-set-to-take-the-audience-into-mysterious-world-of-ancient-secrets-and-supernatural-mysteries/articleshow/136179926.cms",
-      "title": "‘Vrushakarma’ trailer: The Naga Chaitanya starrer amd Karthik Varma Dandu directorial set to take the audience into mysterious world of ancient secrets and supernatural mysteries",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-trailer-the-naga-chaitanya-starrer-amd-karthik-varma-dandu-directorial-set-to-take-the-audience-into-mysterious-world-of-ancient-secrets-and-supernatural-mysteries/articleshow/136179926.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136180304,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "language": "Telugu"
-    },
     {
       "id": "https://timesofindia.indiatimes.com/videos/entertainment/english/avengers-doomsday-official-trailer/videoshow/136157171.cms",
       "title": "Avengers: Doomsday - Official Trailer",
@@ -445,6 +425,26 @@
       "language": "Telugu"
     },
     {
+      "id": "https://timesofindia.indiatimes.com/videos/entertainment/english/dune-part-three-official-trailer/videoshow/135252424.cms",
+      "title": "Dune: Part Three - Official Trailer",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/videos/entertainment/english/dune-part-three-official-trailer/videoshow/135252424.cms",
+      "img": "https://static.toiimg.com/thumb/msid-135252424,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "youtubeId": "",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "language": "Telugu"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/pratap-official-trailer/videoshow/135211475.cms",
+      "title": "Pratap - Official Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/pratap-official-trailer/videoshow/135211475.cms",
+      "img": "https://static.toiimg.com/thumb/msid-135211475,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "youtubeId": "",
+      "publishedAt": "2026-10-26T00:00:00.000Z",
+      "language": "Telugu"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/ettrailerfeatured.cms",
       "title": "Latest trailers entertainment Videos | Times of India",
       "source": "ETimes Telugu",
@@ -460,12 +460,12 @@
       "t": "Bhogi",
       "l": "Telugu",
       "releaseDate": "2026-11-27",
-      "rating": "1.63/5",
+      "rating": "1.83/5",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/Bhogi-Review.jpeg",
       "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
       "u": "https://www.greatandhra.com/movies/reviews/#site-content-contain",
       "aggregator": {
-        "average": 1.63,
+        "average": 1.83,
         "sources": [
           {
             "source": "GreatAndhra",
@@ -481,9 +481,9 @@
           },
           {
             "source": "M9.news",
-            "rating": 1,
-            "ratingText": "1/5",
-            "url": "https://www.m9.news/reviews/bhogi-2026-telugu-movie-review-rating/"
+            "rating": null,
+            "ratingText": "Not available",
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -571,7 +571,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/om-operation-mole-2026-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -615,7 +615,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/aakasamlo-oka-tara-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -703,7 +703,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/ene-repeat-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -835,7 +835,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/itllu-arjuna-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1055,7 +1055,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/scene-2026-telugu-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1099,7 +1099,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/summer-holidays-2026-telugu-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1187,7 +1187,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/ramayana-part-1-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1275,7 +1275,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/cult-2026-telugu-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1296,12 +1296,12 @@
       "t": "Aadarsha Kutumbam",
       "l": "Telugu",
       "releaseDate": "2026-10-30",
-      "rating": "2.63/5",
+      "rating": "2.67/5",
       "img": "https://www-greatandhra-com.imagibyte.sortdcdn.net/wp-content/uploads/2026/09/adarshakutumbam1.jpg",
       "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
       "u": "https://www.greatandhra.com/movies/reviews/aadarsha-kutumbam-review-crime-drama-works-in-parts/",
       "aggregator": {
-        "average": 2.63,
+        "average": 2.67,
         "sources": [
           {
             "source": "GreatAndhra",
@@ -1317,9 +1317,9 @@
           },
           {
             "source": "M9.news",
-            "rating": 2.5,
-            "ratingText": "2.5/5",
-            "url": "https://www.m9.news/reviews/aadarsha-kutumbam-ak-47-movie-review/"
+            "rating": null,
+            "ratingText": "Not available",
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1495,7 +1495,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/418-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1539,7 +1539,7 @@
             "source": "M9.news",
             "rating": null,
             "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/garividi-lakshmi-movie-review-rating/"
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1604,12 +1604,12 @@
       "t": "Ranabaali",
       "l": "Telugu",
       "releaseDate": "2026-10-16",
-      "rating": "2.13/5",
+      "rating": "2.25/5",
       "img": "https://www-greatandhra-com.imagibyte.sortdcdn.net/wp-content/uploads/2026/08/ranabaali1.jpg",
       "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
       "u": "https://www.greatandhra.com/movies/reviews/ranabaali-review-sincere-but-too-slow-and-tedious/",
       "aggregator": {
-        "average": 2.13,
+        "average": 2.25,
         "sources": [
           {
             "source": "GreatAndhra",
@@ -1625,9 +1625,9 @@
           },
           {
             "source": "M9.news",
-            "rating": 2,
-            "ratingText": "2/5",
-            "url": "https://www.m9.news/reviews/ranabaali-movie-review-rating/"
+            "rating": null,
+            "ratingText": "Not available",
+            "url": ""
           },
           {
             "source": "Telugu360",
@@ -1848,94 +1848,6 @@
             "rating": null,
             "ratingText": "Not available",
             "url": ""
-          },
-          {
-            "source": "Telugu360",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "123telugu",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          }
-        ]
-      }
-    },
-    {
-      "t": "Donga Naa Koduku",
-      "l": "Telugu",
-      "releaseDate": null,
-      "rating": "Not available",
-      "img": "",
-      "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
-      "u": "https://www.m9.news/reviews/donga-naa-koduku-movie-review-rating/",
-      "aggregator": {
-        "average": null,
-        "sources": [
-          {
-            "source": "GreatAndhra",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "Gulte",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "M9.news",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/donga-naa-koduku-movie-review-rating/"
-          },
-          {
-            "source": "Telugu360",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "123telugu",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          }
-        ]
-      }
-    },
-    {
-      "t": "G.O.A.T",
-      "l": "Telugu",
-      "releaseDate": null,
-      "rating": "Not available",
-      "img": "",
-      "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
-      "u": "https://www.m9.news/reviews/goat-2026-telugu-movie-review-rating/",
-      "aggregator": {
-        "average": null,
-        "sources": [
-          {
-            "source": "GreatAndhra",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "Gulte",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": ""
-          },
-          {
-            "source": "M9.news",
-            "rating": null,
-            "ratingText": "Not available",
-            "url": "https://www.m9.news/reviews/goat-2026-telugu-movie-review-rating/"
           },
           {
             "source": "Telugu360",
