@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:17:46.472Z",
+  "updatedAt": "2026-11-29T05:17:18.778Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "sun-nxt",
       "name": "Sun NXT",
-      "status": "ok"
+      "status": "stale"
     },
     {
       "id": "etv-win",
@@ -55,8 +55,125 @@
   ],
   "movies": [
     {
-      "id": "sailesh-kolanu-shares-fresh-updates-on-hit-4",
-      "title": "Sailesh Kolanu Shares Fresh Updates on HIT 4",
+      "id": "goat",
+      "title": "GOAT",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/GOAT-Movie.webp",
+      "language": "Telugu",
+      "buzzScore": 35,
+      "status": "STEADY",
+      "sourceSignals": {
+        "news": 0,
+        "reviews": 2,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "a-special-meeting-mahesh-babu-interacts-with-telangana-cm-revanth-reddy",
+      "title": "A Special Meeting: Mahesh Babu Interacts with Telangana CM Revanth Reddy",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/MAHESH-3.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "nani-expresses-strong-confidence-in-nithiin-s-upcoming-film-alias-rukmini",
+      "title": "Nani Expresses Strong Confidence in Nithiin's Upcoming Film Alias Rukmini",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/11/aliasrukmini-nov2926.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "suriya-s-project-locks-streaming-date-in-latest-ott-update",
+      "title": "Suriya's Project Locks Streaming Date in Latest OTT Update",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Scene-1-1.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "nani-sets-the-stage-but-alias-rukmini-faces-the-pressure-to-deliver",
+      "title": "Nani Sets the Stage, But Alias Rukmini Faces the Pressure to Deliver",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/nani-s-viral-promise-now-alias-rukmini-must-deliver-1795922898311-1795922899010.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "fresh-updates-emerge-regarding-karthi-s-involvement-in-hit-4",
+      "title": "Fresh Updates Emerge Regarding Karthi's Involvement in HIT 4",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/11/HIT-4.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "ar-rahman-reveals-he-was-unpaid-for-eight-months-during-kun-faya-kun",
+      "title": "AR Rahman Reveals He Was Unpaid for Eight Months During Kun Faya Kun",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/ranbir-Kapoor-ar-rahman-.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "reports-indicate-bhogi-may-not-be-the-right-fit-for-sharwanand",
+      "title": "Reports Indicate Bhogi May Not Be the Right Fit for Sharwanand",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/bhogi-sharwa.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "hanuman-ansh-makes-its-ott-debut-on-netflix-in-multiple-languages",
+      "title": "Hanuman Ansh Makes Its OTT Debut on Netflix in Multiple Languages",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/hanuman-ansh.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "director-sailesh-kolanu-drops-new-details-about-hit-4",
+      "title": "Director Sailesh Kolanu Drops New Details About HIT 4",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/01/Sailesh-Kolanu.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -68,8 +185,8 @@
       }
     },
     {
-      "id": "nani-opens-up-about-alias-rukmini-and-selling-love-to-audiences",
-      "title": "Nani Opens Up About Alias Rukmini and Selling Love to Audiences",
+      "id": "nani-shares-excitement-for-alias-rukmini-with-a-message-of-love",
+      "title": "Nani Shares Excitement For Alias Rukmini With A Message Of Love",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Nani-1.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -82,7 +199,7 @@
     },
     {
       "id": "what-sets-sai-pallavi-apart-in-the-film-industry",
-      "title": "What Sets Sai Pallavi Apart in the Film Industry",
+      "title": "What Sets Sai Pallavi Apart In The Film Industry",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/sai-pallavi-negativity.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -94,8 +211,8 @@
       }
     },
     {
-      "id": "nani-and-nithiin-share-a-friendly-moment-on-set",
-      "title": "Nani and Nithiin Share a Friendly Moment on Set",
+      "id": "behind-the-scenes-camaraderie-nani-and-nithiin-team-up-on-set",
+      "title": "Behind The Scenes Camaraderie: Nani And Nithiin Team Up On Set",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/nani-nithiin-.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -107,8 +224,8 @@
       }
     },
     {
-      "id": "pawan-kalyan-celebrates-major-milestone-after-13-years-amid-calls-for-speed",
-      "title": "Pawan Kalyan Celebrates Major Milestone After 13 Years Amid Calls for Speed",
+      "id": "pawan-kalyan-achieves-significant-milestone-after-13-years",
+      "title": "Pawan Kalyan Achieves Significant Milestone After 13 Years",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/pavan-sadhineni-.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -120,8 +237,8 @@
       }
     },
     {
-      "id": "bunny-vas-clarifies-nature-of-idupu-kayitham-assures-it-is-not-a-serious-film",
-      "title": "Bunny Vas Clarifies Nature of 'Idupu Kayitham', Assures It Is Not a Serious Film",
+      "id": "bunny-vas-clarifies-that-idupu-kayitham-lacks-serious-tone",
+      "title": "Bunny Vas Clarifies That Idupu Kayitham Lacks Serious Tone",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/07/Idupu-Kayitham.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -133,8 +250,8 @@
       }
     },
     {
-      "id": "karthik-dandu-puts-three-year-wait-behind-for-vrushakarma-bet",
-      "title": "Karthik Dandu Puts Three-Year Wait Behind for 'Vrushakarma' Bet",
+      "id": "karthik-dandu-invests-three-years-into-upcoming-project-vrushakarma",
+      "title": "Karthik Dandu Invests Three Years Into Upcoming Project Vrushakarma",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/karthik-vrushakarma.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -146,8 +263,8 @@
       }
     },
     {
-      "id": "boyapati-shivers-at-youngsters-tall-statements-a-closer-look-at-industry-dynamics",
-      "title": "Boyapati Shivers at Youngsters’ Tall Statements: A Closer Look at Industry Dynamics",
+      "id": "boyapati-shivers-at-youngsters-tall-statements",
+      "title": "Boyapati Shivers at Youngsters’ Tall Statements",
       "img": "https://cdn.gulte.com/wp-content/uploads/2025/12/boyapati-akhanda-2-.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -159,8 +276,8 @@
       }
     },
     {
-      "id": "vishwak-sen-s-legacy-reaches-new-production-milestone",
-      "title": "Vishwak Sen’s Legacy Reaches New Production Milestone",
+      "id": "fresh-updates-emerge-regarding-vishwak-sen-s-legacy",
+      "title": "Fresh Updates Emerge Regarding Vishwak Sen's Legacy",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/interesting-update-on-legacy-1795876398098-1795876398283.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -172,8 +289,8 @@
       }
     },
     {
-      "id": "vishwak-sen-wraps-up-shooting-for-political-drama-legacy",
-      "title": "Vishwak Sen Wraps Up Shooting for Political Drama Legacy",
+      "id": "vishwak-sen-wraps-production-on-political-drama-legacy",
+      "title": "Vishwak Sen Wraps Production on Political Drama Legacy",
       "img": "https://telugucinema.com/wp-content/uploads/2026/11/legacy-nov2826.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -185,21 +302,8 @@
       }
     },
     {
-      "id": "naga-chaitanya-calls-vrushakarma-his-dream-large-scale-project",
-      "title": "Naga Chaitanya Calls Vrushakarma His Dream Large-Scale Project",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/11/nagachaitanya-meenakshi-nov2826.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "ramayana-surpasses-baahubali-2-s-worldwide-lifetime-earnings",
-      "title": "Ramayana Surpasses Baahubali 2's Worldwide Lifetime Earnings",
+      "id": "box-office-milestone-ramayana-surpasses-baahubali-2-lifetime-earnings",
+      "title": "Box Office Milestone: Ramayana Surpasses Baahubali 2 Lifetime Earnings",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/10/Ramayana-songs.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -211,21 +315,8 @@
       }
     },
     {
-      "id": "rashmika-mandanna-reveals-niro-first-spark-with-a-striking-glimpse",
-      "title": "Rashmika Mandanna reveals NIRO First Spark with a striking glimpse",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/11/NIRO.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "ratnavelu-boards-ram-charan-and-sukumar-s-rc17",
-      "title": "Ratnavelu boards Ram Charan and Sukumar's RC17",
+      "id": "cinematographer-ratnavelu-joins-ram-charan-and-sukumar-for-rc17",
+      "title": "Cinematographer Ratnavelu Joins Ram Charan and Sukumar for RC17",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/rc17-.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -237,21 +328,8 @@
       }
     },
     {
-      "id": "niro-first-spark-delivers-a-stunning-look-at-love-and-madness",
-      "title": "NIRO First Spark delivers a stunning look at love and madness",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/JGdB3UwLhDs_sd.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "naga-chaitanya-fulfills-large-scale-cinematic-ambitions-with-vrushakarma",
-      "title": "Naga Chaitanya fulfills large-scale cinematic ambitions with Vrushakarma",
+      "id": "naga-chaitanya-shares-excitement-over-large-scale-spectacle-vrushakarma",
+      "title": "Naga Chaitanya Shares Excitement Over Large-Scale Spectacle Vrushakarma",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Naga-Chaithanya.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -263,8 +341,8 @@
       }
     },
     {
-      "id": "vishwak-sen-wraps-up-production-on-political-action-drama-legacy",
-      "title": "Vishwak Sen Wraps Up Production on Political Action Drama 'Legacy'",
+      "id": "vishwak-sen-starrer-legacy-wraps-production-and-locks-february-2027-release",
+      "title": "Vishwak Sen Starrer 'LEGACY' Wraps Production and Locks February 2027 Release",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/11/Vishwak-Sen-legacy-movie.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -277,86 +355,8 @@
     },
     {
       "id": "ullipoola-song-from-idupu-kayitham-delivers-an-energetic-treat",
-      "title": "Ullipoola Song From 'Idupu Kayitham' Delivers an Energetic Treat",
+      "title": "Ullipoola Song from Idupu Kayitham Delivers an Energetic Treat",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/idupu-kayitham-ullipoola-song-gives-energetic-treat-1795869342657-1795869342892.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "bhogi-clears-path-for-aot-during-its-second-weekend-box-office-run",
-      "title": "Bhogi Clears Path for 'AOT' During Its Second Weekend Box Office Run",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/aakasam-Lo-oka-tara-second-weekend.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "fresh-update-unveiled-for-megastar-chiranjeevi-s-kaaka",
-      "title": "Fresh Update Unveiled for Megastar Chiranjeevi's 'Kaaka'",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/kaaka.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "vishwak-sen-wraps-up-legacy-shoot-ahead-of-february-release",
-      "title": "Vishwak Sen Wraps Up 'Legacy' Shoot Ahead of February Release",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Legacy-1.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "akhil-s-lenin-gears-up-for-japan-release-as-south-indian-cinema-expands-overseas",
-      "title": "Akhil's 'Lenin' Gears Up for Japan Release as South Indian Cinema Expands Overseas",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/11/Akhil-Akkinenis-Lenin-release-in-japan.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "industry-buzz-surrounds-release-date-planning-for-vishwambhara",
-      "title": "Industry Buzz Surrounds Release Date Planning for 'Vishwambhara'",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2025/08/vishwambhara.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "anil-ravipudi-prepares-to-direct-a-film-based-on-the-ramayana",
-      "title": "Anil Ravipudi Prepares to Direct a Film Based on the Ramayana",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/anil-ravipudi-comingup-with-film-on-ramayana-1795842450013-1795842450637.jpg",
       "language": "Telugu",
       "buzzScore": 27,
       "status": "COOLING",
@@ -370,79 +370,79 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-11-28T23:17:16.095Z",
-      "lastAttemptedAt": "2026-11-28T23:17:16.095Z",
+      "updatedAt": "2026-11-29T05:16:44.934Z",
+      "lastAttemptedAt": "2026-11-29T05:16:44.934Z",
       "items": [
         {
           "title": "Watch Ranabaali | Netflix",
           "url": "https://www.netflix.com/title/81900289",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
           "languages": "Telugu"
         },
         {
           "title": "Watch Vishwanath & Sons | Netflix",
           "url": "https://www.netflix.com/title/82034837",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
           "languages": "Telugu"
         },
         {
           "title": "Watch Daayra | Netflix",
           "url": "https://www.netflix.com/title/82083479",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQIIdKfv8otDKxWrxUQqcHESPmed53jWbDkg6FES4cxTtlJOmjQG4Nrj1K3tKRQypl1TVFwgL0AGys2g51BjcK3liB_Q_REwU9Q.jpg?r=9ec",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQIIdKfv8otDKxWrxUQqcHESPmed53jWbDkg6FES4cxTtlJOmjQG4Nrj1K3tKRQypl1TVFwgL0AGys2g51BjcK3liB_Q_REwU9Q.jpg?r=9ec",
           "languages": "Telugu"
         },
         {
           "title": "Watch Baththa | Netflix",
           "url": "https://www.netflix.com/title/83064751",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcxH8w2-qDx9AvZR4iM4pQP4cpIu_pDV-IaIwTbDG2x41zFAUcXs5mvE-YgkaUD4__gDh6XDmilO0nWFtGNwzWNLhS_qEhVEjcAg.jpg?r=e7e",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcxH8w2-qDx9AvZR4iM4pQP4cpIu_pDV-IaIwTbDG2x41zFAUcXs5mvE-YgkaUD4__gDh6XDmilO0nWFtGNwzWNLhS_qEhVEjcAg.jpg?r=e7e",
           "languages": "Telugu"
         },
         {
           "title": "Watch Haiku | Netflix",
           "url": "https://www.netflix.com/title/82714669",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABab_Mr3yXZTu8Gylu1_UlEWd2favfuVpUYl37YJHNxvBCZHik76vNeglc8ueHcvHnlg_qlOuPRotXd_eU8QcIWomSppVy2lwHEmV.jpg?r=153",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Irumudi | Netflix",
-          "url": "https://www.netflix.com/title/83001420",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABab_Mr3yXZTu8Gylu1_UlEWd2favfuVpUYl37YJHNxvBCZHik76vNeglc8ueHcvHnlg_qlOuPRotXd_eU8QcIWomSppVy2lwHEmV.jpg?r=153",
           "languages": "Telugu"
         },
         {
           "title": "Watch The Paradise | Netflix",
           "url": "https://www.netflix.com/title/82134615",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Irumudi | Netflix",
+          "url": "https://www.netflix.com/title/83001420",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
           "languages": "Telugu"
         },
         {
           "title": "Watch Gajab Raat | Netflix Official Site",
           "url": "https://www.netflix.com/title/81987289",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-UIPrUbMBjkk2KH_ykJkDZbSb5w0i-e5wH_NdEAvrL42qwWaIzLBz0nY9aZ8xMoyoD_xAt2TWJ_EslOe91iFh1Apx8oRRBV5KS.jpg?r=1b3",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Modha Rathri | Netflix",
-          "url": "https://www.netflix.com/title/82811466",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaybAF6e1i362T1v-lvnVlRaum3W0VMaeRj-8Rya5faYK-0DjiFksUwW2VaSMa3KuG-4afmZr5ruVUZB1axgqC4wH3KYLpLZJvWt.jpg?r=efd",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-UIPrUbMBjkk2KH_ykJkDZbSb5w0i-e5wH_NdEAvrL42qwWaIzLBz0nY9aZ8xMoyoD_xAt2TWJ_EslOe91iFh1Apx8oRRBV5KS.jpg?r=1b3",
           "languages": "Telugu"
         },
         {
           "title": "Watch Dhamaal 4 | Netflix",
           "url": "https://www.netflix.com/title/81950460",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSY-XTugQdQc6cb5fId4GmXUQqGSHJxj4AKL0stTUVycalFS6sW1Q9-jHhgwvoIKQXiLabz0b1XtkxtmEgCSx3ujGBPMk8PwcnYz.jpg?r=045",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSY-XTugQdQc6cb5fId4GmXUQqGSHJxj4AKL0stTUVycalFS6sW1Q9-jHhgwvoIKQXiLabz0b1XtkxtmEgCSx3ujGBPMk8PwcnYz.jpg?r=045",
           "languages": "Telugu"
         },
         {
-          "title": "Watch Dhurandhar | Netflix",
-          "url": "https://www.netflix.com/title/82156122",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQSpyGF5vVvn0CHkaK29kxqUmAZb2nEIYs1uezqtwSnNp7qg7ykmnN0_tt6cr6GY0oXMwEvTJsiTmv3s0Eu5Zom9I-PJI_o8nXvE.jpg?r=db9",
+          "title": "Watch Modha Rathri | Netflix",
+          "url": "https://www.netflix.com/title/82811466",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaybAF6e1i362T1v-lvnVlRaum3W0VMaeRj-8Rya5faYK-0DjiFksUwW2VaSMa3KuG-4afmZr5ruVUZB1axgqC4wH3KYLpLZJvWt.jpg?r=efd",
           "languages": "Telugu"
         },
         {
           "title": "Watch Raid 2 | Netflix",
           "url": "https://www.netflix.com/title/81760050",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdJC3ODRBRgALu0OIuFzfaYrQJpOoAq8ifv2LHPvAzlnIybZxYVlvtJ_sPJWDcPN3dig1wgrRviGASOy-eRwKCB1c4_-jCIaPATl.jpg?r=c39",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdJC3ODRBRgALu0OIuFzfaYrQJpOoAq8ifv2LHPvAzlnIybZxYVlvtJ_sPJWDcPN3dig1wgrRviGASOy-eRwKCB1c4_-jCIaPATl.jpg?r=c39",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Dhurandhar | Netflix",
+          "url": "https://www.netflix.com/title/82156122",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQSpyGF5vVvn0CHkaK29kxqUmAZb2nEIYs1uezqtwSnNp7qg7ykmnN0_tt6cr6GY0oXMwEvTJsiTmv3s0Eu5Zom9I-PJI_o8nXvE.jpg?r=db9",
           "languages": "Telugu"
         }
       ]
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-10-23T16:23:59.251Z",
-      "lastAttemptedAt": "2026-11-28T23:17:31.064Z",
+      "lastAttemptedAt": "2026-11-29T05:17:00.789Z",
       "items": [
         {
           "title": "Rocky Balboa: The Ultimate Director's Cut",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-11-28T23:17:32.041Z",
+      "lastAttemptedAt": "2026-11-29T05:17:02.207Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-11-28T23:17:32.140Z",
+      "lastAttemptedAt": "2026-11-29T05:17:02.346Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-11-28T23:17:41.873Z",
-      "lastAttemptedAt": "2026-11-28T23:17:41.873Z",
+      "updatedAt": "2026-11-29T05:17:12.325Z",
+      "lastAttemptedAt": "2026-11-29T05:17:12.325Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -514,9 +514,9 @@
       ]
     },
     "sun-nxt": {
-      "status": "ok",
+      "status": "stale",
       "updatedAt": "2026-11-28T23:17:42.850Z",
-      "lastAttemptedAt": "2026-11-28T23:17:42.850Z",
+      "lastAttemptedAt": "2026-11-29T05:17:14.325Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -524,19 +524,20 @@
           "img": "https://www.sunnxt.com/images/Icons/Login.svg",
           "languages": "Telugu"
         }
-      ]
+      ],
+      "note": "Fresh extraction failed or returned no validated titles; the last successful dataset was preserved."
     },
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-11-28T23:17:43.625Z",
+      "lastAttemptedAt": "2026-11-29T05:17:15.709Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-11-28T23:17:46.470Z",
-      "lastAttemptedAt": "2026-11-28T23:17:46.470Z",
+      "updatedAt": "2026-11-29T05:17:18.777Z",
+      "lastAttemptedAt": "2026-11-29T05:17:18.777Z",
       "items": [
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
