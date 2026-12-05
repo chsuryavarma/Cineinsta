@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cineinsta.com/</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/news</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/buzz</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/box-office-battle.html</loc>
@@ -39,7 +39,19 @@
     <loc>https://www.cineinsta.com/disclaimer.html</loc>
   </url>
   <url>
+    <loc>https://www.cineinsta.com/reviews/vrushakarma</loc>
+    <lastmod>2026-12-04T00:00:00.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://www.cineinsta.com/reviews/alias-rukmini</loc>
+    <lastmod>2026-12-04T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/reviews/maatrubhumi</loc>
+    <lastmod>2026-12-04T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/reviews/srimathi</loc>
     <lastmod>2026-12-04T00:00:00.000Z</lastmod>
   </url>
   <url>
@@ -123,18 +135,6 @@
     <lastmod>2026-10-30T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/reviews/the-traitors-telugu-episodes-7-9-shravya-s-shocking-twist-ashika-s-exit-and-innocents-struggle</loc>
-    <lastmod>2026-10-30T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/keerthy-suresh-s-akka-telugu-dubbed-series-on-netflix</loc>
-    <lastmod>2026-10-30T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/varam-episodes-3and4-telugu-web-series-on-jiohotstar</loc>
-    <lastmod>2026-10-30T00:00:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.cineinsta.com/reviews/418</loc>
     <lastmod>2026-10-23T00:00:00.000Z</lastmod>
   </url>
@@ -155,28 +155,16 @@
     <lastmod>2026-10-15T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/reviews/comrade-kalyan</loc>
-    <lastmod>2026-10-09T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/sigma</loc>
-    <lastmod>2026-10-02T00:00:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.cineinsta.com/reviews/mookuthi-amman-2-maha-sakthi</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/donga-naa-koduku</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/g-o-a-t</loc>
-    <lastmod>2026-12-03T19:19:02.029Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/trailers/latest-trailers-entertainment-videos-times-of-india</loc>
-    <lastmod>2026-12-04T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers/wife-and-dog-official-trailer</loc>
@@ -221,5 +209,9 @@
   <url>
     <loc>https://www.cineinsta.com/trailers/jumanji-open-world-official-trailer</loc>
     <lastmod>2026-10-28T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/trailers/latest-trailers-entertainment-videos-times-of-india</loc>
+    <lastmod>2026-12-05T15:09:36.145Z</lastmod>
   </url>
 </urlset>
