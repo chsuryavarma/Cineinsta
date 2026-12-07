@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:56:27.300Z",
+  "updatedAt": "2026-12-07T08:49:37.778Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-07T05:55:45.809Z",
-      "lastAttemptedAt": "2026-12-07T05:55:45.809Z",
+      "updatedAt": "2026-12-07T08:48:54.858Z",
+      "lastAttemptedAt": "2026-12-07T08:48:54.858Z",
       "items": [
         {
           "title": "Watch Scene | Netflix",
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-10-23T16:23:59.251Z",
-      "lastAttemptedAt": "2026-12-07T05:56:00.933Z",
+      "lastAttemptedAt": "2026-12-07T08:49:09.208Z",
       "items": [
         {
           "title": "Rocky Balboa: The Ultimate Director's Cut",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-07T05:56:02.085Z",
+      "lastAttemptedAt": "2026-12-07T08:49:10.454Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-07T05:56:02.482Z",
+      "lastAttemptedAt": "2026-12-07T08:49:10.677Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-07T05:56:11.777Z",
-      "lastAttemptedAt": "2026-12-07T05:56:11.777Z",
+      "updatedAt": "2026-12-07T08:49:20.760Z",
+      "lastAttemptedAt": "2026-12-07T08:49:20.760Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-06T05:31:23.562Z",
-      "lastAttemptedAt": "2026-12-07T05:56:13.769Z",
+      "lastAttemptedAt": "2026-12-07T08:49:22.665Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-07T05:56:14.910Z",
+      "lastAttemptedAt": "2026-12-07T08:49:24.040Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-07T05:56:27.298Z",
-      "lastAttemptedAt": "2026-12-07T05:56:27.298Z",
+      "updatedAt": "2026-12-07T08:49:37.776Z",
+      "lastAttemptedAt": "2026-12-07T08:49:37.776Z",
       "items": [
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
