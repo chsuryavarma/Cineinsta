@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:17:56.949Z",
+  "updatedAt": "2026-12-09T11:53:41.961Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-09T09:17:15.042Z",
-      "lastAttemptedAt": "2026-12-09T09:17:15.042Z",
+      "updatedAt": "2026-12-09T11:52:57.136Z",
+      "lastAttemptedAt": "2026-12-09T11:52:57.136Z",
       "items": [
         {
           "title": "Watch Scene | Netflix",
@@ -428,12 +428,6 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Daayra | Netflix",
-          "url": "https://www.netflix.com/title/82083479",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQIIdKfv8otDKxWrxUQqcHESPmed53jWbDkg6FES4cxTtlJOmjQG4Nrj1K3tKRQypl1TVFwgL0AGys2g51BjcK3liB_Q_REwU9Q.jpg?r=9ec",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Kara | Netflix",
           "url": "https://www.netflix.com/title/82057588",
           "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUYeV2ZjdhCkhqATUEH3NFazkfEmKKTYnfviF8rH6EllTW-Fxol22l7cYa4yLNJKWfSOkq_3LC8tYr22SqRASF7k_vHcvdw3Tqyh.jpg?r=8ae",
@@ -444,13 +438,19 @@
           "url": "https://www.netflix.com/title/83001420",
           "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
           "languages": "Telugu"
+        },
+        {
+          "title": "Watch Daayra | Netflix",
+          "url": "https://www.netflix.com/title/82083479",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQIIdKfv8otDKxWrxUQqcHESPmed53jWbDkg6FES4cxTtlJOmjQG4Nrj1K3tKRQypl1TVFwgL0AGys2g51BjcK3liB_Q_REwU9Q.jpg?r=9ec",
+          "languages": "Telugu"
         }
       ]
     },
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-10-23T16:23:59.251Z",
-      "lastAttemptedAt": "2026-12-09T09:17:30.846Z",
+      "lastAttemptedAt": "2026-12-09T11:53:12.426Z",
       "items": [
         {
           "title": "Rocky Balboa: The Ultimate Director's Cut",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-09T09:17:32.349Z",
+      "lastAttemptedAt": "2026-12-09T11:53:13.627Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-09T09:17:32.549Z",
+      "lastAttemptedAt": "2026-12-09T11:53:13.987Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-09T09:17:43.637Z",
-      "lastAttemptedAt": "2026-12-09T09:17:43.637Z",
+      "updatedAt": "2026-12-09T11:53:24.100Z",
+      "lastAttemptedAt": "2026-12-09T11:53:24.100Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-08T18:58:21.934Z",
-      "lastAttemptedAt": "2026-12-09T09:17:45.466Z",
+      "lastAttemptedAt": "2026-12-09T11:53:26.168Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-09T09:17:46.458Z",
+      "lastAttemptedAt": "2026-12-09T11:53:27.095Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-09T09:17:56.946Z",
-      "lastAttemptedAt": "2026-12-09T09:17:56.946Z",
+      "updatedAt": "2026-12-09T11:53:41.958Z",
+      "lastAttemptedAt": "2026-12-09T11:53:41.958Z",
       "items": [
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
