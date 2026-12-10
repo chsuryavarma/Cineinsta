@@ -1,15 +1,246 @@
 {
-  "updatedAt": "2026-12-09T09:16:30.780Z",
+  "updatedAt": "2026-12-10T02:16:41.584Z",
   "language": "Telugu",
   "news": [
     {
-      "id": "https://www.gulte.com/movienews/447117/kaaka-busy-clarifying-but-where-are-the-updates",
-      "title": "Kaaka Busy Clarifying, But Where Are the Updates?",
+      "id": "https://www.gulte.com/movienews/447292/aliaas-rukmini-the-show-stealers",
+      "title": "Aliaas Rukmini: The Show Stealers!",
       "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
       "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447117/kaaka-busy-clarifying-but-where-are-the-updates",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/11/kaaka-look-.jpg",
-      "publishedAt": "2026-12-09T09:01:38.000Z",
+      "url": "https://www.gulte.com/movienews/447292/aliaas-rukmini-the-show-stealers",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/alias-rukmini-Rabecca-.jpg",
+      "publishedAt": "2026-12-10T01:41:32.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/ott-alert-gothic-thriller-bouma-now-streaming-in-telugu-hk.html",
+      "title": "OTT Alert: Gothic Thriller Bouma Now Streaming in Telugu",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు OTT Alert: Gothic Thriller Bouma Now...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/ott-alert-gothic-thriller-bouma-now-streaming-in-telugu-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/bouma-.jpg",
+      "publishedAt": "2026-12-10T01:30:06.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/featured/447287/untimely-media-presence-putting-filmmakers-in-spot",
+      "title": "Untimely Media Presence Putting Filmmakers In Spot!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/featured/447287/untimely-media-presence-putting-filmmakers-in-spot",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/media-celeb-.jpg",
+      "publishedAt": "2026-12-10T01:29:08.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/big-shock-not-a-single-tollywood-movie-on-imdbs-2026-top-10-list-hk.html",
+      "title": "Big Shock: Not a Single Tollywood Movie on IMDb’s 2026 Top 10 List",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Big Shock: Not a Single Tollywood Movie on...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/big-shock-not-a-single-tollywood-movie-on-imdbs-2026-top-10-list-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-7-1.webp",
+      "publishedAt": "2026-12-09T17:31:06.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447283/sharwa-seriously-needs-to-rethink-his-films-ott-strategy",
+      "title": "Sharwa Seriously Needs To Rethink His Films' OTT Strategy?",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447283/sharwa-seriously-needs-to-rethink-his-films-ott-strategy",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/06/sharwa-speech-.jpg",
+      "publishedAt": "2026-12-09T17:23:24.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447237/forget-%e2%82%b9100-crore-batha-is-a-profitable-hit-vijay-sethupathi",
+      "title": "Forget ₹100 Crore, Batha Is a Profitable Hit: Vijay Sethupathi",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447237/forget-%e2%82%b9100-crore-batha-is-a-profitable-hit-vijay-sethupathi",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/10/baththa.jpg",
+      "publishedAt": "2026-12-09T17:04:57.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://telugucinema.com/news/ram-charan-says-he-has-no-interest-in-entering-politics",
+      "title": "Ram Charan says he has no interest in entering politics",
+      "summary": "--> --> Ram Charan says he has no interest in entering politics - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie Reviews...",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/ram-charan-says-he-has-no-interest-in-entering-politics",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/11/ramcharanrc17prep-nov2026.jpg",
+      "publishedAt": "2026-12-09T16:38:27.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447229/rayavalasa-gains-momentum-ahead-of-release",
+      "title": "Rayavalasa Gains Momentum Ahead Of Release!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447229/rayavalasa-gains-momentum-ahead-of-release",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Rayavalasa.jpeg",
+      "publishedAt": "2026-12-09T15:32:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://telugucinema.com/news/rashmika-mandanna-sets-social-media-ablaze-after-mclaren-post",
+      "title": "Rashmika Mandanna sets social media ablaze after McLaren post",
+      "summary": "--> --> Rashmika Mandanna sets social media ablaze after McLaren post - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie...",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/rashmika-mandanna-sets-social-media-ablaze-after-mclaren-post",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/rashmikamandanna-abudhabi-dec926.jpg",
+      "publishedAt": "2026-12-09T15:26:55.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447211/dhanushs-paata-chiranjeevis-aata-in-kaaka",
+      "title": "Dhanush’s Paata, Chiranjeevi’s Aata In Kaaka!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447211/dhanushs-paata-chiranjeevis-aata-in-kaaka",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/chiranjeevi-dhanush-.jpg",
+      "publishedAt": "2026-12-09T14:51:01.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.telugu360.com/did-nani-sign-one-more-film/",
+      "title": "Did Nani sign one more Film?",
+      "summary": "- Telugu360 Skip to main content --> --> &times; Home Politics Movie News Movie Reviews Videos Galleries Home Politics Movie News Movie Reviews Videos Galleries తెలుగు TE Search for: Switch to: తెలుగు Home > Movie News Did Nani sign one more...",
+      "source": "Telugu360",
+      "url": "https://www.telugu360.com/did-nani-sign-one-more-film/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/11/Nani.jpg",
+      "publishedAt": "2026-12-09T13:39:57.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/suriyas-scene-misses-a-big-netflix-record-by-just-1-lakh-views-ott-hk.html",
+      "title": "Suriya’s Scene Misses a Big Netflix Record by Just 1 Lakh Views",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Suriya’s Scene Misses a Big Netflix Record...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/suriyas-scene-misses-a-big-netflix-record-by-just-1-lakh-views-ott-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-2.webp",
+      "publishedAt": "2026-12-09T13:39:30.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/dada-gopichand-malineni-breaks-this-formula-for-balakrishnas-film-prp.html",
+      "title": "Dada: Gopichand Malineni breaks this formula for Balakrishna's film",
+      "summary": "Dada: Gopichand Malineni breaks this formula for Balakrishna’s film Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/dada-gopichand-malineni-breaks-this-formula-for-balakrishnas-film-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Dada.webp",
+      "publishedAt": "2026-12-09T12:30:07.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447187/ramayana-success-not-helping-ranbir-kapoor",
+      "title": "Ramayana Success Not Helping Ranbir Kapoor?",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447187/ramayana-success-not-helping-ranbir-kapoor",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/09/Ranbir-love-and-war.jpg",
+      "publishedAt": "2026-12-09T12:25:02.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.telugu360.com/sharwanands-bhogi-ott-release-in-two-weeks/",
+      "title": "Sharwanand's Bhogi: OTT Release in Two Weeks",
+      "summary": "- Telugu360 Skip to main content --> --> &times; Home Politics Movie News Movie Reviews Videos Galleries Home Politics Movie News Movie Reviews Videos Galleries తెలుగు TE Search for: Switch to: తెలుగు Home > Editor's...",
+      "source": "Telugu360",
+      "url": "https://www.telugu360.com/sharwanands-bhogi-ott-release-in-two-weeks/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/10/Sharwanand-in-Bhogi.jpg",
+      "publishedAt": "2026-12-09T12:05:36.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/131849/ram-charan-ss-rajamouli-reunion-after-rc17.html",
+      "title": "Ram Charan–SS Rajamouli Reunion After RC17",
+      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; An Explosive Reunion On Cards Ram Charan–SS Rajamouli Reunion After RC17 By Rambabu Updated at: 2026-12-09 11:36:19 AM IST Global...",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/131849/ram-charan-ss-rajamouli-reunion-after-rc17.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/ram-charan-ss-rajamouli-reunion-after-rc17-1796816173728-1796816174598.jpg",
+      "publishedAt": "2026-12-09T11:36:19.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/kaaka-dhanush-lends-his-voice-to-the-first-single-from-megastar-chiranjeevis-film-prp.html",
+      "title": "Kaaka: Dhanush lends his voice to the first single from Megastar Chiranjeevi's film",
+      "summary": "Kaaka: Dhanush lends his voice to the first single from Megastar Chiranjeevi’s film Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/kaaka-dhanush-lends-his-voice-to-the-first-single-from-megastar-chiranjeevis-film-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Kaaka.webp",
+      "publishedAt": "2026-12-09T11:25:34.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447200/sukumar-doing-it-for-the-first-time",
+      "title": "Sukumar Doing It For The First Time",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447200/sukumar-doing-it-for-the-first-time",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2022/12/sukumar-2.jpg",
+      "publishedAt": "2026-12-09T11:20:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/447145/aot-heroine-quits-x-for-negativity",
+      "title": "AOT Heroine Quits X For Negativity?",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/447145/aot-heroine-quits-x-for-negativity",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/satvika-veeravalli-.webp",
+      "publishedAt": "2026-12-09T10:54:35.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/sharwanands-bhogi-to-arrive-on-ott-just-two-weeks-after-theatrical-release-prp.html",
+      "title": "Sharwanand's Bhogi to arrive on OTT just two weeks after theatrical release",
+      "summary": "Sharwanand’s Bhogi to arrive on OTT just two weeks after theatrical release Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/sharwanands-bhogi-to-arrive-on-ott-just-two-weeks-after-theatrical-release-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Bhogi-Movie-.webp",
+      "publishedAt": "2026-12-09T10:30:07.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/131845/avengers-doomsday-creates-box-office-history.html",
+      "title": "Avengers Doomsday Creates Box Office History",
+      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Avengers Doomsday Historic Advance Booking Avengers Doomsday Creates Box Office History By Rambabu Updated at: 2026-12-09 09:46:44...",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/131845/avengers-doomsday-creates-box-office-history.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/avengers-doomsday-creates-box-office-history-1796809596522-1796809601201.jpg",
+      "publishedAt": "2026-12-09T09:46:44.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/niharika-konidelas-pocket-rockkets-locks-new-release-date-hk.html",
+      "title": "Niharika Konidela’s Pocket Rockkets Locks New Release Date",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Niharika Konidela’s Pocket Rockkets Locks...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/niharika-konidelas-pocket-rockkets-locks-new-release-date-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/pocketrocets.webp",
+      "publishedAt": "2026-12-09T09:30:25.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -36,17 +267,6 @@
       "category": "Telugu Cinema"
     },
     {
-      "id": "https://www.gulte.com/movienews/447146/proud-of-chay-for-picking-different-subjects-like-vrushakarma-nag",
-      "title": "Proud Of Chay For Picking Different Subjects Like Vrushakarma: Nag",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447146/proud-of-chay-for-picking-different-subjects-like-vrushakarma-nag",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-14.25.15.jpeg",
-      "publishedAt": "2026-12-09T07:11:00.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
       "id": "https://www.123telugu.com/mnews/mythri-ravis-vague-answer-sparks-online-clash-between-prabhas-and-jr-ntr-fans-hk.html",
       "title": "Mythri Ravi’s Vague Answer Sparks Online Clash Between Prabhas and Jr NTR Fans",
       "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Mythri Ravi’s Vague Answer Sparks Online...",
@@ -65,39 +285,6 @@
       "url": "https://telugucinema.com/news/nagarjunas-king100-eyes-february-2027-release",
       "img": "https://telugucinema.com/wp-content/uploads/2026/08/king100glimpse-aug2926.jpg",
       "publishedAt": "2026-12-09T06:33:01.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/447097/sj-suryah-takes-responsibility-after-car-accident",
-      "title": "SJ Suryah Takes Responsibility After Car Accident",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447097/sj-suryah-takes-responsibility-after-car-accident",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/car-accident-.jpeg",
-      "publishedAt": "2026-12-09T06:10:02.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/447074/all-eyes-on-naga-durga",
-      "title": "All Eyes On Naga Durga!",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447074/all-eyes-on-naga-durga",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/naga-Durga-.jpg",
-      "publishedAt": "2026-12-09T05:55:00.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/447109/niharika-joins-sankranti-race",
-      "title": "Niharika Joins Sankranti Race!",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447109/niharika-joins-sankranti-race",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Pocket-Rockkets-scaled.jpeg",
-      "publishedAt": "2026-12-09T05:39:00.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -124,28 +311,6 @@
       "category": "Telugu Cinema"
     },
     {
-      "id": "https://www.cinejosh.com/news/1/131837/dada-pic-from-shooting-spot-excites.html",
-      "title": "Dada pic from shooting spot excites",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Dada pic goes viral Dada pic from shooting spot excites By Rambabu Updated at: 2026-12-09 04:45:52 AM IST Dada pic from shooting spot...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/131837/dada-pic-from-shooting-spot-excites.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/dada-pic-from-shooting-spot-excites-1796791547508-1796791547875.jpg",
-      "publishedAt": "2026-12-09T04:45:52.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/dnk-ott-date-locked-moulis-film-to-stream-on-netflix-in-five-languages-hk.html",
-      "title": "DNK OTT Date Locked: Mouli’s Film to Stream on Netflix in Five Languages",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు DNK OTT Date Locked: Mouli’s Film to Stream...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/dnk-ott-date-locked-moulis-film-to-stream-on-netflix-in-five-languages-hk.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/dnk-.jpg",
-      "publishedAt": "2026-12-09T04:30:13.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
       "id": "https://telugucinema.com/news/mythri-movie-makersravi-shankar-lands-in-trouble-over-loose-comments",
       "title": "Mythri Movie Makers’ Ravi Shankar lands in trouble over ‘loose comments’",
       "summary": "--> --> Mythri Movie Makers’ Ravi Shankar lands in trouble over ‘loose comments’ - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home...",
@@ -166,190 +331,45 @@
       "publishedAt": "2026-12-09T02:30:03.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://indiaglitz.com/ram-charan-wants-to-reunite-with-ss-rajamouli-after-sukumars-film",
-      "title": "Ram Charan Wants to Reunite With SS Rajamouli After Sukumar’s Film",
-      "summary": "| IndiaGlitz Home Bollywood Tamil Telugu Malayalam Kannada हिन्दी தமிழ் తెలుగు മലയാളം ಕನ್ನಡ Download App Menu Home Movie News Headlines Actress Reviews Previews Trailers Home Movie News Headlines Actress Reviews...",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/ram-charan-wants-to-reunite-with-ss-rajamouli-after-sukumars-film",
-      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2026/12/ram-charan-wants-to-work-wi.jpg",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/director-admits-that-second-half-of-his-recent-film-is-confusing-prp.html",
-      "title": "Director admits that second half of his recent film is confusing",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Director admits that second half of his...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/director-admits-that-second-half-of-his-recent-film-is-confusing-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Mysskin.webp",
-      "publishedAt": "2026-12-08T20:31:02.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/pic-talk-balakrishna-gopichand-malineni-and-sekhar-master-on-dadas-shooting-location-prp.html",
-      "title": "Pic Talk: Balakrishna, Gopichand Malineni, and Sekhar Master on Dada's shooting location",
-      "summary": "Pic Talk: Balakrishna, Gopichand Malineni, and Sekhar Master on Dada’s shooting location Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/pic-talk-balakrishna-gopichand-malineni-and-sekhar-master-on-dadas-shooting-location-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/NBK.webp",
-      "publishedAt": "2026-12-08T19:06:47.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/prahaar-ott-release-critically-acclaimed-courtroom-drama-locks-streaming-date-prp.html",
-      "title": "Prahaar OTT release: Critically acclaimed courtroom drama locks streaming date",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Prahaar OTT release: Critically acclaimed...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/prahaar-ott-release-critically-acclaimed-courtroom-drama-locks-streaming-date-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Prahaar.webp",
-      "publishedAt": "2026-12-08T18:52:29.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/447045/was-alcohols-december-release-date-a-prank",
-      "title": "Was Alcohol's December Release Date A Prank?",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/447045/was-alcohols-december-release-date-a-prank",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/allari-naresh-alcohol-.jpg",
-      "publishedAt": "2026-12-08T16:52:33.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://telugucinema.com/news/janhvi-kapoors-bollywood-film-grabs-varanasis-vacated-april-date",
-      "title": "Janhvi Kapoor’s Bollywood film grabs Varanasi’s vacated April date",
-      "summary": "--> --> Janhvi Kapoor’s Bollywood film grabs Varanasi’s vacated April date - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News...",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/janhvi-kapoors-bollywood-film-grabs-varanasis-vacated-april-date",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/07/janhvikapoor-july926.jpg",
-      "publishedAt": "2026-12-08T16:05:34.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://telugucinema.com/news/chiranjeevis-bharat-ratna-buzz-recognition-or-another-troll-game",
-      "title": "Chiranjeevi’s Bharat Ratna buzz: Recognition or another troll game?",
-      "summary": "--> --> Chiranjeevi’s Bharat Ratna buzz: Recognition or another troll game?",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/chiranjeevis-bharat-ratna-buzz-recognition-or-another-troll-game",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/12/chiranjeevi-bharatratnabuzz-dec826.jpg",
-      "publishedAt": "2026-12-08T16:00:30.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/kaaka-first-single-update-kona-venkat-shares-a-good-news-prp.html",
-      "title": "Kaaka first single update: Kona Venkat shares a good news",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Kaaka first single update: Kona Venkat...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/kaaka-first-single-update-kona-venkat-shares-a-good-news-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/Kaaka-2-1.webp",
-      "publishedAt": "2026-12-08T15:17:08.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/131835/ram-charan-vaibhav-sooryavanshi-snap-goes-viral.html",
-      "title": "Ram Charan , Vaibhav Sooryavanshi snap goes viral",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Ram Charan, Vaibhav Sooryavanshi snapped Ram Charan , Vaibhav Sooryavanshi snap goes viral By Rambabu Updated at: 2026-12-08...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/131835/ram-charan-vaibhav-sooryavanshi-snap-goes-viral.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/ram-charan-vaibhav-sooryavanshi-snap-goes-viral-1796742995037-1796742997298.jpg",
-      "publishedAt": "2026-12-08T15:16:49.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/tentative-ott-release-date-of-dhanushs-om-is-here-prp.html",
-      "title": "Tentative OTT release date of Dhanush's OM is here",
-      "summary": "Tentative OTT release date of Dhanush’s OM is here Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/tentative-ott-release-date-of-dhanushs-om-is-here-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/OM-1-2.webp",
-      "publishedAt": "2026-12-08T14:38:58.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/131833/naga-chaitanya-reacts-to-vettuvam-teaser.html",
-      "title": "Naga Chaitanya reacts to Vettuvam teaser",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Vettuvam teaser: Chaitu in awe of Sobhita stunts Naga Chaitanya reacts to Vettuvam teaser By Rambabu Updated at: 2026-12-08...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/131833/naga-chaitanya-reacts-to-vettuvam-teaser.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/naga-chaitanya-reacts-to-vettuvam-teaser-1796740649361-1796740649751.jpg",
-      "publishedAt": "2026-12-08T14:37:57.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/maatrubhumi-director-isnt-alone-another-director-heartbroken-over-censor-cuts-prp.html",
-      "title": "Maatrubhumi director isn't alone; another director heartbroken over censor cuts",
-      "summary": "Maatrubhumi director isn’t alone; another director heartbroken over censor cuts Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/maatrubhumi-director-isnt-alone-another-director-heartbroken-over-censor-cuts-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-1.webp",
-      "publishedAt": "2026-12-08T14:02:25.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/janhvi-kapoors-lag-ja-gale-picks-varanasis-release-window-prp.html",
-      "title": "Janhvi Kapoor's Lag Ja Gale picks Varanasi's release window",
-      "summary": "Janhvi Kapoor’s Lag Ja Gale picks Varanasi’s release window Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/janhvi-kapoors-lag-ja-gale-picks-varanasis-release-window-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/07/Janhvi-Kapoor-3.webp",
-      "publishedAt": "2026-12-08T13:31:18.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/alias-rukmini-director-believes-the-films-real-run-begins-in-the-second-weekend-prp.html",
-      "title": "Alias Rukmini director believes the film's real run begins in the second weekend",
-      "summary": "Alias Rukmini director believes the film’s real run begins in the second weekend Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/alias-rukmini-director-believes-the-films-real-run-begins-in-the-second-weekend-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Alias-Rukmini-1.webp",
-      "publishedAt": "2026-12-08T12:27:49.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://telugucinema.com/news/rajamoulis-varanasi-august-5-2027-emerges-as-new-release-date",
-      "title": "Rajamouli's Varanasi: August 5, 2027, emerges as new release date",
-      "summary": "--> --> Rajamouli's Varanasi: August 5, 2027, emerges as new release date - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie...",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/rajamoulis-varanasi-august-5-2027-emerges-as-new-release-date",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/08/varanasi-leak-aug0626.jpg",
-      "publishedAt": "2026-12-08T07:58:29.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
     }
   ],
   "trailers": [
+    {
+      "id": "https://timesofindia.indiatimes.com/ettrailerfeatured.cms",
+      "title": "Latest trailers entertainment Videos | Times of India",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/ettrailerfeatured.cms",
+      "img": "https://static.toiimg.com/photo/59770138.cms",
+      "youtubeId": "",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "language": "Telugu"
+    },
+    {
+      "id": "https://telugu.indiaglitz.com/movie-news/vettuvam-teaser-faces-criticism-over-telugu-dubbing-is-telugu-being-taken-for-granted",
+      "title": "Vettuvam Teaser: తెలుగు అంటే అంత చులకనా… వెట్టువం టీజర్ డబ్బింగ్ మీద విమర్శలు",
+      "source": "IndiaGlitz Telugu",
+      "url": "https://telugu.indiaglitz.com/movie-news/vettuvam-teaser-faces-criticism-over-telugu-dubbing-is-telugu-being-taken-for-granted",
+      "img": "https://i.ytimg.com/vi/WM3nX4miu8Y/hqdefault.jpg",
+      "youtubeId": "WM3nX4miu8Y",
+      "publishedAt": "2026-12-09T10:46:05.000Z",
+      "language": "Telugu"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/videos/entertainment/english/godzilla-x-kong-supernova-official-trailer/videoshow/136591617.cms",
+      "title": "Godzilla x Kong: Supernova - Official Trailer",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/videos/entertainment/english/godzilla-x-kong-supernova-official-trailer/videoshow/136591617.cms",
+      "img": "https://static.toiimg.com/thumb/msid-136591617,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "youtubeId": "",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "language": "Telugu"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/entertainment/anime/will-rudos-biggest-fight-begin-in-gachiakuta-season-2-new-trailer-teases-whats-next/articleshow/136561197.cms",
       "title": "Will Rudo's biggest fight begin in Gachiakuta Season 2? New trailer teases what's next",
       "source": "ETimes Telugu",
       "url": "https://timesofindia.indiatimes.com/entertainment/anime/will-rudos-biggest-fight-begin-in-gachiakuta-season-2-new-trailer-teases-whats-next/articleshow/136561197.cms",
       "img": "https://static.toiimg.com/thumb/msid-136561379,width-1280,height-720,imgsize-88834,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/naga-chaitanya-praises-wife-sobhita-dhulipalas-vettuvam-teaser-calls-pa-ranjith-directorial-fresh-and-bold-rana-daggubati-also-reacts/articleshow/136565626.cms",
-      "title": "Naga Chaitanya praises wife Sobhita Dhulipala’s ‘Vettuvam’ teaser, calls Pa Ranjith directorial ‘fresh and bold’, Rana Daggubati also reacts",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/naga-chaitanya-praises-wife-sobhita-dhulipalas-vettuvam-teaser-calls-pa-ranjith-directorial-fresh-and-bold-rana-daggubati-also-reacts/articleshow/136565626.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136565820,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "youtubeId": "",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "language": "Telugu"
@@ -372,16 +392,6 @@
       "img": "https://i0.wp.com/telugu.indiaglitz.com/wp-content/uploads/2026/12/ekavrika-firstlook.jpg",
       "youtubeId": "",
       "publishedAt": "2026-12-07T07:28:03.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/watch-ram-pothineni-unveils-first-glimpse-of-eka-vrika-introduces-his-lone-wolf-avatar-riteish-deshmukh-and-jackie-shroff-appear-in-striking-looks/articleshow/136517745.cms",
-      "title": "WATCH: Ram Pothineni unveils first glimpse of 'EKA VRIKA'; introduces his lone wolf avatar; Riteish Deshmukh and Jackie Shroff appear in striking looks",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/watch-ram-pothineni-unveils-first-glimpse-of-eka-vrika-introduces-his-lone-wolf-avatar-riteish-deshmukh-and-jackie-shroff-appear-in-striking-looks/articleshow/136517745.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136517772,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
       "language": "Telugu"
     },
     {
@@ -440,16 +450,6 @@
       "source": "ETimes Telugu",
       "url": "https://timesofindia.indiatimes.com/videos/entertainment/english/paper-tiger-official-trailer/videoshow/135991676.cms",
       "img": "https://static.toiimg.com/thumb/msid-135991676,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/yeh-prem-mol-liya-official-trailer/videoshow/135980405.cms",
-      "title": "Yeh Prem Mol Liya - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/yeh-prem-mol-liya-official-trailer/videoshow/135980405.cms",
-      "img": "https://static.toiimg.com/thumb/msid-135980405,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "youtubeId": "",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "language": "Telugu"
