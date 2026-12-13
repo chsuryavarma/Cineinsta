@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:10:38.671Z",
+  "updatedAt": "2026-12-13T03:52:53.611Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prime-video",
       "name": "Prime Video",
-      "status": "stale"
+      "status": "ok"
     },
     {
       "id": "aha",
@@ -370,19 +370,13 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-12T09:09:55.948Z",
-      "lastAttemptedAt": "2026-12-12T09:09:55.948Z",
+      "updatedAt": "2026-12-13T03:52:05.370Z",
+      "lastAttemptedAt": "2026-12-13T03:52:05.370Z",
       "items": [
         {
           "title": "Watch Scene | Netflix",
           "url": "https://www.netflix.com/title/82685003",
           "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU2gRnMt23H8hYeAXmFmYXRyRDQ35h5mT3lIrwrYF0ZNSxI7PPM073sUNSaY6X8EabeLn86DhzrnxkcR38ngGdMaVveY8hroLsH-.jpg?r=292",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Drishyam: The Conclusion | Netflix",
-          "url": "https://www.netflix.com/title/83074116",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABShNy6AlfGfvg76tx-EqdlwuhFD_Ihyg8LgRzPFVHSs7Z-qhgfJSGiCMRkXtKtY3v8SeCsaXgg9hbLETStWM0wEqDfIGZJV-AEOj.jpg?r=0f9",
           "languages": "Telugu"
         },
         {
@@ -404,33 +398,27 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Daayra | Netflix",
-          "url": "https://www.netflix.com/title/82083479",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQIIdKfv8otDKxWrxUQqcHESPmed53jWbDkg6FES4cxTtlJOmjQG4Nrj1K3tKRQypl1TVFwgL0AGys2g51BjcK3liB_Q_REwU9Q.jpg?r=9ec",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Baththa | Netflix",
           "url": "https://www.netflix.com/title/83064751",
           "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcxH8w2-qDx9AvZR4iM4pQP4cpIu_pDV-IaIwTbDG2x41zFAUcXs5mvE-YgkaUD4__gDh6XDmilO0nWFtGNwzWNLhS_qEhVEjcAg.jpg?r=e7e",
           "languages": "Telugu"
         },
         {
-          "title": "Watch Dhurandhar | Netflix",
-          "url": "https://www.netflix.com/title/82156122",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQSpyGF5vVvn0CHkaK29kxqUmAZb2nEIYs1uezqtwSnNp7qg7ykmnN0_tt6cr6GY0oXMwEvTJsiTmv3s0Eu5Zom9I-PJI_o8nXvE.jpg?r=db9",
+          "title": "Watch Bouma | Netflix",
+          "url": "https://www.netflix.com/title/83532698",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf5MOS8Y6QJqUc7WDJQrLWwlMZDK55p0t9eGOF67OhHQdCnJXEi0aJYTAFYb89PIaOh-2sJuH7DHNpWgVA51znCfvaNsPPzdbQBp.jpg?r=755",
           "languages": "Telugu"
         },
         {
-          "title": "Watch Dhamaal 4 | Netflix",
-          "url": "https://www.netflix.com/title/81950460",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSY-XTugQdQc6cb5fId4GmXUQqGSHJxj4AKL0stTUVycalFS6sW1Q9-jHhgwvoIKQXiLabz0b1XtkxtmEgCSx3ujGBPMk8PwcnYz.jpg?r=045",
+          "title": "Watch Mandaadi | Netflix",
+          "url": "https://www.netflix.com/title/82787383",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSadHY_axWcpvC1a4eLhSChmKn_jCLlEYrieSZAOI8c7XWULiYC-8p0cZBjFan32AEnH2uWcqpl5vNwOjESlqxKVQsrZ3wrOQx7Y.jpg?r=1df",
           "languages": "Telugu"
         },
         {
-          "title": "Watch Hanuman Ansh | Netflix",
-          "url": "https://www.netflix.com/title/83408780",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIY1dF6GAh_sNJgEY37EYxEdpB-qQFF4kxf1OSpjq47Af9pLqSUSZmv6P279JGAv78vp2mIaqsvkXOlB7J6VDpqb6BiMWVNelfK.jpg?r=36a",
+          "title": "Watch Modha Rathri | Netflix",
+          "url": "https://www.netflix.com/title/82811466",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaybAF6e1i362T1v-lvnVlRaum3W0VMaeRj-8Rya5faYK-0DjiFksUwW2VaSMa3KuG-4afmZr5ruVUZB1axgqC4wH3KYLpLZJvWt.jpg?r=efd",
           "languages": "Telugu"
         },
         {
@@ -440,31 +428,42 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Gajab Raat | Netflix Official Site",
-          "url": "https://www.netflix.com/title/81987289",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-UIPrUbMBjkk2KH_ykJkDZbSb5w0i-e5wH_NdEAvrL42qwWaIzLBz0nY9aZ8xMoyoD_xAt2TWJ_EslOe91iFh1Apx8oRRBV5KS.jpg?r=1b3",
+          "title": "Watch The Paradise | Netflix",
+          "url": "https://www.netflix.com/title/82134615",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Peddi | Netflix",
+          "url": "https://www.netflix.com/title/83075036",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa3o-gNw-LN8TJOAOlDx6nJBd9QKgM7kKHuOx_1zTXAZa8rxfogKdQsqzjyGTkqNJis5XgRKui6FolD4a7df5RfFJZDV2XKDcQR-.jpg?r=189",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Don't Trouble the Trouble | Netflix",
+          "url": "https://www.netflix.com/title/83074919",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfOgkg1nQaeeoQiHcJStc7yXvV3CdUHnaOMLwbLFEzP7wHlIk4aH90-Nwl6hjE_Imvqba1Kh4Pk4g_ZVzfNbn6l1U6NUogHVGI4D.jpg?r=76f",
           "languages": "Telugu"
         }
       ]
     },
     "prime-video": {
-      "status": "stale",
-      "updatedAt": "2026-10-23T16:23:59.251Z",
-      "lastAttemptedAt": "2026-12-12T09:10:10.261Z",
+      "status": "ok",
+      "updatedAt": "2026-12-13T03:52:20.943Z",
+      "lastAttemptedAt": "2026-12-13T03:52:20.943Z",
       "items": [
         {
-          "title": "Rocky Balboa: The Ultimate Director's Cut",
-          "url": "https://www.primevideo.com/detail/0R3DUR4EC1OIR32BB5D2PS4VYO?tr=is&jic=8%7CEgRzdm9k&ref_=atv_mv_hom_c_5crrHZ_brws_3_6",
-          "img": "https://m.media-amazon.com/images/S/pv-target-images/030d015fb01635b0b94b732272d459d7fec4712e64ee0166f58f8e71dd317adf.jpg",
+          "title": "Drishyam 2",
+          "url": "https://www.primevideo.com/detail/0PI0IFOE2K9DGDC2N6YOLYBX4O?tr=is&jic=8%7CEgRzdm9k&ref_=atv_mv_hom_c_5crrHZ_brws_3_8",
+          "img": "https://m.media-amazon.com/images/S/pv-target-images/411c097072eb219a8ec760bc4abaa3b417ef470368e159b016808a7350fbb3f9.jpg",
           "languages": "Telugu"
         }
-      ],
-      "note": "Fresh extraction failed or returned no validated titles; the last successful dataset was preserved."
+      ]
     },
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-12T09:10:11.643Z",
+      "lastAttemptedAt": "2026-12-13T03:52:22.123Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +477,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-12T09:10:11.826Z",
+      "lastAttemptedAt": "2026-12-13T03:52:22.289Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-12T09:10:21.980Z",
-      "lastAttemptedAt": "2026-12-12T09:10:21.980Z",
+      "updatedAt": "2026-12-13T03:52:32.593Z",
+      "lastAttemptedAt": "2026-12-13T03:52:32.593Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +515,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-08T18:58:21.934Z",
-      "lastAttemptedAt": "2026-12-12T09:10:23.770Z",
+      "lastAttemptedAt": "2026-12-13T03:52:34.172Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,25 +529,25 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-12T09:10:24.920Z",
+      "lastAttemptedAt": "2026-12-13T03:52:35.355Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-12T09:10:38.669Z",
-      "lastAttemptedAt": "2026-12-12T09:10:38.669Z",
+      "updatedAt": "2026-12-13T03:52:53.609Z",
+      "lastAttemptedAt": "2026-12-13T03:52:53.609Z",
       "items": [
-        {
-          "title": "Watch Parivarik ManuRanjan Full HD Movie Online - Sony LIV",
-          "url": "https://www.sonyliv.com/movies/parivarik-manuranjan-1590016721",
-          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000027158/179273750600074_Parivarik_Manuranjan_Landscape_Thumb.jpg?w=200&q=high",
-          "languages": "Telugu"
-        },
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
           "url": "https://www.sonyliv.com/movies/hanuman-ansh-1590016813",
           "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030175/1795787682451121_Hanuman_Ansh_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Parivarik ManuRanjan Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/parivarik-manuranjan-1590016721",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000027158/179273750600074_Parivarik_Manuranjan_Landscape_Thumb.jpg?w=200&q=high",
           "languages": "Telugu"
         },
         {
