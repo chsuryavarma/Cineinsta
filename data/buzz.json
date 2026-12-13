@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:53:03.244Z",
+  "updatedAt": "2026-12-13T22:07:27.294Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-13T20:52:19.800Z",
-      "lastAttemptedAt": "2026-12-13T20:52:19.800Z",
+      "updatedAt": "2026-12-13T22:06:25.784Z",
+      "lastAttemptedAt": "2026-12-13T22:06:25.784Z",
       "items": [
         {
           "title": "Watch Scene | Netflix",
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-13T20:52:36.131Z",
+      "lastAttemptedAt": "2026-12-13T22:06:40.970Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-13T20:52:37.377Z",
+      "lastAttemptedAt": "2026-12-13T22:06:42.075Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-13T20:52:37.478Z",
+      "lastAttemptedAt": "2026-12-13T22:06:42.238Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-13T20:52:46.060Z",
-      "lastAttemptedAt": "2026-12-13T20:52:46.060Z",
+      "updatedAt": "2026-12-13T22:06:50.273Z",
+      "lastAttemptedAt": "2026-12-13T22:06:50.273Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:49.113Z",
-      "lastAttemptedAt": "2026-12-13T20:52:48.178Z",
+      "lastAttemptedAt": "2026-12-13T22:06:52.013Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-13T20:52:49.387Z",
+      "lastAttemptedAt": "2026-12-13T22:06:52.898Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-13T20:53:03.242Z",
-      "lastAttemptedAt": "2026-12-13T20:53:03.242Z",
+      "updatedAt": "2026-12-13T22:07:27.292Z",
+      "lastAttemptedAt": "2026-12-13T22:07:27.292Z",
       "items": [
         {
           "title": "Watch Parivarik ManuRanjan Full HD Movie Online - Sony LIV",
