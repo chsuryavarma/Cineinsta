@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cineinsta.com/</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/news</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/buzz</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/box-office-battle.html</loc>
@@ -39,16 +39,16 @@
     <loc>https://www.cineinsta.com/disclaimer.html</loc>
   </url>
   <url>
+    <loc>https://www.cineinsta.com/reviews/vrushakarma</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://www.cineinsta.com/reviews/idupu-kayitham</loc>
     <lastmod>2026-12-11T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/train</loc>
     <lastmod>2026-12-11T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/vrushakarma</loc>
-    <lastmod>2026-12-04T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/alias-rukmini</loc>
@@ -155,28 +155,24 @@
     <lastmod>2026-10-16T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/reviews/jailer-2</loc>
-    <lastmod>2026-10-15T00:00:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.cineinsta.com/reviews/mookuthi-amman-2-maha-sakthi</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/donga-naa-koduku</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/g-o-a-t</loc>
-    <lastmod>2026-12-11T13:26:24.272Z</lastmod>
+    <lastmod>2026-12-14T12:08:34.179Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/trailers/sobhita-dhulipala-learns-motorcycle-riding-and-practises-daily-drills-at-sunrise-for-pa-ranjith-s-vettuvam-shares-bts-glimpse</loc>
-    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <loc>https://www.cineinsta.com/trailers/shah-rukh-khan-s-king-trailer-delayed-reported-microsoft-and-meta-outage-disrupts-the-11-am-launch-on-december-14-new-release-time-awaited</loc>
+    <lastmod>2026-12-14T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/trailers/love-and-war-trailer</loc>
-    <lastmod>2026-12-10T13:02:59.000Z</lastmod>
+    <loc>https://www.cineinsta.com/trailers/king-trailer-siddharth-anand-fuels-excitement-around-shah-rukh-khan-s-actioner-with-countdown-to-trailer-launch</loc>
+    <lastmod>2026-12-14T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers/love-and-war-official-trailer</loc>
@@ -184,10 +180,6 @@
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers/sonic-the-hedgehog-4-official-trailer</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/trailers/love-and-war-trailer-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-make-for-a-stunning-visual-world</loc>
     <lastmod>2026-12-10T00:00:00.000Z</lastmod>
   </url>
   <url>
@@ -217,5 +209,9 @@
   <url>
     <loc>https://www.cineinsta.com/trailers/ice-age-boiling-point-official-trailer</loc>
     <lastmod>2026-11-20T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/trailers/paper-tiger-official-trailer</loc>
+    <lastmod>2026-11-19T00:00:00.000Z</lastmod>
   </url>
 </urlset>
