@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:47:05.509Z",
+  "updatedAt": "2026-12-16T20:45:16.559Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "sun-nxt",
       "name": "Sun NXT",
-      "status": "ok"
+      "status": "stale"
     },
     {
       "id": "etv-win",
@@ -370,79 +370,79 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-16T08:46:35.162Z",
-      "lastAttemptedAt": "2026-12-16T08:46:35.162Z",
+      "updatedAt": "2026-12-16T20:44:28.686Z",
+      "lastAttemptedAt": "2026-12-16T20:44:28.687Z",
       "items": [
         {
           "title": "Watch Scene | Netflix",
           "url": "https://www.netflix.com/title/82685003",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU2gRnMt23H8hYeAXmFmYXRyRDQ35h5mT3lIrwrYF0ZNSxI7PPM073sUNSaY6X8EabeLn86DhzrnxkcR38ngGdMaVveY8hroLsH-.jpg?r=292",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU2gRnMt23H8hYeAXmFmYXRyRDQ35h5mT3lIrwrYF0ZNSxI7PPM073sUNSaY6X8EabeLn86DhzrnxkcR38ngGdMaVveY8hroLsH-.jpg?r=292",
           "languages": "Telugu"
         },
         {
           "title": "Watch John Doe | Netflix",
           "url": "https://www.netflix.com/title/83156323",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMcc8tdJSIQZlOupJ5Qk-K6AQqQRLvAZ1fIULHLsuhw_yvwASjGQ-cO1mHe8e9tabnNvwrXpGCK8DKMYs9hKOfj3I8KJkwPVAjb.jpg?r=d79",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMcc8tdJSIQZlOupJ5Qk-K6AQqQRLvAZ1fIULHLsuhw_yvwASjGQ-cO1mHe8e9tabnNvwrXpGCK8DKMYs9hKOfj3I8KJkwPVAjb.jpg?r=d79",
           "languages": "Telugu"
         },
         {
           "title": "Watch Ādarsha Kutumbam House No: 47-AK47 | Netflix",
           "url": "https://www.netflix.com/title/83072510",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ4u3bwKQP3MI6uej9i4AHJqaM9RVAnpdrQKBiWalZJfTn0ejZqB2j6cuHHqD9AJONcVsJwwpVByMX8qDRkDKuvHbT-8ZEmydRbP.jpg?r=34c",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ4u3bwKQP3MI6uej9i4AHJqaM9RVAnpdrQKBiWalZJfTn0ejZqB2j6cuHHqD9AJONcVsJwwpVByMX8qDRkDKuvHbT-8ZEmydRbP.jpg?r=34c",
           "languages": "Telugu"
         },
         {
           "title": "Watch Ranabaali | Netflix",
           "url": "https://www.netflix.com/title/81900289",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
           "languages": "Telugu"
         },
         {
           "title": "Watch DNK | Netflix",
           "url": "https://www.netflix.com/title/82811453",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe4QXgUz5ZLPeaRR8f4pQfjRnZB0691NF_XzPFj7-ljUtAXGyGvVMb2I7nT1ZzCOqf8mb57kerGdpwcg37RRGiylM2jT__brWkBc.jpg?r=171",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe4QXgUz5ZLPeaRR8f4pQfjRnZB0691NF_XzPFj7-ljUtAXGyGvVMb2I7nT1ZzCOqf8mb57kerGdpwcg37RRGiylM2jT__brWkBc.jpg?r=171",
           "languages": "Telugu"
         },
         {
           "title": "Watch Vishwanath & Sons | Netflix",
           "url": "https://www.netflix.com/title/82034837",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
           "languages": "Telugu"
         },
         {
           "title": "Watch The Paradise | Netflix",
           "url": "https://www.netflix.com/title/82134615",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
           "languages": "Telugu"
         },
         {
           "title": "Watch Mandaadi | Netflix",
           "url": "https://www.netflix.com/title/82787383",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSadHY_axWcpvC1a4eLhSChmKn_jCLlEYrieSZAOI8c7XWULiYC-8p0cZBjFan32AEnH2uWcqpl5vNwOjESlqxKVQsrZ3wrOQx7Y.jpg?r=1df",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSadHY_axWcpvC1a4eLhSChmKn_jCLlEYrieSZAOI8c7XWULiYC-8p0cZBjFan32AEnH2uWcqpl5vNwOjESlqxKVQsrZ3wrOQx7Y.jpg?r=1df",
           "languages": "Telugu"
         },
         {
           "title": "Watch Bouma | Netflix",
           "url": "https://www.netflix.com/title/83532698",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf5MOS8Y6QJqUc7WDJQrLWwlMZDK55p0t9eGOF67OhHQdCnJXEi0aJYTAFYb89PIaOh-2sJuH7DHNpWgVA51znCfvaNsPPzdbQBp.jpg?r=755",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf5MOS8Y6QJqUc7WDJQrLWwlMZDK55p0t9eGOF67OhHQdCnJXEi0aJYTAFYb89PIaOh-2sJuH7DHNpWgVA51znCfvaNsPPzdbQBp.jpg?r=755",
           "languages": "Telugu"
         },
         {
           "title": "Watch Irumudi | Netflix",
           "url": "https://www.netflix.com/title/83001420",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
           "languages": "Telugu"
         },
         {
           "title": "Watch Don't Trouble the Trouble | Netflix",
           "url": "https://www.netflix.com/title/83074919",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfOgkg1nQaeeoQiHcJStc7yXvV3CdUHnaOMLwbLFEzP7wHlIk4aH90-Nwl6hjE_Imvqba1Kh4Pk4g_ZVzfNbn6l1U6NUogHVGI4D.jpg?r=76f",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfOgkg1nQaeeoQiHcJStc7yXvV3CdUHnaOMLwbLFEzP7wHlIk4aH90-Nwl6hjE_Imvqba1Kh4Pk4g_ZVzfNbn6l1U6NUogHVGI4D.jpg?r=76f",
           "languages": "Telugu"
         },
         {
           "title": "Watch Kara | Netflix",
           "url": "https://www.netflix.com/title/82057588",
-          "img": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUYeV2ZjdhCkhqATUEH3NFazkfEmKKTYnfviF8rH6EllTW-Fxol22l7cYa4yLNJKWfSOkq_3LC8tYr22SqRASF7k_vHcvdw3Tqyh.jpg?r=8ae",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUYeV2ZjdhCkhqATUEH3NFazkfEmKKTYnfviF8rH6EllTW-Fxol22l7cYa4yLNJKWfSOkq_3LC8tYr22SqRASF7k_vHcvdw3Tqyh.jpg?r=8ae",
           "languages": "Telugu"
         }
       ]
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-16T08:46:48.393Z",
+      "lastAttemptedAt": "2026-12-16T20:44:46.103Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-16T08:46:49.397Z",
+      "lastAttemptedAt": "2026-12-16T20:44:47.455Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,45 +478,45 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-16T08:46:49.486Z",
+      "lastAttemptedAt": "2026-12-16T20:44:48.176Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-16T08:46:58.672Z",
-      "lastAttemptedAt": "2026-12-16T08:46:58.672Z",
+      "updatedAt": "2026-12-16T20:44:56.766Z",
+      "lastAttemptedAt": "2026-12-16T20:44:56.766Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
           "url": "https://www.zee5.com/movies/year",
-          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.4",
+          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.5",
           "languages": "Telugu"
         },
         {
           "title": "Watch New Movies Online - Latest Film Releases on Zee 5",
           "url": "https://www.zee5.com/movies/new-movies",
-          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.4",
+          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.5",
           "languages": "Telugu"
         },
         {
           "title": "Bollywood Movies - Watch Bollywood Movies Online in HD only on Zee 5",
           "url": "https://www.zee5.com/movies/bollywood",
-          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.4",
+          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.5",
           "languages": "Telugu"
         },
         {
           "title": "South Movies - Watch New Released South Movies in HD on Zee 5",
           "url": "https://www.zee5.com/movies/south",
-          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.4",
+          "img": "https://www.zee5.com/images/ZEE5_logo.svg?ver=8.0.5",
           "languages": "Telugu"
         }
       ]
     },
     "sun-nxt": {
-      "status": "ok",
+      "status": "stale",
       "updatedAt": "2026-12-16T08:46:59.895Z",
-      "lastAttemptedAt": "2026-12-16T08:46:59.895Z",
+      "lastAttemptedAt": "2026-12-16T20:44:58.753Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -524,26 +524,21 @@
           "img": "https://www.sunnxt.com/images/Icons/Login.svg",
           "languages": "Telugu"
         }
-      ]
+      ],
+      "note": "Fresh extraction failed or returned no validated titles; the last successful dataset was preserved."
     },
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-16T08:47:00.946Z",
+      "lastAttemptedAt": "2026-12-16T20:45:00.150Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-16T08:47:05.507Z",
-      "lastAttemptedAt": "2026-12-16T08:47:05.507Z",
+      "updatedAt": "2026-12-16T20:45:16.557Z",
+      "lastAttemptedAt": "2026-12-16T20:45:16.557Z",
       "items": [
-        {
-          "title": "Watch Aaram Full HD Movie Online - Sony LIV",
-          "url": "https://www.sonyliv.com/movies/aaram-1590016880",
-          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030458/1796050156000905_Aaram_Landscape_Thumb.jpg?w=200&q=high",
-          "languages": "Telugu"
-        },
         {
           "title": "Watch Parivarik ManuRanjan Full HD Movie Online - Sony LIV",
           "url": "https://www.sonyliv.com/movies/parivarik-manuranjan-1590016721",
@@ -554,6 +549,66 @@
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
           "url": "https://www.sonyliv.com/movies/hanuman-ansh-1590016813",
           "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030175/1795787682451121_Hanuman_Ansh_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch New In Movies Online - Sony LIV",
+          "url": "https://www.sonyliv.com/listing/new-in-movies-1111_9017421",
+          "img": "https://images.slivcdn.com/UI_icons/fallback_sonyliv_logo.png?h=246&w=246&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Aaram Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/aaram-1590016880",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000031169/1797414656117950_Aaram_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Killbill Society Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/killbill-society-1590016892",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030799/1796742846000820_Kill_Bill_Society_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch DeSu7, a Bengali Romantic Action Thriller Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/desu7-1590016856",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030916/1796913699485726_Desu7_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Summer Holidays, a Telugu Family Drama Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/summer-holidays-1590016875",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000030246/1795870641793575_Summer_Holidays_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Anbil Avan Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/anbil-avan-1590016841",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000029237/1794892497247722_Anbil_Avan_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Meesaya Murukku 2 Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/meesaya-murukku-2-1590016773",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000027598/1793161080000434_MeesayaMurukku_2_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Raghu Dakat Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/raghu-dakat-1590016843",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000029276/1794944227433499_Raghu_Dakat_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch The Eken: Benaras e Bibhishika Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/the-eken-benaras-e-bibhishika-1590016862",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000029789/1795451698577818_THEEKEN_BB_Landscape_Thumb.jpg?w=200&q=high",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch DC Full HD Movie Online - Sony LIV",
+          "url": "https://www.sonyliv.com/movies/dc-1590016690",
+          "img": "https://images.slivcdn.com/videoasset_images/manage_file/1000026043/1791476990957783_DC_Landscape_Thumb.jpg?w=200&q=high",
           "languages": "Telugu"
         }
       ]
