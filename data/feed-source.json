@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-18T17:21:07.706Z",
+  "updatedAt": "2026-12-18T21:33:29.861Z",
   "language": "Telugu",
   "news": [
+    {
+      "id": "https://www.123telugu.com/mnews/rendu-aakashalu-trailer-mamitha-baijus-film-promises-beautiful-love-story-prp.html",
+      "title": "Rendu Aakashalu trailer: Mamitha Baiju's film promises beautiful love story",
+      "summary": "Rendu Aakashalu trailer: Mamitha Baiju’s film promises beautiful love story Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/rendu-aakashalu-trailer-mamitha-baijus-film-promises-beautiful-love-story-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-12-4.webp",
+      "publishedAt": "2026-12-18T19:30:33.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
     {
       "id": "https://telugucinema.com/news/mahesh-babu-and-jailer-director-nelson-dilipkumar-discussing-a-new-film",
       "title": "Mahesh Babu and Jailer director Nelson Dilipkumar discussing a new film?",
@@ -20,7 +31,7 @@
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/dada-balakrishnas-film-locks-distributors-for-telugu-states-and-rest-of-the-territories-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Dada-1-1.webp",
-      "publishedAt": "2026-12-18T16:33:21.000Z",
+      "publishedAt": "2026-12-18T17:00:21.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -42,7 +53,7 @@
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/trailer-launch-date-announced-for-rashmika-mandannas-mysaa-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/Mysaa-1.webp",
-      "publishedAt": "2026-12-18T14:30:15.000Z",
+      "publishedAt": "2026-12-18T14:50:15.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -267,6 +278,17 @@
       "category": "Telugu Cinema"
     },
     {
+      "id": "https://telugucinema.com/ott/aakasamlo-oka-tara-ott-release-when-will-this-hit-film-stream-on-netflix",
+      "title": "Aakasamlo Oka Tara OTT release: When will this hit film stream on Netflix?",
+      "summary": "--> --> Aakasamlo Oka Tara OTT release: When will this hit film stream on Netflix?",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/ott/aakasamlo-oka-tara-ott-release-when-will-this-hit-film-stream-on-netflix",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/aakasamlookatara-dec1826.jpg",
+      "publishedAt": "2026-12-18T07:57:50.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
       "id": "https://www.123telugu.com/mnews/jr-ntr-enters-food-business-launches-dumrooh-biryani-cloud-kitchen-hk.html",
       "title": "Jr NTR Enters Food Business, Launches ‘Dumrooh’ Biryani Cloud Kitchen",
       "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Jr NTR Enters Food Business, Launches...",
@@ -309,31 +331,29 @@
       "publishedAt": "2026-12-18T06:30:11.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/448827/avengers-doomsday-review-is-marvel-using-avengers-to-sell-its-new-superheroes",
-      "title": "Avengers: Doomsday Review- Is Marvel Using Avengers to Sell Its New Superheroes?",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/448827/avengers-doomsday-review-is-marvel-using-avengers-to-sell-its-new-superheroes",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Avengers-Doomsday-review.jpg",
-      "publishedAt": "2026-12-18T05:55:36.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/448815/namaskaram-allu-arjun-garu-a-special-message-from-avengers-directors",
-      "title": "‘Namaskaram, Allu Arjun Garu’: A Special Message From Avengers Directors",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/448815/namaskaram-allu-arjun-garu-a-special-message-from-avengers-directors",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Gulte.jpeg",
-      "publishedAt": "2026-12-18T05:30:48.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
     }
   ],
   "trailers": [
+    {
+      "id": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/adhure-hum-adhure-tum-trailer-imran-khan-plays-a-former-cricketer-who-must-coach-his-estranged-wife-bhumi-pednekars-new-boyfriend/articleshow/136861647.cms",
+      "title": "'Adhure Hum Adhure Tum' trailer: Imran Khan plays a former cricketer who must coach his estranged wife Bhumi Pednekar's new boyfriend",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/adhure-hum-adhure-tum-trailer-imran-khan-plays-a-former-cricketer-who-must-coach-his-estranged-wife-bhumi-pednekars-new-boyfriend/articleshow/136861647.cms",
+      "img": "https://static.toiimg.com/thumb/msid-136861812,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "youtubeId": "",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "language": "Telugu"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/ettrailerfeatured.cms",
+      "title": "Latest trailers entertainment Videos | Times of India",
+      "source": "ETimes Telugu",
+      "url": "https://timesofindia.indiatimes.com/ettrailerfeatured.cms",
+      "img": "https://static.toiimg.com/photo/59770138.cms",
+      "youtubeId": "",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "language": "Telugu"
+    },
     {
       "id": "https://telugu.indiaglitz.com/movie-news/kiran-abbavaram-reality-movie-trailer-review-in-telugu",
       "title": "Reality Trailer: రియాలిటీ ట్రైలర్ రివ్యూ… రాజకీయ నాయకుడిపై మిడిల్ క్లాస్ మ్యాన్ రివేంజ్!",
@@ -371,16 +391,6 @@
       "url": "https://timesofindia.indiatimes.com/videos/entertainment/web-series/hindi/adhure-hum-adhure-tum-trailer-video-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-official-trailer-video/videoshow/136855158.cms",
       "img": "https://static.toiimg.com/thumb/msid-136855158,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "youtubeId": "",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://indiaglitz.com/reality-trailer-kiran-abbavaram-promises-an-emotional-revenge-drama",
-      "title": "Reality Trailer: Kiran Abbavaram Promises an Emotional Revenge Drama",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/reality-trailer-kiran-abbavaram-promises-an-emotional-revenge-drama",
-      "img": "https://i.ytimg.com/vi/X5hr2cT26ZA/hqdefault.jpg",
-      "youtubeId": "X5hr2cT26ZA",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "language": "Telugu"
     },
@@ -442,16 +452,6 @@
       "img": "https://static.toiimg.com/thumb/msid-136754528,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "youtubeId": "",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/love-war-official-trailer/videoshow/136626845.cms",
-      "title": "Love & War - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/love-war-official-trailer/videoshow/136626845.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136626845,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
       "language": "Telugu"
     }
   ],
