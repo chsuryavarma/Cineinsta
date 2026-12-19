@@ -1,61 +1,571 @@
 {
-  "updatedAt": "2026-12-19T03:43:09.847Z",
+  "updatedAt": "2026-12-19T16:30:38.254Z",
   "language": "Telugu",
   "news": [
     {
-      "id": "https://www.cinejosh.com/news/1/132047/stars-smitten-by-shorter-schedules-quick-films.html",
-      "title": "A Shift in Indian Cinema: Stars Gravitate Towards Shorter Schedules and Quick Films",
-      "summary": "Prominent film stars are increasingly opting for shorter shooting schedules and rapid project turnarounds. This emerging strategy reflects changing preferences in the industry regarding time management and production pacing.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132047/stars-smitten-by-shorter-schedules-quick-films.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/stars-smitten-by-shorter-schedules-quick-films-1797650186549-1797650186703.jpg",
-      "publishedAt": "2026-12-19T03:16:32.000Z",
+      "id": "https://telugucinema.com/news/ktr-chooses-prabhas-over-nagarjuna-and-chiranjeevi-at-india-today-conclave",
+      "title": "KTR Names Prabhas Over Chiranjeevi and Nagarjuna at Recent Conclave",
+      "summary": "During a recent India Today conclave appearance, KTR made a notable choice by selecting Prabhas over prominent veteran actors Chiranjeevi and Nagarjuna.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/ktr-chooses-prabhas-over-nagarjuna-and-chiranjeevi-at-india-today-conclave",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/ktr-prabhasdec1926.jpg",
+      "publishedAt": "2026-12-19T16:22:29.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "A notable strategic shift is currently underway within the film industry, as prominent actors and stars display a strong preference for shorter schedules and rapid film completions.",
-        "This evolving approach marks a departure from traditional, lengthy production timelines. By opting for concise schedules, actors are able to manage their time more efficiently and participate in a wider variety of cinematic projects.",
-        "The growing popularity of quick films highlights a broader adaptation to modern production dynamics in Indian cinema, emphasizing streamlined workflows for major talent."
+        "At a recent India Today conclave event, a discussion involving prominent figures brought up major Telugu cinema stars. During the interaction, KTR made a distinct choice when asked to pick between Prabhas, Nagarjuna, and Chiranjeevi.",
+        "The selection of Prabhas over established legends like Chiranjeevi and Nagarjuna has caught the attention of film enthusiasts and followers of Telugu cinema circles, highlighting the massive contemporary footprint of the actor."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Prominent film stars are increasingly opting for shorter shooting schedules and rapid project turnarounds. This emerging strategy reflects changing preferences in the industry regarding time management and production pacing.",
+      "dek": "During a recent India Today conclave appearance, KTR made a notable choice by selecting Prabhas over prominent veteran actors Chiranjeevi and Nagarjuna.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/ktr-chooses-prabhas-over-nagarjuna-and-chiranjeevi-at-india-today-conclave"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/449040/idupu-kayitham-directors-second-film-with-12-year-old-script",
+      "title": "Idupu Kayitham Director Moves Forward With a Twelve-Year-Old Script",
+      "summary": "The director of Idupu Kayitham is returning to direct their second feature film utilizing a script that has been in development for over twelve years.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/449040/idupu-kayitham-directors-second-film-with-12-year-old-script",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Vamsi-reddy-next.jpg",
+      "publishedAt": "2026-12-19T16:05:56.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Filmmaker behind Idupu Kayitham is gearing up for the next directorial venture, which marks the second film in their career. Interestingly, this upcoming project relies on a script that is twelve years old.",
+        "The decision to finally bring this long-pending script to life highlights the creative journey of the director, taking a story conceptualized years ago and translating it to the big screen."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "The director of Idupu Kayitham is returning to direct their second feature film utilizing a script that has been in development for over twelve years.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/449040/idupu-kayitham-directors-second-film-with-12-year-old-script"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/449036/will-pradeep-join-naga-vamsis-cross-language-hit-club",
+      "title": "Speculation Surrounds Pradeep Joining Naga Vamsi's Cross-Language Hit List",
+      "summary": "Industry buzz questions whether Pradeep will collaborate with producer Naga Vamsi for an upcoming cross-language hit project.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/449036/will-pradeep-join-naga-vamsis-cross-language-hit-club",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/pradeep-naga-vamsi.jpg",
+      "publishedAt": "2026-12-19T15:49:30.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Talks within regional cinema circles have raised questions about a potential collaboration between Pradeep and producer Naga Vamsi. Fans are speculating if this team-up will add another cross-language success to the producer's filmography.",
+        "While details remain unconfirmed, the possibility has generated considerable interest among moviegoers keeping track of upcoming cross-language releases and casting developments."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Industry buzz questions whether Pradeep will collaborate with producer Naga Vamsi for an upcoming cross-language hit project.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/449036/will-pradeep-join-naga-vamsis-cross-language-hit-club"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/449032/kalinga-from-nbks-dada-goosebumps-inducing",
+      "title": "Kalinga From NBK's Dada Generates Goosebumps",
+      "summary": "The connection between Kalinga and NBK's Dada has stirred significant buzz among cinema enthusiasts, with reactions describing the offering as goosebumps-inducing. This development brings fresh excitement to the film circles.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/449032/kalinga-from-nbks-dada-goosebumps-inducing",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/dada-song.jpg",
+      "publishedAt": "2026-12-19T15:02:45.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Cinema followers are talking about the latest developments surrounding Kalinga in connection with NBK's Dada. The buzz indicates that the presentation has struck a chord, leaving fans with a strong impression.",
+        "Such updates highlight the ongoing anticipation and engagement within the regional film community. As more details circulate, interest continues to build around how this project unfolds."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "The connection between Kalinga and NBK's Dada has stirred significant buzz among cinema enthusiasts, with reactions describing the offering as goosebumps-inducing. This development brings fresh excitement to the film circles.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/449032/kalinga-from-nbks-dada-goosebumps-inducing"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/132063/deepika-padukone-resumes-shooting-for-allu-arjun-and-atlee-s-raaka.html",
+      "title": "Deepika Padukone Back on Set for Allu Arjun and Atlee's Raaka",
+      "summary": "Actor Deepika Padukone has officially resumed her filming schedule for the upcoming project Raaka, directed by Atlee and starring Allu Arjun. Her return to the production sets marks a key progression for the much-discussed cinematic venture.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132063/deepika-padukone-resumes-shooting-for-allu-arjun-and-atlee-s-raaka.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/deepika-padukone-resumes-shooting-for-allu-arjun-and-atlee-s-raaka-1797691331776-1797691333014.jpg",
+      "publishedAt": "2026-12-19T14:42:16.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Bollywood star Deepika Padukone has recommenced her shooting commitments for the upcoming film Raaka. The movie brings together a prominent creative team, featuring lead actor Allu Arjun and director Atlee.",
+        "Her return to the production sets is an important step forward for the schedule. Fans and industry observers are closely following updates as production continues to move ahead."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Actor Deepika Padukone has officially resumed her filming schedule for the upcoming project Raaka, directed by Atlee and starring Allu Arjun. Her return to the production sets marks a key progression for the much-discussed cinematic venture.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
         "CineJosh"
       ],
-      "originalUrl": "https://www.cinejosh.com/news/1/132047/stars-smitten-by-shorter-schedules-quick-films.html"
+      "originalUrl": "https://www.cinejosh.com/news/1/132063/deepika-padukone-resumes-shooting-for-allu-arjun-and-atlee-s-raaka.html"
     },
     {
-      "id": "https://www.telugu360.com/nani-shelves-two-projects-as-producer/",
-      "title": "Nani Reportedly Shelves Two Production Projects",
-      "summary": "Actor and producer Nani has reportedly decided to shelf two upcoming projects under his production banner. The unexpected move alters his production lineup as he evaluates his upcoming slate.",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/nani-shelves-two-projects-as-producer/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2025/05/Hero-Nani-1.jpg",
-      "publishedAt": "2026-12-19T02:34:15.000Z",
+      "id": "https://www.cinejosh.com/news/3/132062/vijay-deverakonda-backs-directors-vision.html",
+      "title": "Vijay Deverakonda Demonstrates Trust by Backing Director's Vision",
+      "summary": "Actor Vijay Deverakonda has shown strong support for his upcoming film's creative direction by deciding against making any changes to the script. By backing the director's vision entirely, the actor has sparked positive discussion in film circles.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/3/132062/vijay-deverakonda-backs-directors-vision.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/vijay-deverakonda-backs-directors-vision-1797690769218-1797690770419.jpg",
+      "publishedAt": "2026-12-19T14:32:59.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Actor-producer Nani has reportedly made the decision to shelf two separate projects under his production purview.",
-        "While specific reasons regarding the cancellation have not been elaborated in the initial reports, the decision directly impacts his upcoming slate as a producer.",
-        "Such strategic withdrawals are notable developments in the regional film circuit, reflecting rigorous project evaluation by prominent actor-producers."
+        "In a notable update for his upcoming movie, actor Vijay Deverakonda has firmly supported the director's creative approach. Reports indicate that he chose to keep the script unchanged, fully endorsing the original vision laid out by the filmmaker.",
+        "This decision highlights a collaborative spirit and trust between the lead actor and the director. Such backing often ensures that the intended narrative remains intact throughout production."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Actor and producer Nani has reportedly decided to shelf two upcoming projects under his production banner. The unexpected move alters his production lineup as he evaluates his upcoming slate.",
+      "dek": "Actor Vijay Deverakonda has shown strong support for his upcoming film's creative direction by deciding against making any changes to the script. By backing the director's vision entirely, the actor has sparked positive discussion in film circles.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "CineJosh"
+      ],
+      "originalUrl": "https://www.cinejosh.com/news/3/132062/vijay-deverakonda-backs-directors-vision.html"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/449021/balayyas-no-insecurity-attitude-wins-manojs-heart",
+      "title": "Balayya's Secure Attitude Earns Praise and Wins Manoj's Heart",
+      "summary": "Balayya's secure and confident attitude has reportedly won over Manoj, creating positive headlines in the entertainment sphere. This interpersonal dynamic highlights mutual respect and camaraderie among prominent figures in the industry.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/449021/balayyas-no-insecurity-attitude-wins-manojs-heart",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/manchu-manoj-balayya.jpg",
+      "publishedAt": "2026-12-19T14:03:21.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Recent updates from the film industry point to a heartwarming interaction involving Balayya, whose lack of insecurity has deeply impressed Manoj. This open and welcoming attitude has earned widespread appreciation within film circles.",
+        "Moments of genuine camaraderie help strengthen bonds among artists in the entertainment fraternity. Such positive exchanges frequently resonate with fans and industry followers alike."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Balayya's secure and confident attitude has reportedly won over Manoj, creating positive headlines in the entertainment sphere. This interpersonal dynamic highlights mutual respect and camaraderie among prominent figures in the industry.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/449021/balayyas-no-insecurity-attitude-wins-manojs-heart"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/132061/inside-happenings-of-allu-arjun-and-sandeep-vanga-project.html",
+      "title": "Allu Arjun and Sandeep Vanga Collaboration Details Emerge",
+      "summary": "Icon Star Allu Arjun is teaming up with bold director Sandeep Vanga for an upcoming project. Cinephiles are tracking the latest inside developments surrounding this high-profile collaboration.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132061/inside-happenings-of-allu-arjun-and-sandeep-vanga-project.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/inside-happenings-of-allu-arjun-and-sandeep-vanga-project-1797684384462-1797684386940.jpg",
+      "publishedAt": "2026-12-19T12:46:30.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Excitement is building across the industry regarding the upcoming cinematic partnership between Icon Star Allu Arjun and bold director Sandeep Vanga. As one of the most anticipated team-ups in Indian cinema, details surrounding the internal happenings of the project continue to draw significant attention from movie enthusiasts.",
+        "While specific narrative details remain tightly under wraps, the mere pairing of Allu Arjun's massive screen presence with Vanga's uncompromising directorial style has sparked widespread discussions. Industry followers are eager to see how this dynamic combination will unfold on the big screen.",
+        "As production preparations move forward, fans of both the actor and the director await official announcements regarding further casting, crew members, and filming schedules. This collaboration marks a notable milestone in contemporary mainstream cinema."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Icon Star Allu Arjun is teaming up with bold director Sandeep Vanga for an upcoming project. Cinephiles are tracking the latest inside developments surrounding this high-profile collaboration.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "CineJosh"
+      ],
+      "originalUrl": "https://www.cinejosh.com/news/1/132061/inside-happenings-of-allu-arjun-and-sandeep-vanga-project.html"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/george-krish-teaser-date-announced-for-sharwanands-sankranthi-entertainer-prp.html",
+      "title": "Teaser Release Date Announced for Sharwanand's Sankranthi Film",
+      "summary": "An official teaser date has been locked for Sharwanand's upcoming Sankranthi entertainer, directed by George Krish. The announcement has heightened anticipation among fans eagerly awaiting festival releases.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/george-krish-teaser-date-announced-for-sharwanands-sankranthi-entertainer-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/George-Krish-2.webp",
+      "publishedAt": "2026-12-19T12:33:16.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "The makers of Sharwanand's upcoming Sankranthi entertainer, guided by George Krish, have officially announced the arrival date for the film's teaser. This update offers audiences a first proper look at what to expect from the festive theatrical release.",
+        "Sharwanand is known for picking engaging scripts suited for major holiday windows like Sankranthi. The pairing of the lead actor with George Krish has generated a positive buzz across regional entertainment circles, setting high expectations for the promotional campaign.",
+        "As the teaser release date approaches, fans and moviegoers can look forward to more promotional material rolling out. The project continues to shape up as a key contender for the competitive Sankranthi box-office season."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "An official teaser date has been locked for Sharwanand's upcoming Sankranthi entertainer, directed by George Krish. The announcement has heightened anticipation among fans eagerly awaiting festival releases.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/george-krish-teaser-date-announced-for-sharwanands-sankranthi-entertainer-prp.html"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/vijay-deverakonda-makes-a-bold-decision-for-shouryuvs-film-prp.html",
+      "title": "Vijay Deverakonda Takes a Bold Step for Shouryuv's Project",
+      "summary": "Actor Vijay Deverakonda has reportedly made a bold decision regarding his upcoming film directed by Shouryuv. The choice highlights the actor's readiness to take creative risks in his career.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/vijay-deverakonda-makes-a-bold-decision-for-shouryuvs-film-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/vd-Shouryuv.webp",
+      "publishedAt": "2026-12-19T11:30:17.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Actor Vijay Deverakonda has made a significant and bold creative choice concerning his upcoming cinematic venture directed by Shouryuv. Known for choosing unconventional paths, the actor's latest decision has caught the attention of industry insiders and fans alike.",
+        "The collaboration with director Shouryuv has already been a subject of interest among film enthusiasts. By taking this bold step, Deverakonda continues to demonstrate his willingness to embrace distinctive storytelling approaches in his upcoming film commitments.",
+        "Further updates concerning the film's production progress and additional casting choices are expected to be revealed in due course. The project stands out as an interesting venture in the actor's current film lineup."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Actor Vijay Deverakonda has reportedly made a bold decision regarding his upcoming film directed by Shouryuv. The choice highlights the actor's readiness to take creative risks in his career.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/vijay-deverakonda-makes-a-bold-decision-for-shouryuvs-film-prp.html"
+    },
+    {
+      "id": "https://www.gulte.com/featured/449002/watch-a-25-year-struggle-behind-director-vamsis-first-film",
+      "title": "Reflecting on Director Vamsi’s 25-Year Journey to His Debut Film",
+      "summary": "A compelling look back reveals the remarkable 25-year struggle behind director Vamsi's journey to his first film. The inspiring story highlights perseverance and dedication within the film industry.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/featured/449002/watch-a-25-year-struggle-behind-director-vamsis-first-film",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Vamsi-reddy-Interview-Ram.jpg",
+      "publishedAt": "2026-12-19T11:28:44.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "The cinematic journey of director Vamsi highlights an extraordinary path of perseverance, marked by a 25-year struggle before finally bringing his first film to life. Such accounts emphasize the immense patience and dedication required to break into the professional filmmaking arena.",
+        "Navigating the entertainment industry often demands overcoming prolonged hurdles, and Vamsi's background story serves as a testament to staying committed to a long-term artistic vision. Industry members and aspiring filmmakers frequently look to such real-life journeys for inspiration.",
+        "As audiences watch the story unfold behind his debut feature, the focus remains on the sheer tenacity it takes to turn a lifelong dream into a realized cinematic reality."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "A compelling look back reveals the remarkable 25-year struggle behind director Vamsi's journey to his first film. The inspiring story highlights perseverance and dedication within the film industry.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/featured/449002/watch-a-25-year-struggle-behind-director-vamsis-first-film"
+    },
+    {
+      "id": "https://www.telugu360.com/jithu-madhavans-quick-film-before-prabhas-project/",
+      "title": "Director Jithu Madhavan Lines Up Quick Project Prior to Prabhas Venture",
+      "summary": "Director Jithu Madhavan is reportedly preparing to direct a quick film ahead of his upcoming major collaboration with star actor Prabhas, according to latest industry updates.",
+      "source": "Telugu360",
+      "url": "https://www.telugu360.com/jithu-madhavans-quick-film-before-prabhas-project/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/11/director-Jithu-Madhavan.jpg",
+      "publishedAt": "2026-12-19T10:57:01.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Filmmaker Jithu Madhavan is reportedly planning to helm a quick project before moving on to his much-anticipated venture with leading actor Prabhas. The update has drawn attention from film enthusiasts tracking the director's upcoming scheduling.",
+        "While specific details regarding the cast, crew, and plot remain limited, the announcement of a quick project prior to the high-profile Prabhas film highlights a busy upcoming slate for the director in the Indian film industry."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Director Jithu Madhavan is reportedly preparing to direct a quick film ahead of his upcoming major collaboration with star actor Prabhas, according to latest industry updates.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
         "Telugu360"
       ],
-      "originalUrl": "https://www.telugu360.com/nani-shelves-two-projects-as-producer/"
+      "originalUrl": "https://www.telugu360.com/jithu-madhavans-quick-film-before-prabhas-project/"
+    },
+    {
+      "id": "https://telugucinema.com/news/why-did-nagarjuna-buy-a-house-for-tabu-actor-reveals-the-story",
+      "title": "Nagarjuna Discloses the Real Story Behind Purchasing a House for Tabu",
+      "summary": "Renowned actor Nagarjuna has opened up and revealed the actual story behind why he previously bought a house for fellow actor Tabu, sharing insights that caught fans' attention.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/why-did-nagarjuna-buy-a-house-for-tabu-actor-reveals-the-story",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/07/tabu-july726.jpg",
+      "publishedAt": "2026-12-19T10:35:07.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Prominent actor Nagarjuna has recently shared the background and reasoning behind a past gesture involving a house purchase for actor Tabu. The revelation sheds light on a topic that has often sparked curiosity among film fans.",
+        "By addressing the story directly, the actor provided clarity on the situation, highlighting a personal connection and background that has long interested followers of both personalities within the cinema community."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Renowned actor Nagarjuna has opened up and revealed the actual story behind why he previously bought a house for fellow actor Tabu, sharing insights that caught fans' attention.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/why-did-nagarjuna-buy-a-house-for-tabu-actor-reveals-the-story"
+    },
+    {
+      "id": "https://www.telugu360.com/real-facts-about-mahesh-babu-and-nelson-film/",
+      "title": "Uncovering the Real Facts Surrounding Mahesh Babu and Nelson's Proposed Film",
+      "summary": "New updates have emerged regarding the authentic facts behind the much-discussed cinematic collaboration between star Mahesh Babu and director Nelson.",
+      "source": "Telugu360",
+      "url": "https://www.telugu360.com/real-facts-about-mahesh-babu-and-nelson-film/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Nelson-Dilipkumar-and-mahesh-babu.jpg",
+      "publishedAt": "2026-12-19T09:58:57.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Speculation and discussion have surrounded a potential project bringing together star actor Mahesh Babu and filmmaker Nelson. Recent updates aim to clarify the actual status of these industry reports.",
+        "As audiences and trade circles await official confirmations regarding future lineups, separating verified information from ongoing rumors remains a key focus for followers of Tollywood and Kollywood developments."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "New updates have emerged regarding the authentic facts behind the much-discussed cinematic collaboration between star Mahesh Babu and director Nelson.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Telugu360"
+      ],
+      "originalUrl": "https://www.telugu360.com/real-facts-about-mahesh-babu-and-nelson-film/"
+    },
+    {
+      "id": "https://telugucinema.com/news/vijay-deverakonda-asked-souryuv-not-to-change-his-270-page-script",
+      "title": "Vijay Deverakonda Advised Director Souryuv to Retain His Original 270-Page Script",
+      "summary": "Actor Vijay Deverakonda reportedly advised director Souryuv to keep his extensive 270-page script unchanged, showing confidence in the writer's original vision.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/vijay-deverakonda-asked-souryuv-not-to-change-his-270-page-script",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/vijaydeverakonda-dec1926.jpg",
+      "publishedAt": "2026-12-19T08:47:44.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Actor Vijay Deverakonda has reportedly shared specific creative input with filmmaker Souryuv concerning an extensive 270-page script. Rather than shortening the narrative, the actor advised the writer against altering the lengthy draft.",
+        "The decision to preserve the original script length underscores a commitment to the director's foundational vision for the project, offering a glimpse into their creative collaboration and project planning."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Actor Vijay Deverakonda reportedly advised director Souryuv to keep his extensive 270-page script unchanged, showing confidence in the writer's original vision.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/vijay-deverakonda-asked-souryuv-not-to-change-his-270-page-script"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/kaaka-gigantic-100-ft-cutout-of-megastar-chiranjeevi-to-be-unveiled-tomorrow-prp.html",
+      "title": "Massive 100-Foot Megastar Chiranjeevi Cutout Set for Unveiling",
+      "summary": "Fans are gearing up for a grand display as a gigantic 100-foot cutout of Megastar Chiranjeevi is scheduled to be unveiled tomorrow. This towering tribute highlights the immense popularity and fandom surrounding the veteran star.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/kaaka-gigantic-100-ft-cutout-of-megastar-chiranjeevi-to-be-unveiled-tomorrow-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/kaaka.webp",
+      "publishedAt": "2026-12-19T08:13:56.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Excitement is reaching a fever pitch among cinema enthusiasts as preparations are finalized for a colossal tribute to Megastar Chiranjeevi. A massive 100-foot cutout dedicated to the celebrated actor is scheduled to be unveiled tomorrow.",
+        "Such grand installations are a testament to the enduring stardom and deep emotional connection fans share with leading figures of Indian cinema. The towering display is expected to draw substantial attention from moviegoers and admirers alike.",
+        "As the unveiling date arrives, followers of the actor eagerly anticipate the event, showcasing the vibrant celebration culture that surrounds major film personalities in the industry."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Fans are gearing up for a grand display as a gigantic 100-foot cutout of Megastar Chiranjeevi is scheduled to be unveiled tomorrow. This towering tribute highlights the immense popularity and fandom surrounding the veteran star.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/kaaka-gigantic-100-ft-cutout-of-megastar-chiranjeevi-to-be-unveiled-tomorrow-prp.html"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/132053/nani-shelves-two-projects.html",
+      "title": "Natural Star Nani Decision: Two Projects Shelved",
+      "summary": "Natural Star Nani has made a surprising move by officially shelving two of his upcoming film projects. The decision marks a significant shift in the actor's current production lineup.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132053/nani-shelves-two-projects.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/nani-shelves-two-projects-1797667563673-1797667563791.jpg",
+      "publishedAt": "2026-12-19T08:06:11.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "In a surprising development for the film industry, Natural Star Nani has reportedly taken the decision to shelf two of his ongoing or planned projects. The update brings a notable change to the actor's professional roster.",
+        "While specific reasons behind the halt have not been extensively detailed, production shifts of this magnitude often impact scheduling and future announcements. Followers of the actor will be tracking how this decision shapes his upcoming cinematic commitments.",
+        "Nani remains one of the prominent names in contemporary cinema, and adjustments to his slate are closely watched by trade analysts and movie lovers alike."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Natural Star Nani has made a surprising move by officially shelving two of his upcoming film projects. The decision marks a significant shift in the actor's current production lineup.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "CineJosh"
+      ],
+      "originalUrl": "https://www.cinejosh.com/news/1/132053/nani-shelves-two-projects.html"
+    },
+    {
+      "id": "https://telugucinema.com/news/rc17-when-will-sukumar-finalise-ram-charans-female-lead",
+      "title": "Anticipation Grows Around RC17: Female Lead Finalisation Awaited",
+      "summary": "Discussion continues around the highly anticipated project RC17, starring Ram Charan and directed by Sukumar, as audiences await the official announcement regarding the female lead.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/rc17-when-will-sukumar-finalise-ram-charans-female-lead",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/11/rc17poster-nov012eng6.jpg",
+      "publishedAt": "2026-12-19T08:00:32.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "As anticipation builds for the collaborative project RC17 uniting Ram Charan and director Sukumar, movie enthusiasts are actively discussing casting updates. A key question currently drawing interest is when the female lead for the film will be officially finalised.",
+        "High-profile combinations naturally invite extensive speculation and curiosity from the audience regarding every phase of production. The eventual casting choice is expected to be a major announcement for the project.",
+        "Makers are yet to confirm the details, keeping fans waiting for official word on who will star opposite Ram Charan in this prominent venture."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Discussion continues around the highly anticipated project RC17, starring Ram Charan and directed by Sukumar, as audiences await the official announcement regarding the female lead.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/rc17-when-will-sukumar-finalise-ram-charans-female-lead"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/448969/nagarjuna-recalls-chirus-pain-during-sreejas-elopement",
+      "title": "Nagarjuna Opens Up About Chiranjeevi's Past Difficulties",
+      "summary": "Actor Nagarjuna recently shared recollections regarding Chiranjeevi's past pain, offering a glimpse into the long-standing camaraderie between the veteran stars.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/448969/nagarjuna-recalls-chirus-pain-during-sreejas-elopement",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/chiranjeevi-nagarjuna-.jpg",
+      "publishedAt": "2026-12-19T07:57:58.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "In a recent interaction, veteran actor Nagarjuna reflected on past experiences, recalling difficulties and pain faced by fellow icon Chiranjeevi. The remarks shed light on the personal history shared by prominent figures in the industry.",
+        "Such reflections from contemporaries highlight the shared journeys, mutual respect, and bonds forged over decades within the film community. Stories of early struggles often resonate deeply with long-time cinema followers.",
+        "The conversation underscores the enduring personal relationships that exist behind the scenes among stalwarts of Indian cinema."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Actor Nagarjuna recently shared recollections regarding Chiranjeevi's past pain, offering a glimpse into the long-standing camaraderie between the veteran stars.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/448969/nagarjuna-recalls-chirus-pain-during-sreejas-elopement"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/132051/ntr-allu-arjun-chat-over-dumrooh-goes-viral.html",
+      "title": "NTR and Allu Arjun's Dumrooh Chat Sparks Social Media Buzz",
+      "summary": "An online interaction between prominent Telugu cinema stars NTR and Allu Arjun concerning Dumrooh has gone viral among fans. The conversation between the two leading actors has quickly grabbed attention across digital platforms.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132051/ntr-allu-arjun-chat-over-dumrooh-goes-viral.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/ntr-allu-arjun-chat-over-dumrooh-goes-viral-1797664685102-1797664685216.jpg",
+      "publishedAt": "2026-12-19T07:18:08.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "A recent online conversation between prominent Telugu film industry figures NTR and Allu Arjun has captured the attention of movie enthusiasts. The chat centered around Dumrooh and quickly circulated across various social media platforms.",
+        "Interactions between major contemporary stars often generate significant excitement among followers and cinema fans. This particular exchange involving NTR and Allu Arjun regarding Dumrooh stands out as a notable moment that has kept audiences talking online."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "An online interaction between prominent Telugu cinema stars NTR and Allu Arjun concerning Dumrooh has gone viral among fans. The conversation between the two leading actors has quickly grabbed attention across digital platforms.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "CineJosh"
+      ],
+      "originalUrl": "https://www.cinejosh.com/news/1/132051/ntr-allu-arjun-chat-over-dumrooh-goes-viral.html"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/448960/is-japan-planning-an-rrr-remake",
+      "title": "Could an RRR Remake Be Heading to Japan?",
+      "summary": "Recent discussions have emerged concerning whether a remake of the blockbuster film RRR is being planned in Japan. The monumental international success of the original movie has sparked widespread curiosity regarding a potential Japanese adaptation.",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/448960/is-japan-planning-an-rrr-remake",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/RRR-remake.jpg",
+      "publishedAt": "2026-12-19T06:44:31.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Speculation and queries have surfaced regarding potential plans for a Japanese remake of the massive cinematic hit RRR. Given the extraordinary reception and historic run the original film enjoyed with international audiences, discussions surrounding a localized version have caught the attention of film observers.",
+        "As details remain centered around the initial reports of a potential adaptation, fans and industry watchers continue to monitor how the globally celebrated movie might be reimagined for Japanese screens."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Recent discussions have emerged concerning whether a remake of the blockbuster film RRR is being planned in Japan. The monumental international success of the original movie has sparked widespread curiosity regarding a potential Japanese adaptation.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Gulte"
+      ],
+      "originalUrl": "https://www.gulte.com/movienews/448960/is-japan-planning-an-rrr-remake"
+    },
+    {
+      "id": "https://telugucinema.com/news/sobhita-trolled-by-telugu-fans-after-first-song-from-vettuvam-is-released",
+      "title": "Sobhita Faces Online Criticism From Telugu Fans Following Vettuvam Song Release",
+      "summary": "Actor Sobhita has drawn negative reactions from Telugu fans following the release of the inaugural song from Vettuvam. The debut track's launch has triggered a wave of online trolling directed at the actor across social media channels.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/sobhita-trolled-by-telugu-fans-after-first-song-from-vettuvam-is-released",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/sobhita-dec1926.jpg",
+      "publishedAt": "2026-12-19T06:05:19.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Following the official release of the very first song from the upcoming project Vettuvam, actor Sobhita has found herself the target of online trolling from a section of Telugu fans.",
+        "The release of promotional music tracks often sparks immediate public reactions on digital networks. In this instance, the rollout of the initial song from Vettuvam brought about targeted negative commentary directed at Sobhita across various social media spaces."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Actor Sobhita has drawn negative reactions from Telugu fans following the release of the inaugural song from Vettuvam. The debut track's launch has triggered a wave of online trolling directed at the actor across social media channels.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/sobhita-trolled-by-telugu-fans-after-first-song-from-vettuvam-is-released"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/raaka-big-update-on-deepika-padukones-return-to-the-sets-prp.html",
+      "title": "Raaka: Major Update Emerges on Deepika Padukone's Return to Filming",
+      "summary": "A significant update has been shared regarding actor Deepika Padukone's upcoming return to the film sets of Raaka. The news provides clarity on the acclaimed actor's schedule as she prepares to resume shooting for the project.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/raaka-big-update-on-deepika-padukones-return-to-the-sets-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/04/raaka-1-1.webp",
+      "publishedAt": "2026-12-19T05:30:45.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "An important update regarding actor Deepika Padukone's schedule has emerged concerning the film Raaka. Fans and followers have been awaiting news regarding her return to the movie sets to continue production work.",
+        "The latest development sheds light on when the prominent actor is expected to get back in front of the cameras for the project, keeping anticipation alive for the ongoing production of Raaka."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "A significant update has been shared regarding actor Deepika Padukone's upcoming return to the film sets of Raaka. The news provides clarity on the acclaimed actor's schedule as she prepares to resume shooting for the project.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/raaka-big-update-on-deepika-padukones-return-to-the-sets-prp.html"
     },
     {
       "id": "https://www.123telugu.com/mnews/massive-advances-for-mohanlals-christmas-release-athimanoharam-prp.html",
-      "title": "Strong Advance Bookings Reported for Mohanlal's Christmas Film Athimanoharam",
-      "summary": "Mohanlal's upcoming Christmas release, Athimanoharam, is witnessing massive advance bookings. The strong early response highlights high anticipation among audiences for the festive release.",
+      "title": "Mohanlal's Athimanoharam Sees Massive Advance Bookings for Christmas",
+      "summary": "Malayalam cinema star Mohanlal's upcoming Christmas release, Athimanoharam, is witnessing massive advance bookings ahead of its theatrical debut.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/massive-advances-for-mohanlals-christmas-release-athimanoharam-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Athimanoharam.webp",
@@ -63,13 +573,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Mohanlal's upcoming Christmas cinematic release, titled Athimanoharam, is generating significant early traction with massive advance bookings.",
-        "The robust pre-release figures underline strong audience interest and anticipation for the Malayalam superstar's festive offering.",
-        "As advance sales continue to surge, the film is positioned strongly heading into the competitive Christmas holiday box-office window."
+        "The upcoming Christmas film Athimanoharam, starring renowned actor Mohanlal, has recorded massive advance booking numbers. Anticipation is running high as audiences prepare for the much-awaited holiday release.",
+        "Mohanlal's strong star power continues to draw tremendous interest from moviegoers. The massive early ticket sales highlight the immense popularity and widespread excitement surrounding the Christmas cinematic offering.",
+        "As theaters gear up for the festive rollout of Athimanoharam, the impressive advance booking figures point to a strong opening at the box office for the Mohanlal starrer."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Mohanlal's upcoming Christmas release, Athimanoharam, is witnessing massive advance bookings. The strong early response highlights high anticipation among audiences for the festive release.",
+      "dek": "Malayalam cinema star Mohanlal's upcoming Christmas release, Athimanoharam, is witnessing massive advance bookings ahead of its theatrical debut.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -78,427 +588,42 @@
       "originalUrl": "https://www.123telugu.com/mnews/massive-advances-for-mohanlals-christmas-release-athimanoharam-prp.html"
     },
     {
-      "id": "https://www.123telugu.com/mnews/rendu-aakashalu-trailer-mamitha-baijus-film-promises-beautiful-love-story-prp.html",
-      "title": "Rendu Aakashalu Trailer Unveiled, Showcasing Mamitha Baiju in a Romantic Tale",
-      "summary": "The official trailer for Rendu Aakashalu has been released, giving audiences a glimpse into a charming love story starring Mamitha Baiju. The promotional preview highlights the romantic elements at the core of the upcoming cinematic project.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/rendu-aakashalu-trailer-mamitha-baijus-film-promises-beautiful-love-story-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-12-4.webp",
-      "publishedAt": "2026-12-18T19:30:33.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The newly released trailer for the film Rendu Aakashalu has officially captured the attention of movie enthusiasts. Headlined by actor Mamitha Baiju, the project is positioning itself as a visually and emotionally engaging romantic offering.",
-        "With the arrival of the trailer, viewers are given an early look into the narrative atmosphere of the movie. The preview heavily emphasizes a beautiful love story, setting expectations for a heartfelt cinematic experience upon its release."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The official trailer for Rendu Aakashalu has been released, giving audiences a glimpse into a charming love story starring Mamitha Baiju. The promotional preview highlights the romantic elements at the core of the upcoming cinematic project.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/rendu-aakashalu-trailer-mamitha-baijus-film-promises-beautiful-love-story-prp.html"
-    },
-    {
-      "id": "https://telugucinema.com/news/mahesh-babu-and-jailer-director-nelson-dilipkumar-discussing-a-new-film",
-      "title": "Mahesh Babu and Nelson Dilipkumar Reportedly in Talks for Collaboration",
-      "summary": "Rumors are swirling that actor Mahesh Babu and Jailer director Nelson Dilipkumar are currently engaged in discussions regarding a potential upcoming movie project.",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/mahesh-babu-and-jailer-director-nelson-dilipkumar-discussing-a-new-film",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/12/maheshbabu-nelson-dec1826.jpg",
-      "publishedAt": "2026-12-18T17:03:50.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Tollywood star Mahesh Babu and acclaimed filmmaker Nelson Dilipkumar, known for directing Jailer, are reportedly holding discussions about a potential new cinematic collaboration.",
-        "While details surrounding the prospective project remain under wraps, the talks have sparked significant excitement among film enthusiasts tracking major actor-director pairings in Indian cinema.",
-        "As discussions are ongoing, fans eagerly await official announcements regarding whether this notable combination will materialize on the big screen."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Rumors are swirling that actor Mahesh Babu and Jailer director Nelson Dilipkumar are currently engaged in discussions regarding a potential upcoming movie project.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "TeluguCinema"
-      ],
-      "originalUrl": "https://telugucinema.com/news/mahesh-babu-and-jailer-director-nelson-dilipkumar-discussing-a-new-film"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/dada-balakrishnas-film-locks-distributors-for-telugu-states-and-rest-of-the-territories-prp.html",
-      "title": "Balakrishna's Upcoming Film 'Dada' Finalizes Distribution Partners",
-      "summary": "The upcoming film starring Balakrishna, titled Dada, has officially secured and locked in its distribution partners for both the Telugu states and other regional territories.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/dada-balakrishnas-film-locks-distributors-for-telugu-states-and-rest-of-the-territories-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Dada-1-1.webp",
-      "publishedAt": "2026-12-18T17:00:21.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The upcoming cinematic venture starring actor Balakrishna, titled Dada, has made significant pre-release progress by successfully locking in its distribution network.",
-        "Arrangements have been finalized for the movie's theatrical distribution across the Telugu-speaking states as well as across various other territories.",
-        "This crucial development marks an important operational milestone for the movie as it prepares for its eventual release rollout."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The upcoming film starring Balakrishna, titled Dada, has officially secured and locked in its distribution partners for both the Telugu states and other regional territories.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/dada-balakrishnas-film-locks-distributors-for-telugu-states-and-rest-of-the-territories-prp.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/megaverse-first-episode-major-highlights-from-chiranjeevis-talk-show-featuring-the-akkineni-trio-prp.html",
-      "title": "Chiranjeevi's 'Megaverse' Premiere Episode Highlights Akkineni Trio",
-      "summary": "The inaugural episode of Chiranjeevi's new talk show, titled Megaverse, has premiered with major highlights focusing on the prominent Akkineni trio.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/megaverse-first-episode-major-highlights-from-chiranjeevis-talk-show-featuring-the-akkineni-trio-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Megaverse-1.webp",
-      "publishedAt": "2026-12-18T15:55:45.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The premiere episode of the new talk show Megaverse, hosted by Megastar Chiranjeevi, has officially launched, drawing attention for its prominent lineup.",
-        "The first episode featured major highlights involving the well-known Akkineni trio as guests on the program.",
-        "The special interaction between Chiranjeevi and the Akkineni members has quickly become a notable talking point among Telugu cinema fans."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The inaugural episode of Chiranjeevi's new talk show, titled Megaverse, has premiered with major highlights focusing on the prominent Akkineni trio.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/megaverse-first-episode-major-highlights-from-chiranjeevis-talk-show-featuring-the-akkineni-trio-prp.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/trailer-launch-date-announced-for-rashmika-mandannas-mysaa-prp.html",
-      "title": "Official Trailer Release Date Announced for Rashmika Mandanna's 'Mysaa'",
-      "summary": "The official trailer launch date has been formally announced for Mysaa, the upcoming feature film starring popular actress Rashmika Mandanna.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/trailer-launch-date-announced-for-rashmika-mandannas-mysaa-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/Mysaa-1.webp",
-      "publishedAt": "2026-12-18T14:50:15.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Anticipation is building for the upcoming feature film Mysaa, starring prominent actress Rashmika Mandanna, following a fresh promotional update.",
-        "Makers have officially announced the scheduled launch date for the movie's theatrical trailer, giving fans a specific timeline for the upcoming promotional asset.",
-        "The upcoming trailer launch is expected to offer a closer look at Rashmika Mandanna's role and the overall theme of the project."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The official trailer launch date has been formally announced for Mysaa, the upcoming feature film starring popular actress Rashmika Mandanna.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/trailer-launch-date-announced-for-rashmika-mandannas-mysaa-prp.html"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/3/132043/buzz-about-mahesh-babu-nelson-new-project.html",
-      "title": "Mahesh Babu and Nelson Potential Collaboration Sparks Industry Interest",
-      "summary": "Recent buzz indicates that actor Mahesh Babu might team up with director Nelson for an upcoming cinematic venture, generating significant discussion among film circles.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/3/132043/buzz-about-mahesh-babu-nelson-new-project.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/buzz-about-mahesh-babu-nelson-new-project-1797600860305-1797600860222.jpg",
-      "publishedAt": "2026-12-18T13:34:23.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Film industry circles are currently abuzz with reports regarding a potential collaboration between prominent actor Mahesh Babu and director Nelson. Speculation has grown as fans and film enthusiasts discuss the prospects of this rumored project coming together.",
-        "As discussions surrounding the possible partnership circulate, followers of both the actor and the director eagerly await official announcements. The prospective team-up highlights ongoing developments and conversations happening behind the scenes in the entertainment industry."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Recent buzz indicates that actor Mahesh Babu might team up with director Nelson for an upcoming cinematic venture, generating significant discussion among film circles.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "CineJosh"
-      ],
-      "originalUrl": "https://www.cinejosh.com/news/3/132043/buzz-about-mahesh-babu-nelson-new-project.html"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132042/march-5-pan-india-movies-box-office-clash.html",
-      "title": "March 5 Set for a Major Pan-India Box Office Showdown",
-      "summary": "A high-profile box office clash is shaping up for March 5, with multiple pan-India titles, including Yellamma and Slum Dog, gearing up for release.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132042/march-5-pan-india-movies-box-office-clash.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/march-5-pan-india-movies-box-office-clash-1797600624446-1797600624418.jpg",
-      "publishedAt": "2026-12-18T13:30:28.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The theatrical landscape is gearing up for an exciting clash as multiple pan-India films eye a simultaneous release. Reports indicate that Yellamma and Slum Dog are set to lock horns at the box office on March 5.",
-        "Such competitive release dates often draw immense attention from moviegoers and trade analysts alike. The scheduled showdown highlights the busy upcoming calendar for pan-India releases."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "A high-profile box office clash is shaping up for March 5, with multiple pan-India titles, including Yellamma and Slum Dog, gearing up for release.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "CineJosh"
-      ],
-      "originalUrl": "https://www.cinejosh.com/news/1/132042/march-5-pan-india-movies-box-office-clash.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/mamitha-baiju-confirms-talks-for-ram-charans-next-with-sukumar-prp.html",
-      "title": "Mamitha Baiju Acknowledges Discussions for Ram Charan and Sukumar Project",
-      "summary": "Actor Mamitha Baiju has confirmed that she is in talks regarding an upcoming film starring Ram Charan and directed by Sukumar.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/mamitha-baiju-confirms-talks-for-ram-charans-next-with-sukumar-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Ram-Charan-and-Mamitha.webp",
-      "publishedAt": "2026-12-18T13:23:25.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Actor Mamitha Baiju has stepped forward to confirm ongoing discussions regarding a role in the much-discussed upcoming project headlined by Ram Charan and directed by Sukumar.",
-        "The confirmation brings fresh attention to the movie's casting developments. Audiences and film followers continue to track updates surrounding the creative partnership between the lead actor and director Sukumar."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Actor Mamitha Baiju has confirmed that she is in talks regarding an upcoming film starring Ram Charan and directed by Sukumar.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/mamitha-baiju-confirms-talks-for-ram-charans-next-with-sukumar-prp.html"
-    },
-    {
-      "id": "https://telugucinema.com/box-office/why-naga-chaitanyas-vrushakarma-failed-to-sustain-at-the-box-office",
-      "title": "Examining the Box Office Trajectory of Naga Chaitanya's Vrushakarma",
-      "summary": "Questions arise regarding the box office performance of Naga Chaitanya's Vrushakarma following reports of its inability to sustain momentum at the ticket counters.",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/box-office/why-naga-chaitanyas-vrushakarma-failed-to-sustain-at-the-box-office",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/12/vrushakarma-dec0826.jpg",
-      "publishedAt": "2026-12-18T12:31:03.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The theatrical run of Naga Chaitanya's Vrushakarma has drawn attention following discussions about its box office performance. Observers have looked into the factors that influenced the film's ability to maintain momentum during its theatrical run.",
-        "Analyzing theatrical sustainability helps provide insight into audience responses and shifting box office dynamics. Discussions around the film focus on how it fared with ticket buyers after its initial release."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Questions arise regarding the box office performance of Naga Chaitanya's Vrushakarma following reports of its inability to sustain momentum at the ticket counters.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "TeluguCinema"
-      ],
-      "originalUrl": "https://telugucinema.com/box-office/why-naga-chaitanyas-vrushakarma-failed-to-sustain-at-the-box-office"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132041/mamitha-baiju-vishnu-vishal-film-corrects-telugu-title-as-rendu-aakashalu.html",
-      "title": "Makers of Vishnu Vishal and Mamitha Baiju Starrer Revise Telugu Title to Rendu Aakashalu",
-      "summary": "The upcoming film starring Vishnu Vishal and Mamitha Baiju has officially corrected its Telugu title to Rendu Aakashalu following severe backlash from audiences regarding the initial nomenclature choice.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132041/mamitha-baiju-vishnu-vishal-film-corrects-telugu-title-as-rendu-aakashalu.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/mamitha-baiju-vishnu-vishal-film-corrects-telugu-title-as-rendu-aakashalu-1797596373516-1797596376962.jpg",
-      "publishedAt": "2026-12-18T12:19:39.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The creative team behind the upcoming cinematic venture starring actors Vishnu Vishal and Mamitha Baiju has announced a revision to their project's Telugu title. Moving forward, the feature will be known as Rendu Aakashalu.",
-        "The decision to alter the title came directly in response to heavy backlash and criticism from the public. Filmmakers frequently navigate audience sentiment closely, and the prompt correction reflects a readiness to address viewer feedback during the promotional and pre-release phases.",
-        "With the title adjustment now finalized, anticipation continues around the collaborative project featuring Vishnu Vishal and Mamitha Baiju. Further updates regarding the film's release schedule and promotional material are expected from the production team in due course."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The upcoming film starring Vishnu Vishal and Mamitha Baiju has officially corrected its Telugu title to Rendu Aakashalu following severe backlash from audiences regarding the initial nomenclature choice.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "CineJosh"
-      ],
-      "originalUrl": "https://www.cinejosh.com/news/1/132041/mamitha-baiju-vishnu-vishal-film-corrects-telugu-title-as-rendu-aakashalu.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/vrushakarma-naga-chaitanyas-film-crosses-rs-90-crores-mark-prp.html",
-      "title": "Naga Chaitanya Starrer Vrushakarma Crosses Rs. 90 Crore Milestone",
-      "summary": "Naga Chaitanya's cinematic project Vrushakarma has achieved a major commercial milestone by successfully crossing the Rs. 90 crores mark at the box office.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/vrushakarma-naga-chaitanyas-film-crosses-rs-90-crores-mark-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Vrushakarma-1-4.webp",
-      "publishedAt": "2026-12-18T11:33:20.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Actor Naga Chaitanya has achieved a notable box office feat as his film Vrushakarma officially crosses the significant Rs. 90 crores mark. The commercial milestone underscores the strong reception the feature has enjoyed among moviegoers.",
-        "As Vrushakarma continues its theatrical run, crossing this financial threshold highlights its widespread appeal. Trade analysts and fans alike are closely observing its ongoing performance as it approaches further box office milestones.",
-        "The success of Vrushakarma adds another important chapter to Naga Chaitanya's filmography. Further updates regarding its final box office collections and streaming milestones are anticipated as the theatrical journey progresses."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Naga Chaitanya's cinematic project Vrushakarma has achieved a major commercial milestone by successfully crossing the Rs. 90 crores mark at the box office.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/vrushakarma-naga-chaitanyas-film-crosses-rs-90-crores-mark-prp.html"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132038/trailer-of-ajay-devgn-and-akshay-kumar-golmaal-5.html",
-      "title": "Trailer Unveiled for Golmaal 5 Featuring Ajay Devgn and Akshay Kumar as Villain",
-      "summary": "The official trailer for Golmaal 5 has been released, highlighting the comedic action franchise with Ajay Devgn and featuring Akshay Kumar in a villainous role.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132038/trailer-of-ajay-devgn-and-akshay-kumar-golmaal-5.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/trailer-of-ajay-devgn-and-akshay-kumar-golmaal-5-1797591659850-1797591662177.jpg",
-      "publishedAt": "2026-12-18T11:01:49.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The cinematic landscape is buzzing with the release of the official trailer for Golmaal 5. The latest installment in the popular comedy franchise brings back familiar faces while introducing exciting new dynamics to the narrative.",
-        "A major highlight of the newly dropped trailer is actor Akshay Kumar taking on a villainous role within the comedic universe. He shares screen space with franchise lead Ajay Devgn, promising audiences a fresh clash of comedic timing and screen presence.",
-        "As the trailer circulates among fans, excitement continues to build for the theatrical release of Golmaal 5. The project unites prominent Bollywood stars under the established banner of one of Hindi cinema's most enduring comedy series."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The official trailer for Golmaal 5 has been released, highlighting the comedic action franchise with Ajay Devgn and featuring Akshay Kumar in a villainous role.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "CineJosh"
-      ],
-      "originalUrl": "https://www.cinejosh.com/news/1/132038/trailer-of-ajay-devgn-and-akshay-kumar-golmaal-5.html"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132037/mahesh-babu-gets-nervous-playing-lord-rama-in-varanasi.html",
-      "title": "Mahesh Babu Expresses Nervousness Over Playing Lord Rama",
-      "summary": "Tollywood star Mahesh Babu has opened up about his upcoming project, sharing his feelings of nervousness regarding his portrayal of Lord Rama in a film set against the backdrop of Varanasi.",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132037/mahesh-babu-gets-nervous-playing-lord-rama-in-varanasi.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/mahesh-babu-gets-nervous-playing-lord-rama-in-varanasi-1797591169198-1797591172111.jpg",
-      "publishedAt": "2026-12-18T10:52:58.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Tollywood actor Mahesh Babu has shared candid thoughts regarding his upcoming cinematic venture, admitting to feeling nervous about taking on the legendary role of Lord Rama. The film, which is tied to the historical and cultural setting of Varanasi, presents a significant creative challenge for the acclaimed actor.",
-        "Portraying such an iconic mythological figure brings immense responsibility and high expectations from audiences. Mahesh Babu's admission highlights the immense weight and respect he attaches to bringing this character to life on the silver screen.",
-        "As anticipation builds for this project, fans and moviegoers will be closely watching how the actor handles this demanding role. The combination of Mahesh Babu's star power and a spiritually resonant setting like Varanasi makes this upcoming film a major talking point in Indian cinema."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Tollywood star Mahesh Babu has opened up about his upcoming project, sharing his feelings of nervousness regarding his portrayal of Lord Rama in a film set against the backdrop of Varanasi.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "CineJosh"
-      ],
-      "originalUrl": "https://www.cinejosh.com/news/1/132037/mahesh-babu-gets-nervous-playing-lord-rama-in-varanasi.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/chiranjeevi-set-for-buchi-babus-full-script-narration-tomorrow-hk.html",
-      "title": "Chiranjeevi Gears Up for Buchi Babu's Script Narration",
-      "summary": "Megastar Chiranjeevi is reportedly preparing for a complete script narration session with director Buchi Babu, generating excitement among fans awaiting updates on their potential collaboration.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/chiranjeevi-set-for-buchi-babus-full-script-narration-tomorrow-hk.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Chiranjeevi.webp",
-      "publishedAt": "2026-12-18T10:36:29.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Megastar Chiranjeevi is reportedly set to hear a full script narration from filmmaker Buchi Babu. The anticipated meeting marks a notable development in the actor's upcoming project pipeline, sparking considerable interest within the Telugu film industry.",
-        "Director Buchi Babu is expected to present the complete narrative scope to Chiranjeevi during this session. Script narrations are a crucial milestone for major star vehicles, determining the green-light and future production schedule of high-profile films.",
-        "Fans of the megastar are eagerly awaiting official confirmation and further updates following this key narrative meeting. As discussions progress, the potential collaboration promises to be one of the most talked-about ventures in Tollywood."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Megastar Chiranjeevi is reportedly preparing for a complete script narration session with director Buchi Babu, generating excitement among fans awaiting updates on their potential collaboration.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/chiranjeevi-set-for-buchi-babus-full-script-narration-tomorrow-hk.html"
-    },
-    {
-      "id": "https://www.telugu360.com/gold-spot-teaser-a-nostalgic-fun-emotional-ride/",
-      "title": "Gold Spot Teaser Promises Nostalgic and Emotional Ride",
-      "summary": "The newly released teaser for Gold Spot has given audiences a glimpse into a project described as a nostalgic, fun, and emotional cinematic experience.",
+      "id": "https://www.telugu360.com/ntr-and-bunny-indulge-into-a-funny-conversation/",
+      "title": "NTR and Bunny Share a Lighthearted Conversation",
+      "summary": "Popular film personalities NTR and Bunny recently engaged in a funny and entertaining conversation, capturing attention across entertainment circles.",
       "source": "Telugu360",
-      "url": "https://www.telugu360.com/gold-spot-teaser-a-nostalgic-fun-emotional-ride/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Gold-Spot-Teaser.jpg",
-      "publishedAt": "2026-12-18T08:41:42.000Z",
+      "url": "https://www.telugu360.com/ntr-and-bunny-indulge-into-a-funny-conversation/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/NTR-and-allu-arjun.jpg",
+      "publishedAt": "2026-12-19T01:48:38.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The teaser for Gold Spot has officially dropped, offering viewers a preview of what is described as a nostalgic, fun, and emotional journey. Promotional material for the film highlights a blend of lighthearted entertainment and touching moments.",
-        "Teasers play an essential role in setting the tone for upcoming releases, and this initial footage gives fans a clear look at the emotional core of the story. The project aims to strike a chord with audiences looking for relatable and engaging cinema.",
-        "As more promotional details emerge, moviegoers can anticipate further insights into the cast, crew, and release trajectory of Gold Spot. The early response to the teaser establishes a positive foundation for the film's marketing campaign."
+        "In a recent interaction, prominent actors NTR and Bunny shared a funny and lighthearted conversation. The light-hearted exchange between the two notable figures quickly caught the attention of film enthusiasts.",
+        "Interactions between major stars often generate widespread discussion among fans. This amusing dialogue highlights the camaraderie shared within the film fraternity.",
+        "Further details regarding the context of the conversation continue to spark interest among followers of regional cinema."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "The newly released teaser for Gold Spot has given audiences a glimpse into a project described as a nostalgic, fun, and emotional cinematic experience.",
+      "dek": "Popular film personalities NTR and Bunny recently engaged in a funny and entertaining conversation, capturing attention across entertainment circles.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
         "Telugu360"
       ],
-      "originalUrl": "https://www.telugu360.com/gold-spot-teaser-a-nostalgic-fun-emotional-ride/"
-    },
-    {
-      "id": "https://www.123telugu.com/reviews/dune-part-three-movie-review-and-rating.html",
-      "title": "Cineinsta Review: Dune Part Three Emerges As A Decent But Forgettable Finale",
-      "summary": "The critical reception for Dune: Part Three is in, offering a look at the latest chapter featuring Timothée Chalamet. Reviewers note that while the film serves as a decent finale, it ultimately falls short of being truly memorable.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/reviews/dune-part-three-movie-review-and-rating.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Dune-Movie.webp",
-      "publishedAt": "2026-12-18T08:39:21.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The cinematic journey of the sci-fi epic continues with the release of Dune: Part Three, starring Timothée Chalamet. As audiences head to theaters to witness the latest chapter, early critical assessments provide a nuanced perspective on how the saga wraps up.",
-        "According to the review details, the movie delivers a decent cinematic experience as a finale. However, critics suggest that it misses the mark when it comes to leaving a lasting, memorable impact on viewers compared to earlier expectations.",
-        "Fans of the franchise and moviegoers tracking the series can now weigh these critical observations against their own theater-going experiences. The film remains a notable entry in current cinematic discussions as part of the ongoing Hollywood slate."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "The critical reception for Dune: Part Three is in, offering a look at the latest chapter featuring Timothée Chalamet. Reviewers note that while the film serves as a decent finale, it ultimately falls short of being truly memorable.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/reviews/dune-part-three-movie-review-and-rating.html"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/idupu-kayitham-week-1-collections-priyadarshis-film-excels-at-the-box-office-hk.html",
-      "title": "Idupu Kayitham Strong Box Office Run: Priyadarshi Starrer Excels In Week 1",
-      "summary": "Priyadarshi's film Idupu Kayitham has wrapped up its first week at the box office with strong commercial performance. The movie has successfully excelled in theaters during its opening week, drawing positive early attention.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/idupu-kayitham-week-1-collections-priyadarshis-film-excels-at-the-box-office-hk.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Idupu-2.webp",
-      "publishedAt": "2026-12-18T08:35:39.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Actor Priyadarshi is witnessing a strong commercial response at the box office as his latest cinematic outing, Idupu Kayitham, completes its first week in theaters. The film has managed to capture audience interest during its crucial opening frame.",
-        "Box office figures and reports for Week 1 confirm that the feature is performing well and excelling in its theatrical run. This momentum highlights solid traction among moviegoers during the early days of its release.",
-        "As the film moves forward in its exhibition cycle, its strong opening week sets a positive tone for its ongoing box office performance. Observers and fans will be monitoring how the project holds up in the coming weeks."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Priyadarshi's film Idupu Kayitham has wrapped up its first week at the box office with strong commercial performance. The movie has successfully excelled in theaters during its opening week, drawing positive early attention.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/idupu-kayitham-week-1-collections-priyadarshis-film-excels-at-the-box-office-hk.html"
+      "originalUrl": "https://www.telugu360.com/ntr-and-bunny-indulge-into-a-funny-conversation/"
     }
   ],
   "trailers": [
+    {
+      "id": "https://indiaglitz.com/rashmika-mandannas-mysaa-trailer-release-date-announced-new-poster-unveiled",
+      "title": "Rashmika Mandanna’s Mysaa Trailer Release Date Announced, New Poster Unveiled",
+      "source": "IndiaGlitz Telugu",
+      "url": "https://indiaglitz.com/rashmika-mandannas-mysaa-trailer-release-date-announced-new-poster-unveiled",
+      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2026/12/mysaa-trailer-release-date.jpg",
+      "youtubeId": "",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "language": "Telugu"
+    },
     {
       "id": "https://telugu.indiaglitz.com/movie-news/kiran-abbavaram-reality-movie-trailer-review-in-telugu",
       "title": "Reality Trailer: రియాలిటీ ట్రైలర్ రివ్యూ… రాజకీయ నాయకుడిపై మిడిల్ క్లాస్ మ్యాన్ రివేంజ్!",
@@ -510,66 +635,6 @@
       "language": "Telugu"
     },
     {
-      "id": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ajay-devgns-roasting-himself-with-bolo-zubaan-kesari-gag-in-golmaal-5-trailer-breaks-the-internet-akshay-kumar-saying-main-sunil-shetty-ka-fan-hu-is-another-higlight/articleshow/136855312.cms",
-      "title": "Ajay Devgn roasting himself with ‘Bolo Zubaan Kesari’ gag in 'Golmaal 5' trailer breaks the internet, Akshay Kumar saying 'Main Sunil Shetty ka fan hu' is another higlight",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ajay-devgns-roasting-himself-with-bolo-zubaan-kesari-gag-in-golmaal-5-trailer-breaks-the-internet-akshay-kumar-saying-main-sunil-shetty-ka-fan-hu-is-another-higlight/articleshow/136855312.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136855418,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/golmaal-5-official-trailer/videoshow/136854655.cms",
-      "title": "Golmaal 5 - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/golmaal-5-official-trailer/videoshow/136854655.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136854655,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/web-series/hindi/adhure-hum-adhure-tum-trailer-video-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-official-trailer-video/videoshow/136855158.cms",
-      "title": "'Adhure Hum Adhure Tum' Trailer: Imran Khan and Bhumi Pednekar starrer 'Adhure Hum Adhure Tum' Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/web-series/hindi/adhure-hum-adhure-tum-trailer-video-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-official-trailer-video/videoshow/136855158.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136855158,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://indiaglitz.com/reality-trailer-kiran-abbavaram-promises-an-emotional-revenge-drama",
-      "title": "Reality Trailer: Kiran Abbavaram Promises an Emotional Revenge Drama",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/reality-trailer-kiran-abbavaram-promises-an-emotional-revenge-drama",
-      "img": "https://i.ytimg.com/vi/X5hr2cT26ZA/hqdefault.jpg",
-      "youtubeId": "X5hr2cT26ZA",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://telugu.indiaglitz.com/movie-news/manoj-manchu-reacts-on-young-hero-removes-his-scenes-dada-trailer-launch-speech-goes-viral",
-      "title": "Manoj Manchu: మనోజ్ సీన్లు కట్ చేసిన యంగ్ హీరో… దాదా ట్రైలర్ రిలీజులో స్పీచ్ వైరల్",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://telugu.indiaglitz.com/movie-news/manoj-manchu-reacts-on-young-hero-removes-his-scenes-dada-trailer-launch-speech-goes-viral",
-      "img": "https://i0.wp.com/telugu.indiaglitz.com/wp-content/uploads/2026/12/manchu-manoj-on-scenes-cut.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-17T11:17:19.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-trailer-unveiled-at-grand-kadapa-event-nandamuri-balakrishna-dominates-as-unchallenged-gangster-deva-netizens-react/articleshow/136806110.cms",
-      "title": "'Dada' trailer unveiled at grand Kadapa event; Nandamuri Balakrishna dominates as unchallenged gangster deva; netizens REACT",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-trailer-unveiled-at-grand-kadapa-event-nandamuri-balakrishna-dominates-as-unchallenged-gangster-deva-netizens-react/articleshow/136806110.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136806145,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
       "id": "https://telugu.indiaglitz.com/movie-news/dada-x-og-netizens-reacts-to-balakrishna-movie-trailer-compares-to-pawan-kalyan-og",
       "title": "Dada X OG: పవన్ 'ఓజీ'లా ఉందేంటి? 'దాదా'లో ఫ్రేమ్ టు ఫ్రేమ్ దించేశారా? వాటీజ్ థిస్ మలినేని?",
       "source": "IndiaGlitz Telugu",
@@ -577,46 +642,6 @@
       "img": "https://i.ytimg.com/vi/xxscwO4JyFQ/hqdefault.jpg",
       "youtubeId": "xxscwO4JyFQ",
       "publishedAt": "2026-12-16T17:13:17.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/king-official-trailer/videoshow/136749936.cms",
-      "title": "King - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/king-official-trailer/videoshow/136749936.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136749936,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/english/narnia-the-magicians-nephew-official-trailer/videoshow/136768234.cms",
-      "title": "Narnia: The Magician's Nephew - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/english/narnia-the-magicians-nephew-official-trailer/videoshow/136768234.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136768234,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/english/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser/videoshow/136754528.cms",
-      "title": "The Lord Of The Rings: The Hunt For Gollum - Official Teaser",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/english/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser/videoshow/136754528.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136754528,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/love-war-official-trailer/videoshow/136626845.cms",
-      "title": "Love & War - Official Trailer",
-      "source": "ETimes Telugu",
-      "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/love-war-official-trailer/videoshow/136626845.cms",
-      "img": "https://static.toiimg.com/thumb/msid-136626845,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "youtubeId": "",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
       "language": "Telugu"
     }
   ],
