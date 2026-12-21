@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:07:42.900Z",
+  "updatedAt": "2026-12-21T16:00:10.036Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,19 +370,19 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-21T14:07:05.168Z",
-      "lastAttemptedAt": "2026-12-21T14:07:05.168Z",
+      "updatedAt": "2026-12-21T15:59:30.134Z",
+      "lastAttemptedAt": "2026-12-21T15:59:30.134Z",
       "items": [
-        {
-          "title": "Watch O.M Operation Mole | Netflix",
-          "url": "https://www.netflix.com/title/82134625",
-          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdljR2OLQI1HMBZAS4KGSpZ9hcnTKISEm5Br0_1yJ5GyPrZNNAMxSKt_ZxGg7zf_CYuJCRKis3Lns3S6D_TgjFISqSF52OiRi3X8.jpg?r=147",
-          "languages": "Telugu"
-        },
         {
           "title": "Watch Scene | Netflix",
           "url": "https://www.netflix.com/title/82685003",
           "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU2gRnMt23H8hYeAXmFmYXRyRDQ35h5mT3lIrwrYF0ZNSxI7PPM073sUNSaY6X8EabeLn86DhzrnxkcR38ngGdMaVveY8hroLsH-.jpg?r=292",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch O.M Operation Mole | Netflix",
+          "url": "https://www.netflix.com/title/82134625",
+          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdljR2OLQI1HMBZAS4KGSpZ9hcnTKISEm5Br0_1yJ5GyPrZNNAMxSKt_ZxGg7zf_CYuJCRKis3Lns3S6D_TgjFISqSF52OiRi3X8.jpg?r=147",
           "languages": "Telugu"
         },
         {
@@ -392,15 +392,15 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Udta Teer | Netflix",
-          "url": "https://www.netflix.com/title/81902060",
-          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbJ_o5jzZ3YySNMIvRCVf1KuK6F7AM5_hi1EuheUEK7c3GAFrkao846nT9pf0n1hg3Cj2ZFdKxpehwy43576F-SrI9lkhkOfZKAI.jpg?r=50d",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Chor Nikal Ke Bhaga 2 | Netflix Official Site",
           "url": "https://www.netflix.com/title/81786740",
           "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaGdvhDj_gWUd3obaJCZeZdjqQXXV51wv1cHT6rrkN07iO3rVkbvzgFnMPydHf-uLpdiqyleW3GNGkDWixuViULmjnGf7vE_173.jpg?r=5cb",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Prahaar - The Nikam Story | Netflix",
+          "url": "https://www.netflix.com/title/83075035",
+          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRc_vsWe4rfWSSKuuNFlUwhZcdjBqHaXpQVnoiVuHFPMaeJJpYDRfBKGJUQf_iWaojEyM0qsbKa7Fb_oLHTubBkbryRNr9I8T0EE.jpg?r=246",
           "languages": "Telugu"
         },
         {
@@ -416,15 +416,15 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Prahaar - The Nikam Story | Netflix",
-          "url": "https://www.netflix.com/title/83075035",
-          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRc_vsWe4rfWSSKuuNFlUwhZcdjBqHaXpQVnoiVuHFPMaeJJpYDRfBKGJUQf_iWaojEyM0qsbKa7Fb_oLHTubBkbryRNr9I8T0EE.jpg?r=246",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Ranabaali | Netflix",
           "url": "https://www.netflix.com/title/81900289",
           "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Hanuman Ansh | Netflix",
+          "url": "https://www.netflix.com/title/83408780",
+          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIY1dF6GAh_sNJgEY37EYxEdpB-qQFF4kxf1OSpjq47Af9pLqSUSZmv6P279JGAv78vp2mIaqsvkXOlB7J6VDpqb6BiMWVNelfK.jpg?r=36a",
           "languages": "Telugu"
         },
         {
@@ -434,9 +434,9 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Hanuman Ansh | Netflix",
-          "url": "https://www.netflix.com/title/83408780",
-          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIY1dF6GAh_sNJgEY37EYxEdpB-qQFF4kxf1OSpjq47Af9pLqSUSZmv6P279JGAv78vp2mIaqsvkXOlB7J6VDpqb6BiMWVNelfK.jpg?r=36a",
+          "title": "Watch Baththa | Netflix",
+          "url": "https://www.netflix.com/title/83064751",
+          "img": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcxH8w2-qDx9AvZR4iM4pQP4cpIu_pDV-IaIwTbDG2x41zFAUcXs5mvE-YgkaUD4__gDh6XDmilO0nWFtGNwzWNLhS_qEhVEjcAg.jpg?r=e7e",
           "languages": "Telugu"
         },
         {
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-21T14:07:26.750Z",
+      "lastAttemptedAt": "2026-12-21T15:59:51.452Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-21T14:07:28.011Z",
+      "lastAttemptedAt": "2026-12-21T15:59:52.706Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-21T14:07:28.209Z",
+      "lastAttemptedAt": "2026-12-21T15:59:52.911Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-21T14:07:37.764Z",
-      "lastAttemptedAt": "2026-12-21T14:07:37.764Z",
+      "updatedAt": "2026-12-21T16:00:04.683Z",
+      "lastAttemptedAt": "2026-12-21T16:00:04.683Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -515,8 +515,8 @@
     },
     "sun-nxt": {
       "status": "ok",
-      "updatedAt": "2026-12-21T14:07:38.995Z",
-      "lastAttemptedAt": "2026-12-21T14:07:38.995Z",
+      "updatedAt": "2026-12-21T16:00:05.919Z",
+      "lastAttemptedAt": "2026-12-21T16:00:05.919Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -529,14 +529,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-21T14:07:40.273Z",
+      "lastAttemptedAt": "2026-12-21T16:00:07.191Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-21T14:07:42.898Z",
-      "lastAttemptedAt": "2026-12-21T14:07:42.898Z",
+      "updatedAt": "2026-12-21T16:00:10.034Z",
+      "lastAttemptedAt": "2026-12-21T16:00:10.034Z",
       "items": [
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
