@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:46:14.109Z",
+  "updatedAt": "2026-12-21T06:06:03.057Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-21T03:45:41.601Z",
-      "lastAttemptedAt": "2026-12-21T03:45:41.602Z",
+      "updatedAt": "2026-12-21T06:05:29.025Z",
+      "lastAttemptedAt": "2026-12-21T06:05:29.025Z",
       "items": [
         {
           "title": "Watch O.M Operation Mole | Netflix",
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-21T03:45:58.652Z",
+      "lastAttemptedAt": "2026-12-21T06:05:45.070Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-21T03:46:00.034Z",
+      "lastAttemptedAt": "2026-12-21T06:05:46.540Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-21T03:46:00.174Z",
+      "lastAttemptedAt": "2026-12-21T06:05:46.735Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-21T03:46:08.495Z",
-      "lastAttemptedAt": "2026-12-21T03:46:08.495Z",
+      "updatedAt": "2026-12-21T06:05:56.109Z",
+      "lastAttemptedAt": "2026-12-21T06:05:56.110Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-20T05:31:52.274Z",
-      "lastAttemptedAt": "2026-12-21T03:46:10.512Z",
+      "lastAttemptedAt": "2026-12-21T06:05:57.948Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-21T03:46:11.770Z",
+      "lastAttemptedAt": "2026-12-21T06:05:59.111Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-21T03:46:14.106Z",
-      "lastAttemptedAt": "2026-12-21T03:46:14.106Z",
+      "updatedAt": "2026-12-21T06:06:03.054Z",
+      "lastAttemptedAt": "2026-12-21T06:06:03.054Z",
       "items": [
         {
           "title": "Watch Hanuman Ansh Full HD Movie Online - Sony LIV",
