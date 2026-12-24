@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cineinsta.com/</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/news</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/buzz</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/box-office-battle.html</loc>
@@ -37,6 +37,14 @@
   </url>
   <url>
     <loc>https://www.cineinsta.com/disclaimer.html</loc>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/reviews/dada</loc>
+    <lastmod>2026-12-24T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cineinsta.com/reviews/king</loc>
+    <lastmod>2026-12-24T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/dune-part-three</loc>
@@ -115,14 +123,6 @@
     <lastmod>2026-11-13T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/reviews/goat</loc>
-    <lastmod>2026-11-12T00:00:00.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/the-traitors-telugu-review-all-episodes-mind-games-betrayals-and-high-stakes-drama</loc>
-    <lastmod>2026-11-07T00:00:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.cineinsta.com/reviews/scene</loc>
     <lastmod>2026-11-06T00:00:00.000Z</lastmod>
   </url>
@@ -151,28 +151,20 @@
     <lastmod>2026-10-17T00:00:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.cineinsta.com/reviews/crazy-kalyanam</loc>
-    <lastmod>2026-10-16T00:00:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.cineinsta.com/reviews/mookuthi-amman-2-maha-sakthi</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cineinsta.com/reviews/dada</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/donga-naa-koduku</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/g-o-a-t</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/reviews/</loc>
-    <lastmod>2026-12-24T04:43:03.481Z</lastmod>
+    <lastmod>2026-12-24T13:11:43.982Z</lastmod>
   </url>
   <url>
     <loc>https://www.cineinsta.com/trailers/pocket-rockkets-trailer-two-youngsters-gambling-and-a-sri-lanka-adventure</loc>
