@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:21:20.837Z",
+  "updatedAt": "2026-12-27T12:36:16.293Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -55,8 +55,138 @@
   ],
   "movies": [
     {
-      "id": "ram-charan-teases-collaboration-for-rc18-with-debut-production-house",
-      "title": "Ram Charan Teases Collaboration for RC18 with Debut Production House",
+      "id": "dada-encounters-early-box-office-challenges-following-opening-day",
+      "title": "Dada Encounters Early Box Office Challenges Following Opening Day",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/dada-1-4.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "superstar-mahesh-babu-extends-appreciation-to-idupu-kayitham-team",
+      "title": "Superstar Mahesh Babu Extends Appreciation to Idupu Kayitham Team",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/mahesh-babu-praises-idupu-kayitham-team-1798371853194-1798371853910.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "chiranjeevi-s-fresh-appearance-in-kaaka-sparks-viral-sensation-online",
+      "title": "Chiranjeevi's Fresh Appearance in Kaaka Sparks Viral Sensation Online",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/kAKKA.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "icon-star-allu-arjun-rumored-to-adopt-a-spiritual-avatar",
+      "title": "Icon Star Allu Arjun Rumored to Adopt a Spiritual Avatar",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/allu-arjun-to-don-this-avatar-1798365421523-1798365422131.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "c-kalyan-secures-re-election-as-film-chamber-president",
+      "title": "C. Kalyan Secures Re-Election as Film Chamber President",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/c-kalyan-elected-as-film-chamber-president-again-1798364956447-1798364956709.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "mahesh-babu-praises-culturally-rooted-narrative-of-idupu-kayitham",
+      "title": "Mahesh Babu Praises Culturally Rooted Narrative of Idupu Kayitham",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Mahesh-Babu.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "monster-glimpse-released-by-telugu-director",
+      "title": "Monster Glimpse Released by Telugu Director",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/salman-khan-monster.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "toxic-ott-release-status-current-industry-queries",
+      "title": "Toxic OTT Release Status: Current Industry Queries",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/08/Toxic-3.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "kiran-abbavaram-s-film-crosses-rs-25-crore-in-just-two-days",
+      "title": "Kiran Abbavaram's Film Crosses Rs. 25 Crore in Just Two Days",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Reality-8.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "casting-conversations-around-irandu-vaanam-and-mamitha-baiju",
+      "title": "Casting Conversations Around Irandu Vaanam and Mamitha Baiju",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Rendu-Aakashalu-Review.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "potential-collaboration-ahead-for-ram-charan-and-his-debut-banner",
+      "title": "Potential Collaboration Ahead for Ram Charan and His Debut Banner",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Ram-Charan-1-1.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -68,8 +198,8 @@
       }
     },
     {
-      "id": "nani-extends-praise-to-rendu-aakashalu-calling-it-magical",
-      "title": "Nani Extends Praise to Rendu Aakashalu, Calling It Magical",
+      "id": "actor-nani-shares-appreciative-review-of-rendu-aakashalu",
+      "title": "Actor Nani Shares Appreciative Review of Rendu Aakashalu",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Rendu-Aakas.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -81,8 +211,8 @@
       }
     },
     {
-      "id": "prabhas-dives-into-high-octane-sequences-for-spirit",
-      "title": "Prabhas Dives Into High-Octane Sequences for Spirit",
+      "id": "prabhas-dives-into-intense-action-sequences-for-spirit-shoot",
+      "title": "Prabhas Dives Into Intense Action Sequences For Spirit Shoot",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/05/Spirit.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -94,8 +224,8 @@
       }
     },
     {
-      "id": "shraddha-kapoor-s-eetha-attains-superhit-status",
-      "title": "Shraddha Kapoor's Eetha Attains Superhit Status",
+      "id": "shraddha-kapoor-starrer-eetha-declared-a-superhit",
+      "title": "Shraddha Kapoor Starrer Eetha Declared a Superhit",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Eetha.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -107,21 +237,8 @@
       }
     },
     {
-      "id": "idupu-kayitham-project-continues-moving-forward",
-      "title": "Idupu Kayitham Project Continues Moving Forward",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Idupu-Kayitham-collections.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "director-expresses-support-for-telangana-centric-ramayana-adaptation",
-      "title": "Director Expresses Support for Telangana-Centric Ramayana Adaptation",
+      "id": "filmmaker-lends-support-to-a-telangana-version-of-ramayana",
+      "title": "Filmmaker Lends Support to a Telangana Version of Ramayana",
       "img": "https://cdn.gulte.com/wp-content/uploads/2022/07/Venu_Udugula_Virata_Parvam.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -133,8 +250,8 @@
       }
     },
     {
-      "id": "rendu-aakashalu-earns-praise-as-a-brilliant-love-story",
-      "title": "Rendu Aakashalu Earns Praise as a Brilliant Love Story",
+      "id": "cineinsta-review-rendu-aakashalu-emerges-as-a-beautiful-love-story",
+      "title": "Cineinsta Review: Rendu Aakashalu Emerges As a Beautiful Love Story",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/rendu-aakashalu-hori-48e63810-fdd3-11f1-836a-1587fc9b7d22.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -146,8 +263,8 @@
       }
     },
     {
-      "id": "examining-regional-cinema-strategies-malayalam-content-and-telugu-audiences",
-      "title": "Examining Regional Cinema Strategies: Malayalam Content and Telugu Audiences",
+      "id": "examining-regional-cinema-tastes-malayalam-strategies-and-telugu-mass-audiences",
+      "title": "Examining Regional Cinema Tastes: Malayalam Strategies and Telugu Mass Audiences",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Tollywood.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -159,8 +276,8 @@
       }
     },
     {
-      "id": "ram-charan-and-director-nag-ashwin-reportedly-in-talks-for-rc18",
-      "title": "Ram Charan and Director Nag Ashwin Reportedly in Talks for RC18",
+      "id": "is-ram-charan-collaborating-with-nag-ashwin-for-rc18",
+      "title": "Is Ram Charan Collaborating With Nag Ashwin for RC18?",
       "img": "https://www.telugu360.com/wp-content/uploads/2024/07/ram-charan-and-nag-ashwin.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -172,8 +289,8 @@
       }
     },
     {
-      "id": "celebration-in-the-industry-talented-singer-and-actress-tie-the-knot",
-      "title": "Celebration in the Industry: Talented Singer and Actress Tie the Knot",
+      "id": "celebration-in-cinema-talented-singer-and-cute-actress-tie-the-knot",
+      "title": "Celebration in Cinema: Talented Singer and Cute Actress Tie the Knot",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/kavya-Kalyan-ram-kala-bhairava-6.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -185,9 +302,9 @@
       }
     },
     {
-      "id": "swift-action-taken-to-avert-further-controversy",
-      "title": "Swift Action Taken to Avert Further Controversy",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/King-Review.jpeg",
+      "id": "adivi-sesh-officially-returns-as-agent-gopi-in-g2-with-a-confirmed-release-date",
+      "title": "Adivi Sesh Officially Returns As Agent Gopi In G2 With A Confirmed Release Date",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/g2-releasedate-dec2626.jpg",
       "language": "Telugu",
       "buzzScore": 27,
       "status": "COOLING",
@@ -198,171 +315,54 @@
       }
     },
     {
-      "id": "rashmika-mandanna-s-mysaa-requires-greater-promotional-momentum",
-      "title": "Rashmika Mandanna's Mysaa Requires Greater Promotional Momentum",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Mysaa-1.webp",
+      "id": "reality",
+      "title": "Reality",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Reality-Review.jpeg",
       "language": "Telugu",
-      "buzzScore": 27,
+      "buzzScore": 25,
       "status": "COOLING",
       "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
+        "news": 0,
+        "reviews": 1,
         "trailers": 0
       }
     },
     {
-      "id": "exploring-vishakha-kajal-aggarwal-s-telugu-web-series-on-jiohotstar",
-      "title": "Exploring Vishakha: Kajal Aggarwal's Telugu Web Series on JioHotstar",
+      "id": "vishakha",
+      "title": "Vishakha",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Vishaka-1.webp",
       "language": "Telugu",
-      "buzzScore": 27,
+      "buzzScore": 25,
       "status": "COOLING",
       "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
+        "news": 0,
+        "reviews": 1,
         "trailers": 0
       }
     },
     {
-      "id": "kiran-shares-vision-behind-family-centric-film-reality",
-      "title": "Kiran Shares Vision Behind Family-Centric Film Reality",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Kiran-reality-numbers.jpg",
+      "id": "rendu-aakashalu",
+      "title": "Rendu Aakashalu",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Rendu-Aakashalu-Review.webp",
       "language": "Telugu",
-      "buzzScore": 27,
+      "buzzScore": 25,
       "status": "COOLING",
       "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
+        "news": 0,
+        "reviews": 1,
         "trailers": 0
       }
     },
     {
-      "id": "naveen-polishetty-teams-up-with-mythri-movie-makers-for-new-family-entertainer",
-      "title": "Naveen Polishetty Teams Up With Mythri Movie Makers for New Family Entertainer",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2025/11/Naveen-Polishetty.webp",
+      "id": "dada",
+      "title": "Dada",
+      "img": "https://www-greatandhra-com.imagibyte.sortdcdn.net/wp-content/uploads/2026/12/dada7.jpg",
       "language": "Telugu",
-      "buzzScore": 27,
+      "buzzScore": 25,
       "status": "COOLING",
       "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "salman-khan-s-monster-pre-look-unveiled-with-action-sneak-peek-expected-soon",
-      "title": "Salman Khan's Monster Pre-Look Unveiled with Action Sneak Peek Expected Soon",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Monster.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "industry-buzz-points-to-a-lady-director-launching-balakrishna-s-daughter-tejaswini",
-      "title": "Industry Buzz Points to a Lady Director Launching Balakrishna’s Daughter Tejaswini",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Tejaswini.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "janhvi-kapoor-clarifies-she-has-no-south-films-in-her-current-lineup",
-      "title": "Janhvi Kapoor Clarifies She Has No South Films in Her Current Lineup",
-      "img": "https://www.telugu360.com/wp-content/uploads/2025/10/Janhvi-Kapoor.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "adivi-sesh-s-spy-thriller-goodachari-2-gets-official-march-2027-release-date",
-      "title": "Adivi Sesh's Spy Thriller Goodachari 2 Gets Official March 2027 Release Date",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/goodachari.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "naveen-polishetty-locks-next-project-with-mythri-movie-makers",
-      "title": "Naveen Polishetty Locks Next Project With Mythri Movie Makers",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/12/naveenvsnaveen-dec2626.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "navigating-the-inevitable-controversies-surrounding-shah-rukh-khan-releases",
-      "title": "Navigating the Inevitable Controversies Surrounding Shah Rukh Khan Releases",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/King-Controversy.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "analyzing-the-dynamic-of-naveen-collaborations-in-recent-cinema-trends",
-      "title": "Analyzing the Dynamic of Naveen Collaborations in Recent Cinema Trends",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/naveen-polishetty-mythri.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "ka-opens-to-remarkable-box-office-numbers-on-day-one",
-      "title": "KA Opens to Remarkable Box Office Numbers on Day One",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Kiran-reality-numbers.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "looking-back-at-tollywood-the-most-trolled-directors-of-2026",
-      "title": "Looking Back at Tollywood: The Most Trolled Directors of 2026",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/tollywoods-most-trolled-directors-in-2026.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
+        "news": 0,
+        "reviews": 1,
         "trailers": 0
       }
     }
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-27T06:20:45.017Z",
-      "lastAttemptedAt": "2026-12-27T06:20:45.017Z",
+      "updatedAt": "2026-12-27T12:35:37.045Z",
+      "lastAttemptedAt": "2026-12-27T12:35:37.045Z",
       "items": [
         {
           "title": "Watch O.M Operation Mole | Netflix",
@@ -404,15 +404,15 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Vishwanath & Sons | Netflix",
-          "url": "https://www.netflix.com/title/82034837",
-          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Hail Mary | Netflix",
           "url": "https://www.netflix.com/title/83192182",
           "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTzBuWgWsbEZ3BwxyvrR1Y9mVdfliEEbf2obd8lm6RW2847noomP29bSpD_Oeoza1x1QWFknux6xjaURm209mfct29qG-lSjOsaR.jpg?r=d6f",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Vishwanath & Sons | Netflix",
+          "url": "https://www.netflix.com/title/82034837",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
           "languages": "Telugu"
         },
         {
@@ -428,21 +428,21 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Chor Nikal Ke Bhaga 2 | Netflix Official Site",
-          "url": "https://www.netflix.com/title/81786740",
-          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaGdvhDj_gWUd3obaJCZeZdjqQXXV51wv1cHT6rrkN07iO3rVkbvzgFnMPydHf-uLpdiqyleW3GNGkDWixuViULmjnGf7vE_173.jpg?r=5cb",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Hanuman Ansh | Netflix",
           "url": "https://www.netflix.com/title/83408780",
           "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIY1dF6GAh_sNJgEY37EYxEdpB-qQFF4kxf1OSpjq47Af9pLqSUSZmv6P279JGAv78vp2mIaqsvkXOlB7J6VDpqb6BiMWVNelfK.jpg?r=36a",
           "languages": "Telugu"
         },
         {
-          "title": "Watch The Paradise | Netflix",
-          "url": "https://www.netflix.com/title/82134615",
-          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFCgxVsXBj3DFIc59rq8ddWDfU7a5quWhErEPhni5yQ1aHPhV3ieexy9oxNGnfQmjMoEVpgcPq6rhbQEagnX_dKnnbOCp1I5Spk.jpg?r=05d",
+          "title": "Watch Chor Nikal Ke Bhaga 2 | Netflix Official Site",
+          "url": "https://www.netflix.com/title/81786740",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaGdvhDj_gWUd3obaJCZeZdjqQXXV51wv1cHT6rrkN07iO3rVkbvzgFnMPydHf-uLpdiqyleW3GNGkDWixuViULmjnGf7vE_173.jpg?r=5cb",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Dhurandhar The Revenge (Raw & Undekha) | Netflix",
+          "url": "https://www.netflix.com/title/82813021",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaoGiZmucCRw8W54iHIvlFN430rh-_waKYdkLgHXVMleM0bw_b-_g3lYXad5e0l2OGrRmZYJsoQ6sGh3ur82VBO6CGefii6vrCRM.jpg?r=0d8",
           "languages": "Telugu"
         }
       ]
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-27T06:21:02.218Z",
+      "lastAttemptedAt": "2026-12-27T12:35:55.530Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-27T06:21:03.569Z",
+      "lastAttemptedAt": "2026-12-27T12:35:57.086Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T06:21:04.361Z",
+      "lastAttemptedAt": "2026-12-27T12:35:57.314Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-27T06:21:14.182Z",
-      "lastAttemptedAt": "2026-12-27T06:21:14.182Z",
+      "updatedAt": "2026-12-27T12:36:08.544Z",
+      "lastAttemptedAt": "2026-12-27T12:36:08.544Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-25T22:27:05.128Z",
-      "lastAttemptedAt": "2026-12-27T06:21:16.168Z",
+      "lastAttemptedAt": "2026-12-27T12:36:10.402Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T06:21:17.467Z",
+      "lastAttemptedAt": "2026-12-27T12:36:12.061Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-27T06:21:20.835Z",
-      "lastAttemptedAt": "2026-12-27T06:21:20.835Z",
+      "updatedAt": "2026-12-27T12:36:16.291Z",
+      "lastAttemptedAt": "2026-12-27T12:36:16.291Z",
       "items": [
         {
           "title": "Watch Haiwaan Full HD Movie Online - Sony LIV",
