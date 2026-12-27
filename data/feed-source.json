@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-26T21:20:01.175Z",
+  "updatedAt": "2026-12-27T03:59:45.940Z",
   "language": "Telugu",
   "news": [
+    {
+      "id": "https://www.123telugu.com/mnews/rc18-ram-charan-to-reunite-with-his-debut-banner-after-20-years-hk.html",
+      "title": "RC18: Ram Charan to Reunite with His Debut Banner After 20 Years?",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు RC18: Ram Charan to Reunite with His Debut Banner After 20...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/rc18-ram-charan-to-reunite-with-his-debut-banner-after-20-years-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Ram-Charan-1-1.webp",
+      "publishedAt": "2026-12-27T02:30:58.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/nani-reviews-rendu-aakashalu-says-it-worked-like-magic-hk.html",
+      "title": "Nani Reviews Rendu Aakashalu: Says It “Worked Like Magic”",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Nani Reviews Rendu Aakashalu: Says It...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/nani-reviews-rendu-aakashalu-says-it-worked-like-magic-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Rendu-Aakas.webp",
+      "publishedAt": "2026-12-27T01:30:13.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
     {
       "id": "https://www.123telugu.com/mnews/spirit-shoot-update-prabhas-gets-into-crazy-action-mode-avd.html",
       "title": "Spirit shoot update: Prabhas gets into crazy action mode",
@@ -307,28 +329,6 @@
       "url": "https://www.telugu360.com/rendu-aakasalu-movie-review/",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Rendu-Aakasalu-Movie-Review.jpg",
       "publishedAt": "2026-12-26T03:15:55.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/megastars-kaaka-hype-reaches-new-heights-with-latest-glimpse-special-song-up-next-prp.html",
-      "title": "Megastar's Kaaka: Hype reaches new heights with latest glimpse; special song up next",
-      "summary": "Megastar’s Kaaka: Hype reaches new heights with latest glimpse; special song up next Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/megastars-kaaka-hype-reaches-new-heights-with-latest-glimpse-special-song-up-next-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/kaaka.webp",
-      "publishedAt": "2026-12-26T01:30:53.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://indiaglitz.com/adivi-sesh-and-emraan-hashmis-g2-set-for-march-2027-release",
-      "title": "Adivi Sesh and Emraan Hashmi’s G2 Set for March 2027 Release",
-      "summary": "| IndiaGlitz Home Bollywood Tamil Telugu Malayalam Kannada हिन्दी தமிழ் తెలుగు മലയാളം ಕನ್ನಡ Download App Menu Home Movie News Headlines Actress Reviews Previews Trailers Home Movie News Headlines Actress Reviews...",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/adivi-sesh-and-emraan-hashmis-g2-set-for-march-2027-release",
-      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2026/12/g2-release-date.jpg",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     }
@@ -911,12 +911,12 @@
       "t": "Bhogi",
       "l": "Telugu",
       "releaseDate": "2026-11-27",
-      "rating": "1.83/5",
+      "rating": "1.63/5",
       "img": "https://www-greatandhra-com.imagibyte.sortdcdn.net/wp-content/uploads/2026/10/bhogi4.jpg",
       "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
       "u": "https://www.greatandhra.com/movies/reviews/bhogi-movie-review-tired-formula-tests-patience/",
       "aggregator": {
-        "average": 1.83,
+        "average": 1.63,
         "sources": [
           {
             "source": "GreatAndhra",
@@ -932,8 +932,8 @@
           },
           {
             "source": "M9.news",
-            "rating": null,
-            "ratingText": "Not available",
+            "rating": 1,
+            "ratingText": "1/5",
             "url": "https://www.m9.news/reviews/bhogi-2026-telugu-movie-review-rating/"
           },
           {
