@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:01:05.881Z",
+  "updatedAt": "2026-12-27T06:21:20.837Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-27T04:00:28.606Z",
-      "lastAttemptedAt": "2026-12-27T04:00:28.606Z",
+      "updatedAt": "2026-12-27T06:20:45.017Z",
+      "lastAttemptedAt": "2026-12-27T06:20:45.017Z",
       "items": [
         {
           "title": "Watch O.M Operation Mole | Netflix",
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-27T04:00:46.947Z",
+      "lastAttemptedAt": "2026-12-27T06:21:02.218Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-27T04:00:48.536Z",
+      "lastAttemptedAt": "2026-12-27T06:21:03.569Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T04:00:48.982Z",
+      "lastAttemptedAt": "2026-12-27T06:21:04.361Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-27T04:00:59.937Z",
-      "lastAttemptedAt": "2026-12-27T04:00:59.937Z",
+      "updatedAt": "2026-12-27T06:21:14.182Z",
+      "lastAttemptedAt": "2026-12-27T06:21:14.182Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-25T22:27:05.128Z",
-      "lastAttemptedAt": "2026-12-27T04:01:01.802Z",
+      "lastAttemptedAt": "2026-12-27T06:21:16.168Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T04:01:03.182Z",
+      "lastAttemptedAt": "2026-12-27T06:21:17.467Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-27T04:01:05.879Z",
-      "lastAttemptedAt": "2026-12-27T04:01:05.879Z",
+      "updatedAt": "2026-12-27T06:21:20.835Z",
+      "lastAttemptedAt": "2026-12-27T06:21:20.835Z",
       "items": [
         {
           "title": "Watch Haiwaan Full HD Movie Online - Sony LIV",
