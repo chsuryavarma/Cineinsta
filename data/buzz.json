@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:36:16.293Z",
+  "updatedAt": "2026-12-27T13:51:42.389Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-27T12:35:37.045Z",
-      "lastAttemptedAt": "2026-12-27T12:35:37.045Z",
+      "updatedAt": "2026-12-27T13:51:03.467Z",
+      "lastAttemptedAt": "2026-12-27T13:51:03.467Z",
       "items": [
         {
           "title": "Watch O.M Operation Mole | Netflix",
@@ -434,15 +434,15 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Chor Nikal Ke Bhaga 2 | Netflix Official Site",
-          "url": "https://www.netflix.com/title/81786740",
-          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaGdvhDj_gWUd3obaJCZeZdjqQXXV51wv1cHT6rrkN07iO3rVkbvzgFnMPydHf-uLpdiqyleW3GNGkDWixuViULmjnGf7vE_173.jpg?r=5cb",
-          "languages": "Telugu"
-        },
-        {
           "title": "Watch Dhurandhar The Revenge (Raw & Undekha) | Netflix",
           "url": "https://www.netflix.com/title/82813021",
           "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaoGiZmucCRw8W54iHIvlFN430rh-_waKYdkLgHXVMleM0bw_b-_g3lYXad5e0l2OGrRmZYJsoQ6sGh3ur82VBO6CGefii6vrCRM.jpg?r=0d8",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Chor Nikal Ke Bhaga 2 | Netflix Official Site",
+          "url": "https://www.netflix.com/title/81786740",
+          "img": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaGdvhDj_gWUd3obaJCZeZdjqQXXV51wv1cHT6rrkN07iO3rVkbvzgFnMPydHf-uLpdiqyleW3GNGkDWixuViULmjnGf7vE_173.jpg?r=5cb",
           "languages": "Telugu"
         }
       ]
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-27T12:35:55.530Z",
+      "lastAttemptedAt": "2026-12-27T13:51:21.184Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-27T12:35:57.086Z",
+      "lastAttemptedAt": "2026-12-27T13:51:22.558Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T12:35:57.314Z",
+      "lastAttemptedAt": "2026-12-27T13:51:22.882Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-27T12:36:08.544Z",
-      "lastAttemptedAt": "2026-12-27T12:36:08.544Z",
+      "updatedAt": "2026-12-27T13:51:34.128Z",
+      "lastAttemptedAt": "2026-12-27T13:51:34.128Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-25T22:27:05.128Z",
-      "lastAttemptedAt": "2026-12-27T12:36:10.402Z",
+      "lastAttemptedAt": "2026-12-27T13:51:36.249Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-27T12:36:12.061Z",
+      "lastAttemptedAt": "2026-12-27T13:51:37.673Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-27T12:36:16.291Z",
-      "lastAttemptedAt": "2026-12-27T12:36:16.291Z",
+      "updatedAt": "2026-12-27T13:51:42.388Z",
+      "lastAttemptedAt": "2026-12-27T13:51:42.388Z",
       "items": [
         {
           "title": "Watch Haiwaan Full HD Movie Online - Sony LIV",
