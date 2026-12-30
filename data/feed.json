@@ -1,11 +1,134 @@
 {
-  "updatedAt": "2026-12-29T23:02:09.960Z",
+  "updatedAt": "2026-12-30T04:44:18.677Z",
   "language": "Telugu",
   "news": [
     {
+      "id": "https://www.123telugu.com/mnews/from-raaka-sets-to-goa-allu-arjun-parties-with-tamannaah-rakul-and-friends-hk.html",
+      "title": "Allu Arjun Shifts From Raaka Sets to Goa Gathering With Tamannaah and Rakul",
+      "summary": "Allu Arjun transitions from the working sets of Raaka to a celebratory gathering in Goa, where he is joined by industry peers Tamannaah Bhatia, Rakul Preet Singh, and other friends.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/from-raaka-sets-to-goa-allu-arjun-parties-with-tamannaah-rakul-and-friends-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Allu-arjun-2.webp",
+      "publishedAt": "2026-12-30T04:37:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Popular Telugu cinema star Allu Arjun has been spotted enjoying a getaway in Goa. Moving away from the active production environment of Raaka sets, the actor took time off to unwind alongside fellow prominent film personalities.",
+        "The casual gathering featured notable industry figures including Tamannaah Bhatia and Rakul Preet Singh, alongside a close circle of friends. Such off-screen get-togethers frequently offer a glimpse into the strong camaraderie shared among prominent names in the Indian film fraternity during breaks from hectic shooting schedules.",
+        "As anticipation continues to build around his upcoming cinematic commitments, this social outing highlights the actor's brief respite in Goa before returning to rigorous professional obligations."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Allu Arjun transitions from the working sets of Raaka to a celebratory gathering in Goa, where he is joined by industry peers Tamannaah Bhatia, Rakul Preet Singh, and other friends.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/from-raaka-sets-to-goa-allu-arjun-parties-with-tamannaah-rakul-and-friends-hk.html"
+    },
+    {
+      "id": "https://www.telugu360.com/baahubali-the-eternal-war-record-budget-for-an-animated-film/",
+      "title": "Baahubali: The Eternal War Targets Record-Breaking Animation Budget",
+      "summary": "The animated feature Baahubali: The Eternal War is generating massive industry buzz with reports of an unprecedented financial backing, setting a new benchmark for animation budgets in Indian cinema.",
+      "source": "Telugu360",
+      "url": "https://www.telugu360.com/baahubali-the-eternal-war-record-budget-for-an-animated-film/",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Baahubali-The-Eternal-War-Part-1.jpg",
+      "publishedAt": "2026-12-30T04:08:13.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "The cinematic universe spawned by the landmark Baahubali franchise continues to expand, with new developments emerging around the animated project titled Baahubali: The Eternal War.",
+        "Industry circles are noting the unprecedented scale of the production, driven by a record-breaking budget specifically allocated for an animated feature film. This massive financial commitment underscores the growing ambition of Indian studios to elevate domestic animation to global standards.",
+        "Further details regarding production timelines and distribution plans are awaited as the project progresses under this monumental investment."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "The animated feature Baahubali: The Eternal War is generating massive industry buzz with reports of an unprecedented financial backing, setting a new benchmark for animation budgets in Indian cinema.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "Telugu360"
+      ],
+      "originalUrl": "https://www.telugu360.com/baahubali-the-eternal-war-record-budget-for-an-animated-film/"
+    },
+    {
+      "id": "https://telugucinema.com/news/kaaka-chiranjeevi-unleashes-his-folk-swagger-in-bangaaru-ravanamma",
+      "title": "Chiranjeevi Channels Folk Swagger in Bangaaru Ravanamma",
+      "summary": "Megastar Chiranjeevi is turning heads by showcasing his distinct folk swagger in the track Bangaaru Ravanamma from the upcoming project Kaaka.",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/kaaka-chiranjeevi-unleashes-his-folk-swagger-in-bangaaru-ravanamma",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/bangaruravanamma-dec3026.jpg",
+      "publishedAt": "2026-12-30T03:41:15.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Renowned Telugu cinema icon Chiranjeevi has captured audience attention with his vibrant performance style in the newly highlighted track Bangaaru Ravanamma, associated with the upcoming project Kaaka.",
+        "The actor leans heavily into traditional folk aesthetics, bringing his signature energy and unmatched swagger to the forefront. This creative choice has quickly become a major talking point among fans and followers of traditional-themed cinematic numbers.",
+        "As promotional materials continue to roll out for Kaaka, the spotlight remains firmly on Chiranjeevi's dynamic screen presence and ability to command folk-centric musical sequences with ease."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Megastar Chiranjeevi is turning heads by showcasing his distinct folk swagger in the track Bangaaru Ravanamma from the upcoming project Kaaka.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "TeluguCinema"
+      ],
+      "originalUrl": "https://telugucinema.com/news/kaaka-chiranjeevi-unleashes-his-folk-swagger-in-bangaaru-ravanamma"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/kaaka-amid-bangaru-ravanamma-hungama-heres-the-latest-update-hk.html",
+      "title": "Latest Updates Emerge Regarding Kaaka Amid Bangaru Ravanamma Hungama",
+      "summary": "Fresh updates surrounding the film project Kaaka have surfaced amidst the ongoing attention on Bangaru Ravanamma. Cinephiles are keeping a close watch as new developments unfold for these Tollywood projects.",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/kaaka-amid-bangaru-ravanamma-hungama-heres-the-latest-update-hk.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/kaaka-9.webp",
+      "publishedAt": "2026-12-30T02:31:55.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "Fresh updates regarding the movie project titled Kaaka have made their way to cinema enthusiasts. This news arrives while considerable buzz and attention remain focused on Bangaru Ravanamma.",
+        "As the industry and fans track these cinematic updates, further announcements regarding the progress of Kaaka are anticipated. Followers of Telugu cinema continue to monitor how these concurrent developments will shape the release landscapes for both titles."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "Fresh updates surrounding the film project Kaaka have surfaced amidst the ongoing attention on Bangaru Ravanamma. Cinephiles are keeping a close watch as new developments unfold for these Tollywood projects.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "123telugu"
+      ],
+      "originalUrl": "https://www.123telugu.com/mnews/kaaka-amid-bangaru-ravanamma-hungama-heres-the-latest-update-hk.html"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/3/132292/spirit-pre-teaser-creates-massive-buzz.html",
+      "title": "Prabhas Starrer Spirit Generates Massive Hype with Pre-Teaser Buzz",
+      "summary": "The pre-teaser for the upcoming Prabhas film Spirit has generated significant excitement and anticipation among fans. Anticipation continues to build as audiences await further promotional material.",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/3/132292/spirit-pre-teaser-creates-massive-buzz.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/spirit-pre-teaser-creates-massive-buzz-1798596883537-1798596883930.jpg",
+      "publishedAt": "2026-12-30T02:14:46.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema",
+      "body": [
+        "The cinematic landscape is buzzing as the pre-teaser for the upcoming project Spirit, starring Prabhas, creates a massive wave of excitement. Fans have expressed high enthusiasm following the initial promotional buzz surrounding the film.",
+        "This strong early reaction highlights the substantial anticipation trailing the project. As enthusiasm builds, followers look forward to official glimpses and updates regarding the film's production and promotional rollout."
+      ],
+      "editorial": "Cineinsta",
+      "reviewStatus": "approved",
+      "dek": "The pre-teaser for the upcoming Prabhas film Spirit has generated significant excitement and anticipation among fans. Anticipation continues to build as audiences await further promotional material.",
+      "keyFacts": [],
+      "cineinstaContext": "",
+      "sources": [
+        "CineJosh"
+      ],
+      "originalUrl": "https://www.cinejosh.com/news/3/132292/spirit-pre-teaser-creates-massive-buzz.html"
+    },
+    {
       "id": "https://www.123telugu.com/mnews/vaishnavi-chaitanyas-tamil-debut-film-hello-kadhal-locks-ott-date-hk.html",
-      "title": "Vaishnavi Chaitanya's Tamil Debut 'Hello Kadhal' Finalizes OTT Premiere",
-      "summary": "Vaishnavi Chaitanya is making her entry into the Tamil film industry with Hello Kadhal, which has now officially locked its upcoming digital streaming platform date. Fans looking forward to her maiden Tamil project can anticipate catching the movie online soon.",
+      "title": "Vaishnavi Chaitanya's Tamil Debut Hello Kadhal Finalizes OTT Release Date",
+      "summary": "Vaishnavi Chaitanya is set to make her Tamil film debut with Hello Kadhal, which has officially locked its digital streaming premiere date. Fans looking forward to the project can now anticipate its upcoming OTT release.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/vaishnavi-chaitanyas-tamil-debut-film-hello-kadhal-locks-ott-date-hk.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-15-1.webp",
@@ -13,13 +136,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Actor Vaishnavi Chaitanya is officially making her debut in Tamil cinema with the upcoming feature film titled Hello Kadhal. The project has generated considerable interest as it marks a notable cross-industry step for the performer.",
-        "In the latest development, the makers have locked an OTT release date for the movie. Digital streaming updates indicate that the feature will soon be accessible to audiences on a major online platform.",
-        "As the digital premiere approaches, followers of the actor and Tamil cinema enthusiasts alike can prepare to watch the film from the comfort of their homes following its theatrical or direct-to-digital schedule."
+        "Actor Vaishnavi Chaitanya is expanding her cinematic reach with her upcoming Tamil debut feature, Hello Kadhal. The project has officially locked its digital streaming partner and OTT premiere date.",
+        "This upcoming digital release provides audiences with a convenient way to watch the feature from home. The transition to a streaming platform marks an important milestone for the film's post-theatrical or direct digital availability."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Vaishnavi Chaitanya is making her entry into the Tamil film industry with Hello Kadhal, which has now officially locked its upcoming digital streaming platform date. Fans looking forward to her maiden Tamil project can anticipate catching the movie online soon.",
+      "dek": "Vaishnavi Chaitanya is set to make her Tamil film debut with Hello Kadhal, which has officially locked its digital streaming premiere date. Fans looking forward to the project can now anticipate its upcoming OTT release.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -29,8 +151,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/kaaka-pawan-kalyan-gave-this-advice-to-bobby-for-megastar-chiranjeevis-film-prp.html",
-      "title": "Pawan Kalyan Shared Specific Guidance With Director Bobby for Megastar Chiranjeevi's Project",
-      "summary": "Director Bobby recently received specific advice from Pawan Kalyan regarding Megastar Chiranjeevi's upcoming film. This behind-the-scenes creative interaction highlights the collaborative and supportive atmosphere surrounding the movie production.",
+      "title": "Pawan Kalyan Shared Key Advice with Director Bobby for Megastar Chiranjeevi's Project",
+      "summary": "Insights have emerged revealing the advice Pawan Kalyan shared with director Bobby concerning Megastar Chiranjeevi's film. The guidance provides an interesting behind-the-scenes look into the collaborative Telugu film fraternity.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/kaaka-pawan-kalyan-gave-this-advice-to-bobby-for-megastar-chiranjeevis-film-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/04/Pawan-Kalyan-Chiranjeevi-Bo.webp",
@@ -38,13 +160,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "In an interesting behind-the-scenes revelation for cinema fans, actor and leader Pawan Kalyan has shared creative advice with director Bobby. The discussion centered on a movie starring Megastar Chiranjeevi.",
-        "Such exchanges between prominent figures in the film community often provide unique insights into how major Telugu cinema projects take shape. The guidance offered by Pawan Kalyan adds an extra layer of anticipation for Megastar Chiranjeevi's venture.",
-        "As production and promotional details for the film continue to unfold, industry observers and fans will certainly keep an eye on how these creative discussions translate onto the big screen."
+        "Interesting behind-the-scenes details have surfaced regarding Megastar Chiranjeevi's film directed by Bobby. Reports indicate that Pawan Kalyan offered specific advice to filmmaker Bobby during the project's journey.",
+        "Such interactions underscore the close-knit nature of the Telugu film industry, where prominent actors frequently share perspectives on creative directions. Fans have welcomed this piece of trivia concerning the collaborative dynamics behind major star-driven ventures."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Director Bobby recently received specific advice from Pawan Kalyan regarding Megastar Chiranjeevi's upcoming film. This behind-the-scenes creative interaction highlights the collaborative and supportive atmosphere surrounding the movie production.",
+      "dek": "Insights have emerged revealing the advice Pawan Kalyan shared with director Bobby concerning Megastar Chiranjeevi's film. The guidance provides an interesting behind-the-scenes look into the collaborative Telugu film fraternity.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -54,8 +175,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/bangaaru-ravanamma-from-kaaka-a-massive-treat-to-the-masses-by-megastar-chiranjeevi-prp.html",
-      "title": "Bangaaru Ravanamma from Kaaka Delivers Mass Appeal Featuring Megastar Chiranjeevi",
-      "summary": "The musical track Bangaaru Ravanamma from the upcoming film Kaaka has emerged as a major mass entertainer for fans of Megastar Chiranjeevi. Promising high-energy elements, the track aims to cater directly to moviegoers looking for a grand theatrical spectacle.",
+      "title": "Megastar Chiranjeevi Set to Deliver a Mass Treat With 'Bangaaru Ravanamma' From 'Kaaka'",
+      "summary": "Megastar Chiranjeevi is gearing up to offer a massive treat to cinema audiences and mass movie fans with the track 'Bangaaru Ravanamma' from the project 'Kaaka'. The upcoming release has generated considerable excitement among followers of the prominent star.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/bangaaru-ravanamma-from-kaaka-a-massive-treat-to-the-masses-by-megastar-chiranjeevi-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-10-2.webp",
@@ -63,13 +184,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The promotional campaign for the upcoming movie Kaaka has heated up with the release of the track titled Bangaaru Ravanamma. Centered around Megastar Chiranjeevi, the song is being celebrated as a massive treat for mass movie enthusiasts.",
-        "With high-energy beats and star-driven presentation, tracks of this nature are designed to captivate audiences and elevate the commercial appeal of the project. The response to the song highlights the enduring box-office pull and screen presence of Megastar Chiranjeevi.",
-        "As more updates emerge regarding Kaaka, musical releases like Bangaaru Ravanamma play a crucial role in building momentum and excitement ahead of the film's full debut."
+        "Megastar Chiranjeevi is ready to delight fans and mass movie enthusiasts with a brand new musical and visual offering. The upcoming track titled 'Bangaaru Ravanamma' from the project 'Kaaka' is being highlighted as a massive treat tailored specifically for the masses.",
+        "As anticipation builds around the project, details surrounding the specific release and rollout of 'Bangaaru Ravanamma' continue to grab attention across entertainment circles. Fans of the prominent actor are eagerly anticipating how the mass feast will unfold on screen.",
+        "The collaboration involving Chiranjeevi for this particular segment under the banner of 'Kaaka' underscores the continuous appeal of commercial cinema spectacles. Moviegoers and followers of the star look forward to further updates regarding the release."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "The musical track Bangaaru Ravanamma from the upcoming film Kaaka has emerged as a major mass entertainer for fans of Megastar Chiranjeevi. Promising high-energy elements, the track aims to cater directly to moviegoers looking for a grand theatrical spectacle.",
+      "dek": "Megastar Chiranjeevi is gearing up to offer a massive treat to cinema audiences and mass movie fans with the track 'Bangaaru Ravanamma' from the project 'Kaaka'. The upcoming release has generated considerable excitement among followers of the prominent star.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -79,8 +200,8 @@
     },
     {
       "id": "https://www.gulte.com/movienews/450548/bangaaru-ravanamma-mega-mass-feast",
-      "title": "Bangaaru Ravanamma Emerges As A Mega Mass Feast",
-      "summary": "Bangaaru Ravanamma has captured the attention of movie enthusiasts as an upcoming mega mass cinematic feast. Fans are keeping a close watch on further developments surrounding this exciting project.",
+      "title": "Bangaaru Ravanamma Promises a Mega Mass Feast for Fans",
+      "summary": "The upcoming musical release 'Bangaaru Ravanamma' is generating significant buzz as a mega mass feast for audiences. Followers of commercial cinema are looking forward to the exciting presentation.",
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/450548/bangaaru-ravanamma-mega-mass-feast",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/kaaka-song.jpg",
@@ -88,12 +209,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The film titled Bangaaru Ravanamma has been making waves among cinema lovers and trade circles alike. Touted as a major mass entertainer, the project has generated significant curiosity regarding its core premise and presentation.",
-        "As anticipation builds for more official updates, followers of regional cinema are eager to see how this high-energy feature shapes up. The combination of its striking title and mass appeal elements positions it as a noteworthy venture to watch."
+        "The entertainment circuit is buzzing with excitement over the upcoming presentation titled 'Bangaaru Ravanamma'. Billed as a mega mass feast, the project is capturing the attention of movie enthusiasts who enjoy high-octane commercial entertainers.",
+        "While specific details continue to emerge, the project has already established strong anticipation among fans eagerly tracking major cinematic updates. Such mass offerings traditionally hold a significant place in mainstream cinema promotions.",
+        "Audiences are keeping a close eye on further announcements regarding 'Bangaaru Ravanamma' as the promotional cycle advances, highlighting the ongoing demand for larger-than-life cinematic experiences."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Bangaaru Ravanamma has captured the attention of movie enthusiasts as an upcoming mega mass cinematic feast. Fans are keeping a close watch on further developments surrounding this exciting project.",
+      "dek": "The upcoming musical release 'Bangaaru Ravanamma' is generating significant buzz as a mega mass feast for audiences. Followers of commercial cinema are looking forward to the exciting presentation.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -103,8 +225,8 @@
     },
     {
       "id": "https://www.gulte.com/movienews/450475/kollywood-in-2026-a-true-golden-period",
-      "title": "Kollywood Eyes A True Golden Period In 2026",
-      "summary": "Tamil cinema is anticipated to experience a true golden period by the year 2026. Industry observers and movie lovers are looking forward to a remarkable lineup of films and creative milestones during this timeframe.",
+      "title": "Looking Ahead at Kollywood in 2026: Anticipating a Golden Period",
+      "summary": "Industry discussions are already looking toward the year 2026 for Kollywood, with projections pointing toward a true golden period for the Tamil film industry. Cinephiles and trade analysts are anticipating a remarkable lineup of films and developments.",
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/450475/kollywood-in-2026-a-true-golden-period",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Kollywood-2026-rewind.jpg",
@@ -112,12 +234,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The Tamil film industry, commonly known as Kollywood, is projected to enter a remarkable phase of growth and artistic achievement by 2026. Expectations are running high for a slate of releases that could redefine industry standards.",
-        "With filmmakers and artists preparing major projects for the coming years, cinephiles have plenty of reasons to anticipate an exceptional era of storytelling and box-office momentum in Tamil cinema."
+        "Discussions surrounding the future of Tamil cinema have turned toward the year 2026, with early observations labeling it as a potential golden period for Kollywood. Industry watchers are closely monitoring the trajectory of upcoming productions and strategic shifts within the market.",
+        "While exact project slates continue to take shape, the forward-looking sentiment highlights a strong wave of optimism among creators and audiences alike. Such phases typically bring forth high-profile collaborations and notable cinematic milestones.",
+        "As the industry moves closer to 2026, the expectations for quality content, major box-office milestones, and artistic achievements in Kollywood remain exceptionally high."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Tamil cinema is anticipated to experience a true golden period by the year 2026. Industry observers and movie lovers are looking forward to a remarkable lineup of films and creative milestones during this timeframe.",
+      "dek": "Industry discussions are already looking toward the year 2026 for Kollywood, with projections pointing toward a true golden period for the Tamil film industry. Cinephiles and trade analysts are anticipating a remarkable lineup of films and developments.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -127,8 +250,8 @@
     },
     {
       "id": "https://www.gulte.com/movienews/450535/sandeep-reddy-vangas-new-year-ritual-is-loading",
-      "title": "Sandeep Reddy Vanga's New Year Ritual On The Horizon",
-      "summary": "Filmmaker Sandeep Reddy Vanga is gearing up for his anticipated New Year ritual. Followers of the acclaimed director are eagerly anticipating what he has in store for the occasion.",
+      "title": "Sandeep Reddy Vanga's New Year Ritual Gears Up for Release",
+      "summary": "Filmmaker Sandeep Reddy Vanga is preparing for his anticipated New Year ritual, generating curiosity among movie buffs and followers of his work. The annual tradition has become a talking point within the film community.",
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/450535/sandeep-reddy-vangas-new-year-ritual-is-loading",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/01/spirit-rumours.jpg",
@@ -136,12 +259,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Renowned director Sandeep Reddy Vanga is once again drawing attention as preparations for his trademark New Year ritual appear to be underway. The filmmaker has previously engaged audiences with timely updates and announcements around the turn of the year.",
-        "As details remain under wraps, cinephiles and fans of the director are keeping a keen eye out for any official drops or surprises that might accompany the seasonal tradition."
+        "Renowned filmmaker Sandeep Reddy Vanga is preparing to unveil his customary New Year update, sparking keen interest across cinematic circles. The director's recurring ritual has steadily turned into a widely anticipated event for fans and industry observers.",
+        "As followers await the specifics of this year's announcement, discussions regarding his upcoming creative ventures continue to trend. Such targeted updates offer filmmakers a direct channel to engage with their core audience during significant calendar milestones.",
+        "Further details regarding the exact nature of the New Year ritual are expected to drop soon, keeping supporters on high alert for fresh announcements from the director."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Filmmaker Sandeep Reddy Vanga is gearing up for his anticipated New Year ritual. Followers of the acclaimed director are eagerly anticipating what he has in store for the occasion.",
+      "dek": "Filmmaker Sandeep Reddy Vanga is preparing for his anticipated New Year ritual, generating curiosity among movie buffs and followers of his work. The annual tradition has become a talking point within the film community.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -151,8 +275,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/asareeri-fahadh-faasil-and-meiyazhagan-directors-film-postponed-prp.html",
-      "title": "Fahadh Faasil Starrer Asareeri Postponed",
-      "summary": "The upcoming film Asareeri, featuring Fahadh Faasil and directed by the maker of Meiyazhagan, has officially been postponed. Fans will have to wait a bit longer for the release of this anticipated project.",
+      "title": "Fahadh Faasil and Meiyazhagan Director's Asareeri Faces Delay",
+      "summary": "The upcoming film Asareeri, featuring Fahadh Faasil and directed by the Meiyazhagan filmmaker, has officially been postponed. Fans tracking the project will need to await further updates regarding a revised schedule.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/asareeri-fahadh-faasil-and-meiyazhagan-directors-film-postponed-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Asareeri.webp",
@@ -160,12 +284,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The Malayalam cinema project Asareeri, starring prominent actor Fahadh Faasil and helmed by the director of Meiyazhagan, has encountered a delay in its schedule. Official reports confirm that the film's release has been postponed.",
-        "The postponement affects an eagerly awaited collaboration that had generated considerable excitement among film enthusiasts following the director's previous work. Further announcements regarding a revised schedule are expected in due course."
+        "The much-anticipated cinematic project Asareeri, starring prominent actor Fahadh Faasil and helmed by the director of Meiyazhagan, has encountered a postponement in its timeline.",
+        "Asareeri has generated considerable curiosity among cinema enthusiasts due to its notable primary cast and creative team. However, the latest updates confirm that the film's schedule has been pushed back.",
+        "Further announcements from the production team are expected to clarify the revised plans and future rollout for Asareeri."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "The upcoming film Asareeri, featuring Fahadh Faasil and directed by the maker of Meiyazhagan, has officially been postponed. Fans will have to wait a bit longer for the release of this anticipated project.",
+      "dek": "The upcoming film Asareeri, featuring Fahadh Faasil and directed by the Meiyazhagan filmmaker, has officially been postponed. Fans tracking the project will need to await further updates regarding a revised schedule.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -175,8 +300,8 @@
     },
     {
       "id": "https://www.cinejosh.com/news/1/132287/adugulo-adugu-racing-for-release.html",
-      "title": "Adugulo Adugu Gears Up For An Upcoming Theatrical Launch",
-      "summary": "The upcoming film Adugulo Adugu is reportedly racing toward its official release, generating anticipation among movie enthusiasts and industry trackers alike.",
+      "title": "Adugulo Adugu Moves Forward Toward Theatrical Launch",
+      "summary": "The upcoming movie Adugulo Adugu is reportedly moving forward quickly as it races toward its scheduled release. Film enthusiasts can anticipate more announcements as the promotional timeline gathers momentum.",
       "source": "CineJosh",
       "url": "https://www.cinejosh.com/news/1/132287/adugulo-adugu-racing-for-release.html",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/inji-vellam-adugulo-adugu-racing-for-release-1798556255915-1798556256274.jpg",
@@ -184,13 +309,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The upcoming cinematic venture Adugulo Adugu is actively racing toward its release. Updates indicate that the project is picking up significant pace as it prepares to arrive for audiences.",
-        "While specific release calendars are still unfolding, the momentum surrounding the project points to an impending arrival. Cinephiles are keeping a close watch on further announcements regarding the schedule.",
-        "As the title moves forward in its release race, supporters look forward to official confirmations detailing when the movie will finally hit the big screens."
+        "The film Adugulo Adugu is actively making headway as it gears up for its theatrical debut. Industry updates indicate that the project is racing toward its upcoming release.",
+        "With momentum building for Adugulo Adugu, followers of the project are looking forward to further promotional materials and official release details from the team."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "The upcoming film Adugulo Adugu is reportedly racing toward its official release, generating anticipation among movie enthusiasts and industry trackers alike.",
+      "dek": "The upcoming movie Adugulo Adugu is reportedly moving forward quickly as it races toward its scheduled release. Film enthusiasts can anticipate more announcements as the promotional timeline gathers momentum.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -200,8 +324,8 @@
     },
     {
       "id": "https://telugucinema.com/news/pawan-kalyan-embraces-his-natural-look-without-hesitation",
-      "title": "Pawan Kalyan Confidently Embraces Natural Look Without Hair Dye",
-      "summary": "Prominent Telugu cinema figure Pawan Kalyan has caught attention by choosing to embrace his natural look and uncolored hair without any hesitation.",
+      "title": "Pawan Kalyan Steps Out Confidently With Natural Look",
+      "summary": "Renowned actor Pawan Kalyan has caught attention by choosing to embrace his natural, un-dyed hair look without any hesitation. The prominent star's appearance has become a talking point among fans and cinema observers.",
       "source": "TeluguCinema",
       "url": "https://telugucinema.com/news/pawan-kalyan-embraces-his-natural-look-without-hesitation",
       "img": "https://telugucinema.com/wp-content/uploads/2026/12/pawankalyangundu-dec2926.jpg",
@@ -209,13 +333,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Renowned personality Pawan Kalyan has drawn notice by openly opting to embrace his natural appearance. The actor-politician has chosen to go without hair dye, showcasing his authentic look without hesitation.",
-        "This straightforward approach to his personal presentation has resonated with observers and followers across the entertainment sphere, highlighting a comfortable and authentic persona.",
-        "Public figures adopting their natural look often spark conversations among fans, and this latest update regarding Kalyan's style choice has naturally captured the interest of daily entertainment followers."
+        "Prominent actor Pawan Kalyan has recently drawn notice for confidently embracing his natural appearance. The star chose to step out without using hair dye, showing no hesitation about sporting his natural look.",
+        "This update has resonated widely among fans and followers who closely track the actor's public appearances and personal style choices."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Prominent Telugu cinema figure Pawan Kalyan has caught attention by choosing to embrace his natural look and uncolored hair without any hesitation.",
+      "dek": "Renowned actor Pawan Kalyan has caught attention by choosing to embrace his natural, un-dyed hair look without any hesitation. The prominent star's appearance has become a talking point among fans and cinema observers.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -225,8 +348,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/adugu-adugulo-vijay-sethupathi-countdown-begins-for-release-prp.html",
-      "title": "Vijay Sethupathi and Sai Pallavi Captivate in New Adugu Adugulo Poster",
-      "summary": "A fresh promotional poster for Adugu Adugulo features Vijay Sethupathi and Sai Pallavi looking striking together as the countdown to release begins.",
+      "title": "Vijay Sethupathi and Sai Pallavi Spark Interest in Adugu Adugulo Poster",
+      "summary": "A fresh poster for Adugu Adugulo featuring Vijay Sethupathi and Sai Pallavi has been unveiled, presenting a striking look as the countdown to the film's release begins. Fans are eagerly anticipating the arrival of the project following this latest promotional drop.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/adugu-adugulo-vijay-sethupathi-countdown-begins-for-release-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/1-2.webp",
@@ -234,13 +357,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "A brand new promotional poster for the upcoming film Adugu Adugulo has been revealed, showcasing lead actors Vijay Sethupathi and Sai Pallavi looking wonderful together.",
-        "With the fresh visual now public, the official countdown toward the movie's release has officially begun. Fans have been quick to notice the striking pairing and chemistry highlighted in the promotional material.",
-        "As anticipation builds with each new promotional asset, viewers eagerly await further updates and the eventual theatrical arrival of the project."
+        "The upcoming film Adugu Adugulo has shared a brand-new poster highlighting its lead actors, Vijay Sethupathi and Sai Pallavi, who appear wonderful together in the newly released promotional material.",
+        "With the release countdown officially underway, the latest poster has successfully captured the attention of moviegoers and increased excitement surrounding the project's arrival.",
+        "As the countdown continues, audiences can expect more updates and promotional content leading up to the premiere of Adugu Adugulo."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "A fresh promotional poster for Adugu Adugulo features Vijay Sethupathi and Sai Pallavi looking striking together as the countdown to release begins.",
+      "dek": "A fresh poster for Adugu Adugulo featuring Vijay Sethupathi and Sai Pallavi has been unveiled, presenting a striking look as the countdown to the film's release begins. Fans are eagerly anticipating the arrival of the project following this latest promotional drop.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -250,8 +373,8 @@
     },
     {
       "id": "https://telugucinema.com/news/pocket-rockkets-is-more-about-emotions-than-bambling-director-rudra-atri",
-      "title": "Director Rudra Atri Stresses Emotional Core of Pocket Rockkets",
-      "summary": "Director Rudra Atri has opened up about Pocket Rockkets, emphasizing that the project focuses significantly more on deep emotions than gambling.",
+      "title": "Director Rudra Atri Sheds Light on Pocket Rockkets",
+      "summary": "Director Rudra Atri has shared insights into his project Pocket Rockkets, emphasizing that the cinematic work focuses deeply on human emotions rather than gambling elements.",
       "source": "TeluguCinema",
       "url": "https://telugucinema.com/news/pocket-rockkets-is-more-about-emotions-than-bambling-director-rudra-atri",
       "img": "https://telugucinema.com/wp-content/uploads/2026/12/rudraatri-dec2926.jpg",
@@ -259,13 +382,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Filmmaker Rudra Atri has shared insights regarding the creative vision behind Pocket Rockkets. According to the director, the core of the movie leans heavily into human emotions rather than focusing on gambling elements.",
-        "The clarification from the director helps shape audience expectations ahead of the film's release, steering the narrative focus toward character depth and dramatic resonance.",
-        "As filmmakers discuss the underlying themes of their projects, these details offer audiences a clearer understanding of what to expect when experiencing the film."
+        "Director Rudra Atri has opened up about the core essence of his cinematic venture, Pocket Rockkets. According to the filmmaker, the project is designed to resonate primarily through its emotional core rather than focusing on gambling elements.",
+        "As discussions around the project continue within the industry, Atri's clarification highlights the thematic direction of the film. By prioritizing emotional depth, the director aims to connect with audiences on a more personal and character-driven level.",
+        "The creative vision behind Pocket Rockkets underscores a distinct narrative approach by Rudra Atri. Movie enthusiasts and followers of Telugu cinema will be watching closely to see how these emotional themes unfold on screen."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Director Rudra Atri has opened up about Pocket Rockkets, emphasizing that the project focuses significantly more on deep emotions than gambling.",
+      "dek": "Director Rudra Atri has shared insights into his project Pocket Rockkets, emphasizing that the cinematic work focuses deeply on human emotions rather than gambling elements.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -275,8 +398,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/king-box-office-srks-film-adds-just-rs-31-68-crore-on-first-monday-hk.html",
-      "title": "King First Monday Box Office Performance Reflects SRK Stardom",
-      "summary": "Shah Rukh Khan's movie King has recorded a collection of Rs. 31.68 crore on its first Monday at the box office. The figures highlight the continued commercial pull of the star as the theatrical run progresses into the weekdays.",
+      "title": "King Box Office Collections: SRK Starrer Collects Rs. 31.68 Crore on First Monday",
+      "summary": "Shah Rukh Khan's film King has recorded a collection of Rs. 31.68 crore on its first Monday at the box office, continuing its theatrical run.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/king-box-office-srks-film-adds-just-rs-31-68-crore-on-first-monday-hk.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/10/King-1.webp",
@@ -284,13 +407,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The box office journey for Shah Rukh Khan's latest cinematic outing, King, has achieved a notable milestone with its first Monday collections. The film successfully added Rs. 31.68 crore to its overall tally during the start of the typical weekday business cycle.",
-        "Box office figures of this scale on a first Monday indicate sustained audience interest following the initial weekend run. Industry observers closely monitor weekday numbers to gauge a movie's holding power and long-term theatrical potential.",
-        "As King continues its box office run, these latest figures reinforce Shah Rukh Khan's strong standing at the commercial ticket counters, marking another notable chapter in his box office trajectory."
+        "The box office journey of Shah Rukh Khan's starrer King has reached its first Monday, pulling in a collection of Rs. 31.68 crore. The figures mark the continued commercial performance of the film following its initial release phase.",
+        "Box office numbers for prominent releases are closely tracked to gauge audience reception and staying power during the crucial weekday window. With this latest addition, King adds to its cumulative box office standing.",
+        "Trade trackers and film enthusiasts continue to monitor the daily earnings of the SRK-starrer as it progresses through its theatrical run in cinemas."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Shah Rukh Khan's movie King has recorded a collection of Rs. 31.68 crore on its first Monday at the box office. The figures highlight the continued commercial pull of the star as the theatrical run progresses into the weekdays.",
+      "dek": "Shah Rukh Khan's film King has recorded a collection of Rs. 31.68 crore on its first Monday at the box office, continuing its theatrical run.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -300,8 +423,8 @@
     },
     {
       "id": "https://www.cinejosh.com/news/1/132284/new-year-weekend-new-movies-arriving-on-ott.html",
-      "title": "New Year Weekend Brings Fresh OTT Movie Releases",
-      "summary": "A fresh lineup of new movies is heading to various streaming platforms just in time for the New Year weekend. Viewers looking for digital entertainment options can choose from these newly arriving titles.",
+      "title": "New Year Weekend Brings Fresh OTT Releases",
+      "summary": "Audiences looking to catch new films on streaming platforms during the New Year weekend have fresh options arriving on various OTT services.",
       "source": "CineJosh",
       "url": "https://www.cinejosh.com/news/1/132284/new-year-weekend-new-movies-arriving-on-ott.html",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/new-year-weekend-new-movies-arriving-on-ott-1798544456586-1798544458357.jpg",
@@ -309,13 +432,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The New Year weekend brings an exciting wave of fresh cinematic content for audiences turning to digital platforms. Major streaming services are updating their catalogs with new movie releases to cater to holiday viewers.",
-        "With multiple titles arriving on OTT platforms during this festive weekend, movie enthusiasts have a wide range of fresh viewing options to explore from the comfort of their homes.",
-        "This strategic scheduling highlights how streaming platforms continue to leverage holiday weekends to premiere new content and capture high viewership engagement."
+        "As the New Year weekend approaches, streaming platforms are welcoming a fresh lineup of new movies. Viewers looking for entertainment options can explore newly arrived titles across various digital services.",
+        "The timing of these OTT arrivals aligns with the holiday weekend, offering cinema fans plenty of choices to watch films from the comfort of their homes. Streaming premieres continue to be a primary destination for weekend viewing.",
+        "Further updates on specific titles and streaming details are available for audiences planning their holiday watchlists."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "A fresh lineup of new movies is heading to various streaming platforms just in time for the New Year weekend. Viewers looking for digital entertainment options can choose from these newly arriving titles.",
+      "dek": "Audiences looking to catch new films on streaming platforms during the New Year weekend have fresh options arriving on various OTT services.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -325,8 +448,8 @@
     },
     {
       "id": "https://www.cinejosh.com/news/1/132283/ram-gopal-varma-mocks-directors.html",
-      "title": "Maverick Filmmaker Ram Gopal Varma Mocks Industry Directors",
-      "summary": "Renowned filmmaker Ram Gopal Varma has drawn attention within the film community by mocking fellow directors. Known for his outspoken views, the maverick director's latest comments have sparked discussion.",
+      "title": "Maverick Filmmaker Ram Gopal Varma Mocks Directors",
+      "summary": "Maverick director Ram Gopal Varma has drawn attention with his recent remarks mocking fellow filmmakers, adding to his history of outspoken commentary.",
       "source": "CineJosh",
       "url": "https://www.cinejosh.com/news/1/132283/ram-gopal-varma-mocks-directors.html",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/ram-gopal-varma-mocks-directors-1798544109524-1798544111275.jpg",
@@ -334,12 +457,13 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Maverick director Ram Gopal Varma has once again stirred conversations in the film industry with public remarks mocking other directors. Known for his unconventional perspectives and unfiltered opinions, his statements frequently draw notice from cinephiles and industry insiders alike.",
-        "Such commentary from prominent filmmakers often highlights ongoing creative debates within the cinema community, reflecting distinct viewpoints on filmmaking styles and industry practices."
+        "Known for his outspoken and unconventional views, maverick director Ram Gopal Varma has once again grabbed headlines. The filmmaker recently directed mocking remarks toward fellow directors.",
+        "Varma's commentary often sparks discussion within the film fraternity and among cinema followers. His latest remarks continue a pattern of public statements that frequently capture industry attention.",
+        "As the comments circulate, they highlight the ongoing dialogue and reactions surrounding the outspoken director's perspectives on the filmmaking community."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Renowned filmmaker Ram Gopal Varma has drawn attention within the film community by mocking fellow directors. Known for his outspoken views, the maverick director's latest comments have sparked discussion.",
+      "dek": "Maverick director Ram Gopal Varma has drawn attention with his recent remarks mocking fellow filmmakers, adding to his history of outspoken commentary.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -349,8 +473,8 @@
     },
     {
       "id": "https://www.gulte.com/movienews/450482/srks-overseas-box-office-streak-is-unstoppable",
-      "title": "Shah Rukh Khan Continues Unstoppable Overseas Box Office Streak",
-      "summary": "Shah Rukh Khan continues to dominate international markets with another powerful box office streak. The actor's global box office performance highlights his massive overseas fan base and enduring box office appeal.",
+      "title": "Shah Rukh Khan Continues Unstoppable Overseas Box Office Run",
+      "summary": "Shah Rukh Khan continues to dominate international markets with his powerful box office streak. The superstar's overseas performance remains exceptionally strong.",
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/450482/srks-overseas-box-office-streak-is-unstoppable",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/Shahrukh-Khan-6-edited.jpg",
@@ -358,12 +482,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The global box office dominance of Shah Rukh Khan remains unmatched as he extends his remarkable overseas streak. International audiences continue to turn out in large numbers for his cinematic projects.",
-        "This consistent international performance underscores the actor's vast global reach and the strong appetite for his films among overseas moviegoers, cementing his legacy as a global cinematic icon."
+        "Shah Rukh Khan is once again proving his unmatched pulling power at the international box office. Industry updates indicate that the actor is maintaining an unstoppable streak across overseas territories.",
+        "The continuing box office momentum highlights his enduring global appeal and strong popularity among international moviegoers. Fans abroad continue to turn out in large numbers for his cinematic projects."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Shah Rukh Khan continues to dominate international markets with another powerful box office streak. The actor's global box office performance highlights his massive overseas fan base and enduring box office appeal.",
+      "dek": "Shah Rukh Khan continues to dominate international markets with his powerful box office streak. The superstar's overseas performance remains exceptionally strong.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -373,8 +497,8 @@
     },
     {
       "id": "https://www.123telugu.com/mnews/ram-charans-rc17-mamitha-baiju-puts-a-condition-before-sukumar-prp.html",
-      "title": "Mamitha Baiju's Specific Condition for Ram Charan and Sukumar's RC17",
-      "summary": "Actor Mamitha Baiju has reportedly placed a specific condition before director Sukumar regarding her potential involvement in the upcoming film RC17, starring Ram Charan.",
+      "title": "Mamitha Baiju's Specific Condition for Ram Charan's RC17 with Sukumar",
+      "summary": "Actor Mamitha Baiju has reportedly laid down a condition before director Sukumar for the upcoming film RC17, starring Ram Charan.",
       "source": "123telugu",
       "url": "https://www.123telugu.com/mnews/ram-charans-rc17-mamitha-baiju-puts-a-condition-before-sukumar-prp.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Ram-Charan-and-Mamitha.webp",
@@ -382,13 +506,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "The upcoming collaborative project tentatively titled RC17, which brings together actor Ram Charan and director Sukumar, is currently drawing significant attention regarding its casting decisions. Recent updates indicate that actor Mamitha Baiju has placed a particular condition before the director for her potential inclusion in the venture.",
-        "As anticipation builds around the film's progress, details surrounding the negotiations and casting choices continue to capture the interest of movie enthusiasts tracking the development of RC17. Neither the creators nor the actor have officially detailed the exact nature of the condition yet.",
-        "Such casting updates remain central to the early stages of major star-driven cinematic projects, highlighting how talent discussions shape high-profile films. We will keep following updates as the production moves forward."
+        "Casting discussions for the much-anticipated project RC17, starring Ram Charan and directed by Sukumar, have brought new developments to light. Actor Mamitha Baiju has reportedly put forward a specific condition regarding her involvement in the movie.",
+        "As the film continues to generate significant industry buzz, details surrounding the final cast agreements and Sukumar's upcoming directorial venture are eagerly awaited by fans and trade analysts alike."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Actor Mamitha Baiju has reportedly placed a specific condition before director Sukumar regarding her potential involvement in the upcoming film RC17, starring Ram Charan.",
+      "dek": "Actor Mamitha Baiju has reportedly laid down a condition before director Sukumar for the upcoming film RC17, starring Ram Charan.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -398,8 +521,8 @@
     },
     {
       "id": "https://www.telugu360.com/double-treat-from-ntr-in-2027/",
-      "title": "A Double Treat Awaits Fans of NTR in the Year 2027",
-      "summary": "Moviegoers and fans of NTR have a major cinematic lineup to look forward to, with reports pointing toward a double treat scheduled for the year 2027.",
+      "title": "Jr NTR Set for a Massive Double Treat for Fans in 2027",
+      "summary": "Jr NTR is reportedly gearing up to deliver a double treat for his followers in the year 2027. Movie enthusiasts can anticipate multiple major releases.",
       "source": "Telugu360",
       "url": "https://www.telugu360.com/double-treat-from-ntr-in-2027/",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/12/NTR.jpg",
@@ -407,13 +530,12 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Followers of actor NTR have reason to anticipate major cinematic releases following recent indications of a double treat lined up for the year 2027. Such multi-release announcements significantly elevate expectations among the actor's fan base and the broader film community.",
-        "While specific narrative details and timeline schedules remain under wraps, the prospect of experiencing multiple projects from the prominent star within a single calendar year highlights a busy upcoming production schedule. These developments underline the scale of cinematic output anticipated from leading actors.",
-        "As further details emerge regarding the 2027 projects, industry observers will be tracking how these releases fit into the actor's broader professional slate."
+        "Prominent Telugu cinema star Jr NTR is drawing attention with reports pointing toward a massive double treat for audiences in 2027. The development suggests an eventful year ahead for the actor's growing lineup.",
+        "Fans of the star have plenty to look forward to as further details about these planned projects emerge. Such multi-release slates underline the busy schedules of top-tier talent in contemporary cinema."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Moviegoers and fans of NTR have a major cinematic lineup to look forward to, with reports pointing toward a double treat scheduled for the year 2027.",
+      "dek": "Jr NTR is reportedly gearing up to deliver a double treat for his followers in the year 2027. Movie enthusiasts can anticipate multiple major releases.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
@@ -423,8 +545,8 @@
     },
     {
       "id": "https://www.gulte.com/movienews/450471/stop-blaming-modi-bhakts-learn-from-dhurandhar-rgv",
-      "title": "RGV Weighs In: Stop Blaming Modi Bhakts and Learn From Dhurandhar",
-      "summary": "Filmmaker Ram Gopal Varma has shared his perspective on social and political discourse, advising critics to stop assigning blame and instead learn from Dhurandhar.",
+      "title": "Ram Gopal Varma Weighs In With Dhurandhar Reference",
+      "summary": "Filmmaker Ram Gopal Varma has shared fresh commentary, advising people to stop placing blame and instead learn from Dhurandhar.",
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/450471/stop-blaming-modi-bhakts-learn-from-dhurandhar-rgv",
       "img": "https://cdn.gulte.com/wp-content/uploads/2026/02/RGV-ranveer-.jpg",
@@ -432,169 +554,18 @@
       "language": "Telugu",
       "category": "Telugu Cinema",
       "body": [
-        "Filmmaker Ram Gopal Varma has once again drawn attention with his recent commentary on public discourse, advising critics to stop blaming Modi bhakts and instead draw lessons from Dhurandhar. The remarks quickly sparked discussion across various platforms regarding contemporary public reactions and perspectives.",
-        "Known for his outspoken views on social and political matters, the director's latest statement adds to a long line of public commentaries addressing cultural and political phenomena. Such commentary frequently ignites debate among observers and followers alike.",
-        "As public discourse continues to evolve around these topics, viewpoints from prominent film personalities like Varma frequently capture widespread media interest."
+        "Filmmaker Ram Gopal Varma has once again grabbed attention with his latest remarks. Taking to public discussions, he advised critics to halt blame games and instead draw lessons from Dhurandhar.",
+        "Known for his outspoken opinions on various subjects, Varma's latest commentary adds to the ongoing conversations within entertainment and social circles."
       ],
       "editorial": "Cineinsta",
       "reviewStatus": "approved",
-      "dek": "Filmmaker Ram Gopal Varma has shared his perspective on social and political discourse, advising critics to stop assigning blame and instead learn from Dhurandhar.",
+      "dek": "Filmmaker Ram Gopal Varma has shared fresh commentary, advising people to stop placing blame and instead learn from Dhurandhar.",
       "keyFacts": [],
       "cineinstaContext": "",
       "sources": [
         "Gulte"
       ],
       "originalUrl": "https://www.gulte.com/movienews/450471/stop-blaming-modi-bhakts-learn-from-dhurandhar-rgv"
-    },
-    {
-      "id": "https://www.telugu360.com/allu-arjuns-raaka-sci-fi-vs-intense-periodic-drama/",
-      "title": "Allu Arjun's Project Explores Sci-Fi and Periodic Drama Elements",
-      "summary": "Actor Allu Arjun is associated with a project titled Raaka, which touches upon sci-fi and intense periodic drama concepts. The developing venture highlights exciting thematic directions for the prominent star.",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/allu-arjuns-raaka-sci-fi-vs-intense-periodic-drama/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/09/RAAKA.jpg",
-      "publishedAt": "2026-12-29T07:06:48.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Telugu cinema star Allu Arjun is currently drawing attention regarding a project known as Raaka. Discussions around the film indicate a fascinating tonal intersection involving science fiction and intense periodic drama elements.",
-        "As details continue to emerge about this venture, the premise underlines an ambitious creative direction for the actor. Blending futuristic sci-fi concepts with a gripping periodic backdrop promises a unique cinematic experience for fans.",
-        "While further confirmations regarding the full cast, crew, and official production schedules are awaited, the concept alone has successfully sparked considerable interest across the film community."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Actor Allu Arjun is associated with a project titled Raaka, which touches upon sci-fi and intense periodic drama concepts. The developing venture highlights exciting thematic directions for the prominent star.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "Telugu360"
-      ],
-      "originalUrl": "https://www.telugu360.com/allu-arjuns-raaka-sci-fi-vs-intense-periodic-drama/"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/the-short-film-that-landed-mamitha-baiju-a-role-in-irandu-vaanam-hk.html",
-      "title": "How a Short Film Secured Mamitha Baiju's Role in Irandu Vaanam",
-      "summary": "Mamitha Baiju's career journey took a significant step forward when her work in a short film helped secure her a casting opportunity in the upcoming project Irandu Vaanam.",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/the-short-film-that-landed-mamitha-baiju-a-role-in-irandu-vaanam-hk.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/ColourPadam.webp",
-      "publishedAt": "2026-12-29T06:33:25.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Actor Mamitha Baiju has earned a notable casting breakthrough, landing a role in the upcoming movie Irandu Vaanam. Her entry into the project was reportedly facilitated by her performance in a prior short film.",
-        "The transition from short-form digital content to a feature film underscores the growing impact of diverse mediums in discovering acting talent for mainstream cinema. Short films continue to serve as crucial stepping stones for performers seeking prominent feature roles.",
-        "With her involvement in Irandu Vaanam now confirmed, audiences and industry observers look forward to seeing her performance on the big screen."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Mamitha Baiju's career journey took a significant step forward when her work in a short film helped secure her a casting opportunity in the upcoming project Irandu Vaanam.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "123telugu"
-      ],
-      "originalUrl": "https://www.123telugu.com/mnews/the-short-film-that-landed-mamitha-baiju-a-role-in-irandu-vaanam-hk.html"
-    },
-    {
-      "id": "https://www.telugu360.com/prabhas-blockbuster-calendar-makes-2027-beyond-special/",
-      "title": "Prabhas Lines Up Major Blockbusters for 2027 and Beyond",
-      "summary": "Pan-India star Prabhas has a packed calendar of major feature films stretching into 2027 and beyond, setting up a blockbuster future for his fans.",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/prabhas-blockbuster-calendar-makes-2027-beyond-special/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Prabhas.jpg",
-      "publishedAt": "2026-12-29T06:16:40.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Leading actor Prabhas is positioning himself for a busy slate of cinematic releases, with a lineup extending well into 2027 and beyond. His upcoming schedule highlights a series of high-profile commitments in the entertainment industry.",
-        "This extensive calendar of blockbusters underscores the actor's continued high demand and major drawing power at the box office. Fans and trade analysts alike are tracking his future projects with immense anticipation.",
-        "As production updates unfold for these upcoming films, the coming years are shaping up to be a significant period for the star's cinematic journey."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Pan-India star Prabhas has a packed calendar of major feature films stretching into 2027 and beyond, setting up a blockbuster future for his fans.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "Telugu360"
-      ],
-      "originalUrl": "https://www.telugu360.com/prabhas-blockbuster-calendar-makes-2027-beyond-special/"
-    },
-    {
-      "id": "https://www.telugu360.com/sankranthi-releases-sree-vishnu-ahead-in-the-race/",
-      "title": "Sankranthi Box Office: Sree Vishnu Takes the Lead",
-      "summary": "Actor Sree Vishnu is currently positioned ahead in the competitive race for the upcoming Sankranthi holiday theatrical releases.",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/sankranthi-releases-sree-vishnu-ahead-in-the-race/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/09/Family-Pack.jpg",
-      "publishedAt": "2026-12-29T05:54:44.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "The competitive landscape for the festive Sankranthi cinema season is heating up, with actor Sree Vishnu currently leading the race among the scheduled film releases.",
-        "Festive periods are traditionally crucial windows for the film industry, making early positioning and momentum vital for competing titles. Sree Vishnu's current frontrunner status places positive spotlight on his project ahead of the holiday theatrical run.",
-        "As the release window draws closer, industry watchers will be monitoring how this competitive advantage translates into audience turnout and box office success."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Actor Sree Vishnu is currently positioned ahead in the competitive race for the upcoming Sankranthi holiday theatrical releases.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "Telugu360"
-      ],
-      "originalUrl": "https://www.telugu360.com/sankranthi-releases-sree-vishnu-ahead-in-the-race/"
-    },
-    {
-      "id": "https://www.telugu360.com/tollywood-recap-small-films-that-made-big-impact/",
-      "title": "Tollywood Retrospective: How Small-Budget Films Made a Massive Impact",
-      "summary": "A retrospective look at Tollywood highlights how compact productions and smaller-scale Telugu cinema projects managed to leave a significant mark on the industry, demonstrating the power of strong content.",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/tollywood-recap-small-films-that-made-big-impact/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/01/Couple-Friendly.jpg",
-      "publishedAt": "2026-12-29T05:52:37.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "In the dynamic landscape of Tollywood, blockbuster spectacles often dominate the marquee, yet independent and smaller-scale productions continue to carve out a vital space. A recent retrospective look at the industry highlights how these compact films have made a remarkably big impact on audiences and the market alike.",
-        "While major star vehicles typically command massive opening numbers, these smaller projects rely on fresh narratives, creative direction, and compelling execution. Their ability to connect with moviegoers proves that scale is not the sole determinant of success in modern Telugu cinema.",
-        "As the industry continues to evolve, the enduring appeal of these content-driven efforts remains an encouraging sign for upcoming creators. Such milestones underscore the changing preferences of cinephiles who continually seek diverse storytelling within Tollywood."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "A retrospective look at Tollywood highlights how compact productions and smaller-scale Telugu cinema projects managed to leave a significant mark on the industry, demonstrating the power of strong content.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "Telugu360"
-      ],
-      "originalUrl": "https://www.telugu360.com/tollywood-recap-small-films-that-made-big-impact/"
-    },
-    {
-      "id": "https://telugucinema.com/news/exclusive-ntrs-dragon-to-release-both-parts-in-2027",
-      "title": "Exclusive Updates: NTR’s Upcoming Project 'Dragon' Planned for a 2027 Release Across Two Parts",
-      "summary": "Exclusive reports indicate that NTR's highly anticipated film project, titled 'Dragon', is scheduled to hit the big screen across two distinct installments in the year 2027.",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/exclusive-ntrs-dragon-to-release-both-parts-in-2027",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/06/dragon-june1826.jpg",
-      "publishedAt": "2026-12-29T05:24:04.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema",
-      "body": [
-        "Exciting updates have emerged regarding actor NTR's upcoming cinematic venture, tentatively titled 'Dragon'. According to recent exclusive reports, the ambitious project is slated to arrive in theaters across two separate parts in 2027.",
-        "Multi-part theatrical releases have become an increasingly popular strategy for large-scale Indian cinema productions, allowing filmmakers ample narrative space to develop complex plots and character arcs. This approach for 'Dragon' indicates a grand scale and a comprehensive storytelling vision mapped out for the actor's fans.",
-        "As details continue to surface regarding the 2027 theatrical rollout, anticipation surrounding the production is expected to build steadily. Film enthusiasts and followers of Telugu cinema will be keeping a close eye on further announcements concerning the two-part release."
-      ],
-      "editorial": "Cineinsta",
-      "reviewStatus": "approved",
-      "dek": "Exclusive reports indicate that NTR's highly anticipated film project, titled 'Dragon', is scheduled to hit the big screen across two distinct installments in the year 2027.",
-      "keyFacts": [],
-      "cineinstaContext": "",
-      "sources": [
-        "TeluguCinema"
-      ],
-      "originalUrl": "https://telugucinema.com/news/exclusive-ntrs-dragon-to-release-both-parts-in-2027"
     }
   ],
   "trailers": [
@@ -1298,12 +1269,12 @@
       "t": "Bhogi",
       "l": "Telugu",
       "releaseDate": "2026-11-27",
-      "rating": "1.83/5",
+      "rating": "1.63/5",
       "img": "https://www-greatandhra-com.imagibyte.sortdcdn.net/wp-content/uploads/2026/10/bhogi4.jpg",
       "source": "GreatAndhra • Gulte • M9.news • Telugu360 • 123telugu",
       "u": "https://www.greatandhra.com/movies/reviews/bhogi-movie-review-tired-formula-tests-patience/",
       "aggregator": {
-        "average": 1.83,
+        "average": 1.63,
         "sources": [
           {
             "source": "GreatAndhra",
@@ -1319,8 +1290,8 @@
           },
           {
             "source": "M9.news",
-            "rating": null,
-            "ratingText": "Not available",
+            "rating": 1,
+            "ratingText": "1/5",
             "url": "https://www.m9.news/reviews/bhogi-2026-telugu-movie-review-rating/"
           },
           {
