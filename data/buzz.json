@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:06:15.755Z",
+  "updatedAt": "2026-12-31T23:07:01.923Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -55,8 +55,151 @@
   ],
   "movies": [
     {
-      "id": "kiran-abbavaram-prepares-for-ott-debut-with-guvvala-cheruvu-ghat",
-      "title": "Kiran Abbavaram Prepares for OTT Debut with Guvvala Cheruvu Ghat",
+      "id": "director-vanga-unveils-stylish-new-year-teaser-for-spirit-starring-prabhas",
+      "title": "Director Vanga Unveils Stylish New Year Teaser for Spirit Starring Prabhas",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2027/01/spirit.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "composer-anirudh-confirmed-for-director-sukumar-s-rc-17",
+      "title": "Composer Anirudh Confirmed for Director Sukumar's RC 17",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/anirudh-rc-17.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "looking-ahead-to-2027-a-new-opportunity-for-talented-directors-to-make-a-comeback",
+      "title": "Looking Ahead to 2027: A New Opportunity for Talented Directors to Make a Comeback",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/dacoit.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "naga-vamsi-issues-apology-addressed-to-nris",
+      "title": "Naga Vamsi Issues Apology Addressed to NRIs",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/10/Naga-Vamsi-.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "allu-arjun-s-raaka-reportedly-delayed-to-2028-amid-budget-and-production-hurdles",
+      "title": "Allu Arjun's Raaka Reportedly Delayed to 2028 Amid Budget and Production Hurdles",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/04/raaka-1-1.webp",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "sundeep-kishan-announces-2002-kundanbagh-as-the-scariest-film-of-2027",
+      "title": "Sundeep Kishan Announces 2002 Kundanbagh as the Scariest Film of 2027",
+      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/2002-Kundanbagh.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "ravipudi-s-new-year-party-song-titled-voy-voy",
+      "title": "Ravipudi's New Year Party Song Titled Voy Voy",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/january-12-vidudala-.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "tamil-hero-acknowledges-that-telugu-films-deserve-greater-appreciation-in-tamil-nadu",
+      "title": "Tamil Hero Acknowledges That Telugu Films Deserve Greater Appreciation in Tamil Nadu",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2025/11/vishnu-vishal-interview-.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "kangana-ranaut-claims-karan-johar-created-a-fabricated-narrative",
+      "title": "Kangana Ranaut Claims Karan Johar Created A Fabricated Narrative",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/karan-kangana.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "prabhas-kicks-off-2027-with-mussoorie-schedule-for-upcoming-film-spirit",
+      "title": "Prabhas Kicks Off 2027 With Mussoorie Schedule For Upcoming Film Spirit",
+      "img": "https://telugucinema.com/wp-content/uploads/2026/12/prabhasmussoorie-dec3126.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "actor-prabhas-generates-buzz-as-mussoorie-arrival-videos-go-viral",
+      "title": "Actor Prabhas Generates Buzz As Mussoorie Arrival Videos Go Viral",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/prabhas-videos-from-mussoorie-go-viral-1798725925174-1798725926021.jpg",
+      "language": "Telugu",
+      "buzzScore": 27,
+      "status": "COOLING",
+      "sourceSignals": {
+        "news": 1,
+        "reviews": 0,
+        "trailers": 0
+      }
+    },
+    {
+      "id": "kiran-abbavaram-sets-ott-debut-with-web-series-guvvala-cheruvu-ghat",
+      "title": "Kiran Abbavaram Sets OTT Debut With Web Series Guvvala Cheruvu Ghat",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/kiran-abbavaram-ott-debut-guvvala-cheruvu-ghat-streaming-details-1798724511629-1798724512633.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -68,73 +211,8 @@
       }
     },
     {
-      "id": "vishwak-sen-faces-a-high-stakes-family-power-struggle-in-legacy-teaser",
-      "title": "Vishwak Sen Faces a High-Stakes Family Power Struggle in Legacy Teaser",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Legacy.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "vijay-deverakonda-opens-up-about-experiencing-objectification",
-      "title": "Vijay Deverakonda Opens Up About Experiencing Objectification",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/vijay-deverakonda-on-getting-objectified-1798718348569-1798718348747.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "bollywood-stars-face-backlash-over-party-involving-pakistan",
-      "title": "Bollywood Stars Face Backlash Over Party Involving Pakistan",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/bollywood-stars-party-with-pakistan-create-controversy-1798718086000-1798718086172.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "producer-naga-vamsi-stirs-debate-among-nris-over-visa-remarks",
-      "title": "Producer Naga Vamsi Stirs Debate Among NRIs Over VISA Remarks",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/naga-vamsi-visa.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "will-allu-arjun-take-over-raaka-from-sun-pictures",
-      "title": "Will Allu Arjun Take Over Raaka From Sun Pictures?",
-      "img": "https://telugucinema.com/wp-content/uploads/2026/09/raakaatlee-alluarjun-sep1926.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "budget-concerns-raised-surrounding-allu-arjun-s-raaka",
-      "title": "Budget Concerns Raised Surrounding Allu Arjun's Raaka",
+      "id": "questions-raised-over-allu-arjun-s-raaka-budget",
+      "title": "Questions Raised Over Allu Arjun's Raaka Budget",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/09/Raaka-1.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -146,8 +224,8 @@
       }
     },
     {
-      "id": "tollywood-box-office-recap-looking-back-at-the-super-hit-dubbed-films-of-2026",
-      "title": "Tollywood Box Office Recap: Looking Back at the Super Hit Dubbed Films of 2026",
+      "id": "looking-back-at-tollywood-s-top-dubbed-hits-of-2026",
+      "title": "Looking Back at Tollywood's Top Dubbed Hits of 2026",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Tollywood-Recap_-Super-Hit-Dubbed-Films-of-2026.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -159,8 +237,8 @@
       }
     },
     {
-      "id": "prabhas-heads-to-mussoorie-to-kick-off-fresh-schedule-for-spirit",
-      "title": "Prabhas Heads to Mussoorie to Kick Off Fresh Schedule for Spirit",
+      "id": "prabhas-arrives-in-mussoorie-for-spirit-shooting-schedule",
+      "title": "Prabhas Arrives in Mussoorie for Spirit Shooting Schedule",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/10/spirit-1.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -172,8 +250,8 @@
       }
     },
     {
-      "id": "cinematographer-teases-mind-blowing-chiranjeevi-shot-in-kaaka",
-      "title": "Cinematographer Teases Mind-Blowing Chiranjeevi Shot in Kaaka",
+      "id": "cinematographer-teases-thrilling-shot-of-chiranjeevi-in-kaaka",
+      "title": "Cinematographer Teases Thrilling Shot of Chiranjeevi in Kaaka",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/kaaka-9.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -185,8 +263,8 @@
       }
     },
     {
-      "id": "varanasi-secures-spot-as-sole-indian-entry-on-time-s-2027-most-anticipated-list",
-      "title": "Varanasi Secures Spot as Sole Indian Entry on TIME's 2027 Most Anticipated List",
+      "id": "varanasi-secures-spot-on-time-magazine-s-2027-most-anticipated-list",
+      "title": "Varanasi Secures Spot on TIME Magazine's 2027 Most Anticipated List",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/08/Varanasi-2.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -198,8 +276,8 @@
       }
     },
     {
-      "id": "rising-young-stars-maintain-strong-momentum-in-indian-cinema",
-      "title": "Rising Young Stars Maintain Strong Momentum in Indian Cinema",
+      "id": "emerging-talent-thrives-on-a-remarkable-success-streak-in-indian-cinema",
+      "title": "Emerging Talent Thrives on a Remarkable Success Streak in Indian Cinema",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/young-actors-on-a-success-run-1798707245718-1798707246084.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -211,8 +289,8 @@
       }
     },
     {
-      "id": "jr-ntr-fans-anticipate-dragon-updates-for-the-new-year",
-      "title": "Jr NTR Fans Anticipate Dragon Updates for the New Year",
+      "id": "jr-ntr-fans-gear-up-for-special-dragon-updates-heading-into-the-new-year",
+      "title": "Jr NTR Fans Gear Up for Special Dragon Updates Heading Into the New Year",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/10/dragon-1.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -224,8 +302,8 @@
       }
     },
     {
-      "id": "shah-rukh-khan-s-king-faces-tough-first-week-at-the-box-office",
-      "title": "Shah Rukh Khan's King Faces Tough First Week at the Box Office",
+      "id": "king-faces-tough-box-office-week-amid-heavy-losses",
+      "title": "King Faces Tough Box Office Week Amid Heavy Losses",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/king-first-week-box-office-collections-1798704169592-1798704169797.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -237,21 +315,8 @@
       }
     },
     {
-      "id": "discussion-arises-as-tollywood-is-omitted-from-bbc-2026-indian-cinema-overview",
-      "title": "Discussion Arises as Tollywood is Omitted from BBC 2026 Indian Cinema Overview",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2023/02/bbc.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "is-sai-dharam-tej-s-upcoming-project-facing-a-temporary-halt",
-      "title": "Is Sai Dharam Tej's Upcoming Project Facing a Temporary Halt?",
+      "id": "is-sai-dharam-tej-s-upcoming-project-facing-a-temporary-pause",
+      "title": "Is Sai Dharam Tej's Upcoming Project Facing a Temporary Pause?",
       "img": "https://www.telugu360.com/wp-content/uploads/2024/06/sai-dharam-tej-2.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -263,8 +328,8 @@
       }
     },
     {
-      "id": "fahadh-faasil-starrer-asareeri-postponed-fresh-release-date-awaited",
-      "title": "Fahadh Faasil Starrer Asareeri Postponed, Fresh Release Date Awaited",
+      "id": "fahadh-faasil-starrer-asareeri-pushed-ahead-of-schedule",
+      "title": "Fahadh Faasil Starrer Asareeri Pushed Ahead of Schedule",
       "img": "https://telugucinema.com/wp-content/uploads/2026/12/asareeri-teaser-dec1426.jpg",
       "language": "Telugu",
       "buzzScore": 27,
@@ -276,8 +341,8 @@
       }
     },
     {
-      "id": "reflecting-on-2026-mixed-fortunes-for-telugu-stars-set-the-stage-for-2027",
-      "title": "Reflecting on 2026: Mixed Fortunes for Telugu Stars Set the Stage for 2027",
+      "id": "reflecting-on-2026-mixed-fortunes-for-tollywood-stars-and-hopes-for-2027",
+      "title": "Reflecting on 2026: Mixed Fortunes for Tollywood Stars and Hopes for 2027",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/HERO-1.webp",
       "language": "Telugu",
       "buzzScore": 27,
@@ -289,74 +354,9 @@
       }
     },
     {
-      "id": "looking-back-at-megastar-chiranjeevi-s-historic-2026",
-      "title": "Looking Back at Megastar Chiranjeevi's Historic 2026",
+      "id": "celebrating-megastar-chiranjeevi-s-landmark-year-in-2026",
+      "title": "Celebrating Megastar Chiranjeevi's Landmark Year in 2026",
       "img": "https://www.telugu360.com/wp-content/uploads/2026/09/Chiranjeevi-14.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "casting-speculation-surrounds-ntr-and-anil-ravipudi-collaboration",
-      "title": "Casting Speculation Surrounds NTR and Anil Ravipudi Collaboration",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/is-she-the-heroine-for-ntr-anil-ravipudi-project-1798697409021-1798697409299.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "looking-back-at-a-positive-cinematic-year-for-chiranjeevi-in-2026",
-      "title": "Looking Back at a Positive Cinematic Year for Chiranjeevi in 2026",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2025/07/chiranjeevi-upcoming-movies.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "irandu-vaanam-director-stands-firm-against-glorifying-smoking-despite-hefty-offer",
-      "title": "Irandu Vaanam Director Stands Firm Against Glorifying Smoking Despite Hefty Offer",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2026/12/ram-kumar-smoking-scenes.jpg",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "telugu-romantic-drama-sahaa-makes-ott-debut-after-four-month-wait",
-      "title": "Telugu Romantic Drama 'Sahaa' Makes OTT Debut After Four-Month Wait",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/Sahaa-1.webp",
-      "language": "Telugu",
-      "buzzScore": 27,
-      "status": "COOLING",
-      "sourceSignals": {
-        "news": 1,
-        "reviews": 0,
-        "trailers": 0
-      }
-    },
-    {
-      "id": "filmmaker-bobby-opens-up-about-chiranjeevi-s-car-offer",
-      "title": "Filmmaker Bobby Opens Up About Chiranjeevi's Car Offer",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/bobby-on-chiranjeevi-car-offer-1798685327659-1798685327895.jpg",
       "language": "Telugu",
       "buzzScore": 27,
       "status": "COOLING",
@@ -370,8 +370,8 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2026-12-31T20:05:42.777Z",
-      "lastAttemptedAt": "2026-12-31T20:05:42.778Z",
+      "updatedAt": "2026-12-31T23:06:29.390Z",
+      "lastAttemptedAt": "2026-12-31T23:06:29.390Z",
       "items": [
         {
           "title": "Watch Aakasam Lo Oka Tara | Netflix",
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2026-12-31T20:05:58.650Z",
+      "lastAttemptedAt": "2026-12-31T23:06:44.548Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2026-12-31T20:05:59.836Z",
+      "lastAttemptedAt": "2026-12-31T23:06:45.733Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-31T20:06:00.509Z",
+      "lastAttemptedAt": "2026-12-31T23:06:46.066Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2026-12-31T20:06:09.328Z",
-      "lastAttemptedAt": "2026-12-31T20:06:09.328Z",
+      "updatedAt": "2026-12-31T23:06:55.870Z",
+      "lastAttemptedAt": "2026-12-31T23:06:55.870Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2026-12-31T13:52:26.879Z",
-      "lastAttemptedAt": "2026-12-31T20:06:11.078Z",
+      "lastAttemptedAt": "2026-12-31T23:06:57.565Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2026-12-31T20:06:12.465Z",
+      "lastAttemptedAt": "2026-12-31T23:06:58.722Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2026-12-31T20:06:15.753Z",
-      "lastAttemptedAt": "2026-12-31T20:06:15.753Z",
+      "updatedAt": "2026-12-31T23:07:01.921Z",
+      "lastAttemptedAt": "2026-12-31T23:07:01.921Z",
       "items": [
         {
           "title": "Watch Haiwaan Full HD Movie Online - Sony LIV",
