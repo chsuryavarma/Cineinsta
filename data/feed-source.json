@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:25:46.115Z",
+  "updatedAt": "2027-01-01T23:12:27.744Z",
   "language": "Telugu",
   "news": [
     {
@@ -9,7 +9,7 @@
       "source": "123telugu",
       "url": "https://www.123telugu.com/reviews/rashmika-mandanna-mysaa-telugu-movie-review.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2027/01/Mysaa.webp",
-      "publishedAt": "2027-01-01T13:46:55.000Z",
+      "publishedAt": "2027-01-01T20:32:55.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -20,7 +20,95 @@
       "source": "123telugu",
       "url": "https://www.123telugu.com/reviews/ashok-galla-visa-telugu-movie-review-and-rating.html",
       "img": "https://cdn.123telugu.com/content/wp-content/uploads/2027/01/VISA.webp",
-      "publishedAt": "2027-01-01T13:44:51.000Z",
+      "publishedAt": "2027-01-01T20:31:51.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/is-prabhas-spirit-inspired-by-a-popular-former-ips-officer-avd.html",
+      "title": "Is Prabhas' Spirit inspired by a popular former IPS officer?",
+      "summary": "Is Prabhas’ Spirit inspired by a popular former IPS officer? Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/is-prabhas-spirit-inspired-by-a-popular-former-ips-officer-avd.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/05/Spirit.webp",
+      "publishedAt": "2027-01-01T20:29:25.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451065/jumanji-the-same-old-game",
+      "title": "Jumanji: The Same Old Game!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451065/jumanji-the-same-old-game",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/Jumanji-theatre.jpg",
+      "publishedAt": "2027-01-01T18:10:53.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/kaaka-bobby-designs-a-massy-title-card-for-megastar-chiranjeevi-prp.html",
+      "title": "Kaaka: Bobby designs a massy title card for Megastar Chiranjeevi",
+      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Kaaka: Bobby designs a massy title card for...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/kaaka-bobby-designs-a-massy-title-card-for-megastar-chiranjeevi-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/kaaka-9.webp",
+      "publishedAt": "2027-01-01T18:10:01.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451061/did-vanga-make-the-right-call-by-replacing-deepika-with-tripti",
+      "title": "Did Vanga Make The Right Call By Replacing Deepika With Tripti?",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451061/did-vanga-make-the-right-call-by-replacing-deepika-with-tripti",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/tripti-spirit.jpg",
+      "publishedAt": "2027-01-01T16:47:53.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451054/meet-the-%e2%82%b91000-cr-heroine-without-a-single-pan-india-film",
+      "title": "Meet The ₹1,000 Cr Heroine Without A Single Pan India Film!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451054/meet-the-%e2%82%b91000-cr-heroine-without-a-single-pan-india-film",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/mamitha-1000-crore.jpg",
+      "publishedAt": "2027-01-01T16:34:49.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://telugucinema.com/news/actress-keerthy-suresh-plans-to-turn-director",
+      "title": "Actress Keerthy Suresh plans to turn director!",
+      "summary": "--> --> Actress Keerthy Suresh plans to turn director! - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie Reviews Interviews...",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/actress-keerthy-suresh-plans-to-turn-director",
+      "img": "https://telugucinema.com/wp-content/uploads/2027/01/keerthysuresh-jan0127.jpg",
+      "publishedAt": "2027-01-01T16:33:24.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://telugucinema.com/news/varanasi-mahesh-babu-fans-disappointed-with-no-new-year-update",
+      "title": "Varanasi: Mahesh Babu fans disappointed with no New Year update",
+      "summary": "--> --> Varanasi: Mahesh Babu fans disappointed with no New Year update - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie...",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/varanasi-mahesh-babu-fans-disappointed-with-no-new-year-update",
+      "img": "https://telugucinema.com/wp-content/uploads/2027/01/maheshbabu-jan0127.jpg",
+      "publishedAt": "2027-01-01T16:27:14.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://telugucinema.com/news/priyadarshis-asamardhudu-first-look-three-hour-facial-art-transformation",
+      "title": "Priyadarshi's 'Asamardhudu' first look: Three-hour facial art transformation",
+      "summary": "--> --> Priyadarshi's 'Asamardhudu' first look: Three-hour facial art transformation - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home...",
+      "source": "TeluguCinema",
+      "url": "https://telugucinema.com/news/priyadarshis-asamardhudu-first-look-three-hour-facial-art-transformation",
+      "img": "https://telugucinema.com/wp-content/uploads/2027/01/asamardhudu-jan0127.jpg",
+      "publishedAt": "2027-01-01T15:41:53.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -241,94 +329,6 @@
       "url": "https://www.cinejosh.com/news/1/132347/allu-arjun-raaka-faces-major-delay-over-vfx-work.html",
       "img": "https://www.cinejosh.com/newsimg/newsmainimg/allu-arjun-raaka-faces-major-delay-over-vfx-work-1798789668089-1798789668309.jpg",
       "publishedAt": "2027-01-01T07:47:52.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://telugucinema.com/news/dragon-ntrs-blood-soaked-new-poster-unveiled-for-2027",
-      "title": "Dragon: NTR's blood-soaked new poster unveiled for 2027",
-      "summary": "--> --> Dragon: NTR's blood-soaked new poster unveiled for 2027 - Telugu Cinema | News, Reviews & Daily Entertainment Home News Movie Reviews Interviews Box Office Nostalgia Video Photos తెలుగు Home News Movie Reviews...",
-      "source": "TeluguCinema",
-      "url": "https://telugucinema.com/news/dragon-ntrs-blood-soaked-new-poster-unveiled-for-2027",
-      "img": "https://telugucinema.com/wp-content/uploads/2027/01/ntr-dragon-jan0127.jpg",
-      "publishedAt": "2027-01-01T07:23:30.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450962/watch-hero-gives-complete-freedom-to-struggling-director",
-      "title": "Watch: Hero Gives Complete Freedom To Struggling Director",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450962/watch-hero-gives-complete-freedom-to-struggling-director",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/sreenu-vaitla-interview.jpg",
-      "publishedAt": "2027-01-01T07:01:31.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132344/time-ticking-for-rc17-update.html",
-      "title": "Time ticking for RC17 update",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; RC17 set for a spectacular treat Time ticking for RC17 update By Rambabu Updated at: 2027-01-01 04:52:25 AM IST Time ticking for RC17...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132344/time-ticking-for-rc17-update.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/time-ticking-for-rc17-update-1798779142483-1798779142740.jpg",
-      "publishedAt": "2027-01-01T04:52:25.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/prabhas-new-look-in-spirit-gives-trolls-a-reality-check-avd.html",
-      "title": "Prabhas' new look in Spirit gives trolls a reality check",
-      "summary": "Prabhas’ new look in Spirit gives trolls a reality check Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/prabhas-new-look-in-spirit-gives-trolls-a-reality-check-avd.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2027/01/spirit-1.webp",
-      "publishedAt": "2027-01-01T04:30:10.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450918/welcome-2027-which-movies-are-you-eagerly-waiting-for",
-      "title": "Welcome 2027: Which Movies Are You Eagerly Waiting For?",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450918/welcome-2027-which-movies-are-you-eagerly-waiting-for",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/2027-hype.jpg",
-      "publishedAt": "2027-01-01T01:29:49.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://indiaglitz.com/ntrs-fierce-new-look-unveiled-2027-declared-as-the-year-of-the-dragon",
-      "title": "NTR’s Fierce New Look Unveiled: 2027 Declared as the ‘Year of the Dragon’",
-      "summary": "| IndiaGlitz Home Bollywood Tamil Telugu Malayalam Kannada हिन्दी தமிழ் తెలుగు മലയാളം ಕನ್ನಡ Download App Menu Home Movie News Headlines Actress Reviews Previews Trailers Home Movie News Headlines Actress Reviews...",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/ntrs-fierce-new-look-unveiled-2027-declared-as-the-year-of-the-dragon",
-      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2027/01/ntr-dragon.jpg",
-      "publishedAt": "2027-01-01T00:00:00.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450932/sundeep-kishan-the-mystery-of-2002-kundanbagh",
-      "title": "Sundeep Kishan & The Mystery Of 2002 Kundanbagh",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450932/sundeep-kishan-the-mystery-of-2002-kundanbagh",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/WhatsApp-Image-2026-12-31-at-20.51.28.jpeg",
-      "publishedAt": "2026-12-31T19:33:00.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/spirit-pre-teaser-vanga-delivers-a-musical-new-year-treat-with-stylish-prabhas-prp.html",
-      "title": "Spirit Pre-teaser: Vanga delivers a musical New Year treat with stylish Prabhas",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Spirit Pre-teaser: Vanga delivers a musical...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/spirit-pre-teaser-vanga-delivers-a-musical-new-year-treat-with-stylish-prabhas-prp.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2027/01/spirit.webp",
-      "publishedAt": "2026-12-31T19:30:25.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     }
