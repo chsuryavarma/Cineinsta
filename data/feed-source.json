@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2027-01-01T23:12:27.744Z",
+  "updatedAt": "2027-01-02T04:39:19.130Z",
   "language": "Telugu",
   "news": [
+    {
+      "id": "https://www.cinejosh.com/news/1/132356/assamardhudu-first-look-out.html",
+      "title": "Assamardhudu first look out",
+      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Asamardhudu: Priyadarshi turns intense Assamardhudu first look out By Rambabu Updated at: 2027-01-02 04:26:16 AM IST Asamardhudu first look...",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132356/assamardhudu-first-look-out.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/assamardhudu-first-look-out-1798863974055-1798863974171.jpg",
+      "publishedAt": "2027-01-02T04:26:16.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.cinejosh.com/news/1/132355/from-alias-rukmini-to-mayan-new-ott-watchlist.html",
+      "title": "From Alias Rukmini to Mayan: New OTT Watchlist",
+      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; New Year OTT Treat: Multiple Films Arrive This Week From Alias Rukmini to Mayan: New OTT Watchlist By Rambabu Updated at:...",
+      "source": "CineJosh",
+      "url": "https://www.cinejosh.com/news/1/132355/from-alias-rukmini-to-mayan-new-ott-watchlist.html",
+      "img": "https://www.cinejosh.com/newsimg/newsmainimg/from-alias-rukmini-to-mayan-new-ott-watchlist-1798861371313-1798861371493.jpg",
+      "publishedAt": "2027-01-02T03:42:55.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/george-krish-indias-most-entertaining-time-travel-film-prp.html",
+      "title": "George Krish: India's most entertaining time-travel film?",
+      "summary": "George Krish: India’s most entertaining time-travel film? Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News...",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/george-krish-indias-most-entertaining-time-travel-film-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/09/George-Krish-2.webp",
+      "publishedAt": "2027-01-02T03:30:04.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.123telugu.com/mnews/king-100-nagarjunas-film-aiming-for-a-february-2027-release-prp.html",
+      "title": "King 100: Nagarjuna's film aiming for a February 2027 release?",
+      "summary": "King 100: Nagarjuna’s film aiming for a February 2027 release?",
+      "source": "123telugu",
+      "url": "https://www.123telugu.com/mnews/king-100-nagarjunas-film-aiming-for-a-february-2027-release-prp.html",
+      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/11/King-100.webp",
+      "publishedAt": "2027-01-02T02:30:18.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451069/salman-khan-worries-fans-on-new-years-day-with-eye-injury",
+      "title": "Salman Khan Worries Fans On New Year's Day With Eye Injury",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451069/salman-khan-worries-fans-on-new-years-day-with-eye-injury",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/salman-khan-injury.jpg",
+      "publishedAt": "2027-01-02T02:07:33.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451032/watch-exhbitors-of-ap-ts-discuss-2026-future-of-cinema",
+      "title": "Watch: Exhbitors of AP & TS Discuss 2026 & Future of Cinema",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451032/watch-exhbitors-of-ap-ts-discuss-2026-future-of-cinema",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/wrer-1.jpg",
+      "publishedAt": "2027-01-02T00:43:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://indiaglitz.com/anirudh-ravichander-joins-ram-charan-sukumars-next-film-as-music-director",
+      "title": "Anirudh Ravichander Joins Ram Charan–Sukumar's Next Film as Music Director",
+      "summary": "| IndiaGlitz Home Bollywood Tamil Telugu Malayalam Kannada हिन्दी தமிழ் తెలుగు മലയാളം ಕನ್ನಡ Download App Menu Home Movie News Headlines Actress Reviews Previews Trailers Home Movie News Headlines Actress Reviews...",
+      "source": "IndiaGlitz Telugu",
+      "url": "https://indiaglitz.com/anirudh-ravichander-joins-ram-charan-sukumars-next-film-as-music-director",
+      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2027/01/anirudh-music-for-ram-chara.jpg",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://indiaglitz.com/priyadarshis-face-becomes-an-artistic-canvas-as-asamardhudu-unveils-its-first-poster",
+      "title": "Priyadarshi's Face Becomes an Artistic Canvas as 'Asamardhudu' Unveils Its First Poster",
+      "summary": "| IndiaGlitz Home Bollywood Tamil Telugu Malayalam Kannada हिन्दी தமிழ் తెలుగు മലയാളം ಕನ್ನಡ Download App Menu Home Movie News Headlines Actress Reviews Previews Trailers Home Movie News Headlines Actress Reviews...",
+      "source": "IndiaGlitz Telugu",
+      "url": "https://indiaglitz.com/priyadarshis-face-becomes-an-artistic-canvas-as-asamardhudu-unveils-its-first-poster",
+      "img": "https://i0.wp.com/indiaglitz.com/wp-content/uploads/2027/01/asamardhudu-firstlook-1.jpg",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
+    {
+      "id": "https://www.gulte.com/movienews/451110/the-voices-behind-tollywoods-leading-heroines",
+      "title": "The Voices Behind Tollywood's Leading Heroines!",
+      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
+      "source": "Gulte",
+      "url": "https://www.gulte.com/movienews/451110/the-voices-behind-tollywoods-leading-heroines",
+      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/dubbing-artists.jpg",
+      "publishedAt": "2027-01-01T23:15:00.000Z",
+      "language": "Telugu",
+      "category": "Telugu Cinema"
+    },
     {
       "id": "https://www.123telugu.com/reviews/rashmika-mandanna-mysaa-telugu-movie-review.html",
       "title": "Review: Rashmika's Mysaa - A Dull and Tiresome Action Drama",
@@ -42,7 +141,7 @@
       "source": "Gulte",
       "url": "https://www.gulte.com/movienews/451065/jumanji-the-same-old-game",
       "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/Jumanji-theatre.jpg",
-      "publishedAt": "2027-01-01T18:10:53.000Z",
+      "publishedAt": "2027-01-01T18:15:53.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -120,17 +219,6 @@
       "url": "https://www.telugu360.com/dgp-first-look-venkatesh-v-p-s-new-beginning-for-new-year/",
       "img": "https://www.telugu360.com/wp-content/uploads/2027/01/DGP-first-look.jpg",
       "publishedAt": "2027-01-01T13:44:37.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/451032/watch-exhbitors-of-ap-ts-discuss-2026-future-of-cinema",
-      "title": "Watch: Exhbitors of AP & TS Discuss 2026 & Future of Cinema",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/451032/watch-exhbitors-of-ap-ts-discuss-2026-future-of-cinema",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/wrer-1.jpg",
-      "publishedAt": "2027-01-01T12:43:29.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
     },
@@ -243,94 +331,6 @@
       "publishedAt": "2027-01-01T10:30:58.000Z",
       "language": "Telugu",
       "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.telugu360.com/keerthy-suresh-turning-director/",
-      "title": "Keerthy Suresh turning Director",
-      "summary": "- Telugu360 Skip to main content &times; Home Politics Movie News Movie Reviews Videos Galleries Home Politics Movie News Movie Reviews Videos Galleries తెలుగు TE Search for: Switch to: తెలుగు Home > Movie News Keerthy...",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/keerthy-suresh-turning-director/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/10/Keerthy-Suresh.jpg",
-      "publishedAt": "2027-01-01T10:04:08.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450975/dragon-new-year-poster-ntr-breathes-fire-in-stylish-look",
-      "title": "Dragon New Year Poster: NTR Breathes Fire In Stylish Look",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450975/dragon-new-year-poster-ntr-breathes-fire-in-stylish-look",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/IMG-20270101-WA0036.jpg",
-      "publishedAt": "2027-01-01T08:47:47.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450971/exclusive-mythri-into-theaters-business-in-andhra-ceeded",
-      "title": "Exclusive: Mythri into Theaters Business In Andhra & Ceeded",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450971/exclusive-mythri-into-theaters-business-in-andhra-ceeded",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/mythri-ap.jpg",
-      "publishedAt": "2027-01-01T08:44:36.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132349/kalyan-shankar-film-with-karthi-gains-attention.html",
-      "title": "Kalyan Shankar Film With Karthi Gains Attention",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Netflix OTT Deal With Karthi30 Creates Buzz Kalyan Shankar Film With Karthi Gains Attention By Rambabu Updated at: 2027-01-01...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132349/kalyan-shankar-film-with-karthi-gains-attention.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/kalyan-shankar-film-with-karthi-gains-attention-1798792911100-1798792911260.jpg",
-      "publishedAt": "2027-01-01T08:41:54.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.123telugu.com/mnews/dada-heads-towards-a-disastrous-end-at-the-box-office-avd.html",
-      "title": "Dada heads towards a disastrous end at the box office",
-      "summary": "Home Movie News Reviews OTT News Gallery Interviews Videos తెలుగు వెర్షన్ Home OTT News Movie News Reviews Gallery Interviews Videos తెలుగు వెర్షన్ Home News Photos OTT తెలుగు Dada heads towards a disastrous end at the...",
-      "source": "123telugu",
-      "url": "https://www.123telugu.com/mnews/dada-heads-towards-a-disastrous-end-at-the-box-office-avd.html",
-      "img": "https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Dada-1-5.webp",
-      "publishedAt": "2027-01-01T08:30:01.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.telugu360.com/mysaa-movie-review/",
-      "title": "Mysaa Movie Review",
-      "summary": "- Telugu360 Skip to main content &times; Home Politics Movie News Movie Reviews Videos Galleries Home Politics Movie News Movie Reviews Videos Galleries తెలుగు TE Search for: Switch to: తెలుగు Home > Movie Reviews Mysaa...",
-      "source": "Telugu360",
-      "url": "https://www.telugu360.com/mysaa-movie-review/",
-      "img": "https://www.telugu360.com/wp-content/uploads/2026/12/Mysaa-Movie-review.jpg",
-      "publishedAt": "2027-01-01T08:19:35.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.gulte.com/movienews/450966/sandeep-reddy-vanga-the-man-with-guts-of-steel",
-      "title": "Sandeep Reddy Vanga: The Man With Guts Of Steel!",
-      "summary": "- × Gulte Movie News And Politics --> Home Shorts Movie News Political News Reviews Movie Reviews OTT Reviews Photos Videos Interviews OTT More Trends Paparazzi Pics Overseas Press Release Life Style Movie-Schedule...",
-      "source": "Gulte",
-      "url": "https://www.gulte.com/movienews/450966/sandeep-reddy-vanga-the-man-with-guts-of-steel",
-      "img": "https://cdn.gulte.com/wp-content/uploads/2027/01/Sandeep-Vanga-prabhas.jpg",
-      "publishedAt": "2027-01-01T07:53:43.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
-    },
-    {
-      "id": "https://www.cinejosh.com/news/1/132347/allu-arjun-raaka-faces-major-delay-over-vfx-work.html",
-      "title": "Allu Arjun Raaka Faces Major Delay Over VFX Work",
-      "summary": "| cinejosh.com Home News Gallery Videos Reviews తెలుగు Home &gt;&gt; Movie News &gt;&gt; Raaka Movie Shoot Delayed with Growing Scale and Cost Allu Arjun Raaka Faces Major Delay Over VFX Work By Rambabu Updated at:...",
-      "source": "CineJosh",
-      "url": "https://www.cinejosh.com/news/1/132347/allu-arjun-raaka-faces-major-delay-over-vfx-work.html",
-      "img": "https://www.cinejosh.com/newsimg/newsmainimg/allu-arjun-raaka-faces-major-delay-over-vfx-work-1798789668089-1798789668309.jpg",
-      "publishedAt": "2027-01-01T07:47:52.000Z",
-      "language": "Telugu",
-      "category": "Telugu Cinema"
     }
   ],
   "trailers": [
@@ -342,16 +342,6 @@
       "img": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg",
       "youtubeId": "oNDlHQ0JIcQ",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "language": "Telugu"
-    },
-    {
-      "id": "https://indiaglitz.com/legacy-teaser-vishwak-sen-unveils-a-powerful-new-avatar-in-intense-political-action-drama",
-      "title": "LEGACY Teaser: Vishwak Sen Unveils a Powerful New Avatar in Intense Political Action Drama",
-      "source": "IndiaGlitz Telugu",
-      "url": "https://indiaglitz.com/legacy-teaser-vishwak-sen-unveils-a-powerful-new-avatar-in-intense-political-action-drama",
-      "img": "https://i.ytimg.com/vi/rekBwUsCf3k/hqdefault.jpg",
-      "youtubeId": "rekBwUsCf3k",
-      "publishedAt": "2026-12-31T00:00:00.000Z",
       "language": "Telugu"
     },
     {
