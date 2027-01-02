@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:58:21.320Z",
+  "updatedAt": "2027-01-02T18:40:36.845Z",
   "language": "Telugu",
   "tabs": [
     {
@@ -370,31 +370,13 @@
   "ottTrending": {
     "netflix": {
       "status": "ok",
-      "updatedAt": "2027-01-02T12:57:47.159Z",
-      "lastAttemptedAt": "2027-01-02T12:57:47.159Z",
+      "updatedAt": "2027-01-02T18:40:04.763Z",
+      "lastAttemptedAt": "2027-01-02T18:40:04.763Z",
       "items": [
-        {
-          "title": "Watch Aakasam Lo Oka Tara | Netflix",
-          "url": "https://www.netflix.com/title/81994052",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdlc2iGIf8IHHsZHfxcULuEArlzzcNcovCa0qKu1R8i-CHttVNib1Y3h8zi7C2lJA3ANjo7K6GDq-t3uao46IQdXT_pNypYAItt-.jpg?r=770",
-          "languages": "Telugu"
-        },
         {
           "title": "Watch O.M Operation Mole | Netflix",
           "url": "https://www.netflix.com/title/82134625",
           "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdljR2OLQI1HMBZAS4KGSpZ9hcnTKISEm5Br0_1yJ5GyPrZNNAMxSKt_ZxGg7zf_CYuJCRKis3Lns3S6D_TgjFISqSF52OiRi3X8.jpg?r=147",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Hail Mary | Netflix",
-          "url": "https://www.netflix.com/title/83192182",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTzBuWgWsbEZ3BwxyvrR1Y9mVdfliEEbf2obd8lm6RW2847noomP29bSpD_Oeoza1x1QWFknux6xjaURm209mfct29qG-lSjOsaR.jpg?r=d6f",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Vishwanath & Sons | Netflix",
-          "url": "https://www.netflix.com/title/82034837",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
           "languages": "Telugu"
         },
         {
@@ -404,21 +386,9 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Alias Rukmini | Netflix",
-          "url": "https://www.netflix.com/title/83330932",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS0qRIAFtOLxJ5mU-a4UsvKYyR1mP4TUMJTaBK3G7yxm--Hejq_ssspCb_p5v6pBOm-D_N8QHnuRHkOmm5r20c5puCM7R4qNjC12.jpg?r=533",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Ādarsha Kutumbam House No: 47-AK47 | Netflix",
-          "url": "https://www.netflix.com/title/83072510",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ4u3bwKQP3MI6uej9i4AHJqaM9RVAnpdrQKBiWalZJfTn0ejZqB2j6cuHHqD9AJONcVsJwwpVByMX8qDRkDKuvHbT-8ZEmydRbP.jpg?r=34c",
-          "languages": "Telugu"
-        },
-        {
-          "title": "Watch Irumudi | Netflix",
-          "url": "https://www.netflix.com/title/83001420",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS58fWfMQQ2yc0DEXQpiB4EDh-2HJ4bPjQTUaOS-YTKWhqj2YbJl7LJhAFAC6B3Le8wDR7G1HcF4fGcwuj3gfL1FayrBdHh04ekk.jpg?r=c83",
+          "title": "Watch Vishwanath & Sons | Netflix",
+          "url": "https://www.netflix.com/title/82034837",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGpoOfcAlPb2yLOkkjH59ekrZoLnHCwfOUx4JVdUlYuA7SmTUEjUY51RCf2v83FnwVACq92LHPtK2Bnm_TUAYDhwn82e1-Zw6ee.jpg?r=4d5",
           "languages": "Telugu"
         },
         {
@@ -428,9 +398,9 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch Ranabaali | Netflix",
-          "url": "https://www.netflix.com/title/81900289",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV7nOWsqZaDpa99rW93_2yrCRO7L2sGraLl_ac_tUa7gphPvyIgctcFr2EGvGn-DUI2iV1LWVnGOg0MlHYoqxrhM4niwp-OArbHh.jpg?r=b1e",
+          "title": "Watch John Doe | Netflix",
+          "url": "https://www.netflix.com/title/83156323",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMcc8tdJSIQZlOupJ5Qk-K6AQqQRLvAZ1fIULHLsuhw_yvwASjGQ-cO1mHe8e9tabnNvwrXpGCK8DKMYs9hKOfj3I8KJkwPVAjb.jpg?r=d79",
           "languages": "Telugu"
         },
         {
@@ -440,9 +410,39 @@
           "languages": "Telugu"
         },
         {
-          "title": "Watch John Doe | Netflix",
-          "url": "https://www.netflix.com/title/83156323",
-          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMcc8tdJSIQZlOupJ5Qk-K6AQqQRLvAZ1fIULHLsuhw_yvwASjGQ-cO1mHe8e9tabnNvwrXpGCK8DKMYs9hKOfj3I8KJkwPVAjb.jpg?r=d79",
+          "title": "Watch Made in Korea | Netflix Official Site",
+          "url": "https://www.netflix.com/title/81754582",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbUX9HLMwZPX6QUc8u22VZFBFDQKYYAtcCP0K10FUEfdsg9j6h9ldL9xylnx_IwK9wxNjrEmMzWUp2tjRAV_R5wx4F7ZGeVkA0VN.jpg?r=165",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Idli Kadai | Netflix",
+          "url": "https://www.netflix.com/title/82034831",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX1-IjmRWWCKi1-zN51AK70LVrl19MLZ50ZsIu9GtKM0Pmx6FUJod0pAFs2Qsi6sxvc1Vj6rB192Ix-YiKGRPV576uF4qlncXqaQ.jpg?r=a01",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Kara | Netflix",
+          "url": "https://www.netflix.com/title/82057588",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUYeV2ZjdhCkhqATUEH3NFazkfEmKKTYnfviF8rH6EllTW-Fxol22l7cYa4yLNJKWfSOkq_3LC8tYr22SqRASF7k_vHcvdw3Tqyh.jpg?r=8ae",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Modha Rathri | Netflix",
+          "url": "https://www.netflix.com/title/82811466",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaybAF6e1i362T1v-lvnVlRaum3W0VMaeRj-8Rya5faYK-0DjiFksUwW2VaSMa3KuG-4afmZr5ruVUZB1axgqC4wH3KYLpLZJvWt.jpg?r=efd",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Dorothy | Netflix",
+          "url": "https://www.netflix.com/title/83238479",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTiEeCqXK0iy6bwDA-s5hYONsXz1NpxiY2gKD4AyF45o7wLqjrVwjTpHB1TrISWEgoV1vmUgQohuPw6XmHoSaQJQmeLpq2aedVMI.jpg?r=5c2",
+          "languages": "Telugu"
+        },
+        {
+          "title": "Watch Con City | Netflix",
+          "url": "https://www.netflix.com/title/82776007",
+          "img": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABajwcBvTI7EHSGGcQqslY_YnswYLfI9KXs5q8B_NxeH4-2U1ooGN9YlDLxkpDqaNBMlGm-WJ6-tN3OKGDHqokkyznGTtSxgDEyIn.jpg?r=a9c",
           "languages": "Telugu"
         }
       ]
@@ -450,7 +450,7 @@
     "prime-video": {
       "status": "stale",
       "updatedAt": "2026-12-13T04:49:38.110Z",
-      "lastAttemptedAt": "2027-01-02T12:58:02.324Z",
+      "lastAttemptedAt": "2027-01-02T18:40:20.537Z",
       "items": [
         {
           "title": "Drishyam 2",
@@ -464,7 +464,7 @@
     "aha": {
       "status": "stale",
       "updatedAt": "2026-11-11T06:58:44.684Z",
-      "lastAttemptedAt": "2027-01-02T12:58:03.752Z",
+      "lastAttemptedAt": "2027-01-02T18:40:21.612Z",
       "items": [
         {
           "title": "Arha media and Broadcasting Pvt Ltd",
@@ -478,14 +478,14 @@
     "jiohotstar": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2027-01-02T12:58:04.043Z",
+      "lastAttemptedAt": "2027-01-02T18:40:21.811Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "zee5": {
       "status": "ok",
-      "updatedAt": "2027-01-02T12:58:14.752Z",
-      "lastAttemptedAt": "2027-01-02T12:58:14.752Z",
+      "updatedAt": "2027-01-02T18:40:30.649Z",
+      "lastAttemptedAt": "2027-01-02T18:40:30.649Z",
       "items": [
         {
           "title": "Movies by Year - Explore the list of Movies Released every year",
@@ -516,7 +516,7 @@
     "sun-nxt": {
       "status": "stale",
       "updatedAt": "2027-01-01T20:19:01.407Z",
-      "lastAttemptedAt": "2027-01-02T12:58:16.855Z",
+      "lastAttemptedAt": "2027-01-02T18:40:32.694Z",
       "items": [
         {
           "title": "Telugu Dubbed Movies",
@@ -530,14 +530,14 @@
     "etv-win": {
       "status": "unavailable",
       "updatedAt": null,
-      "lastAttemptedAt": "2027-01-02T12:58:18.241Z",
+      "lastAttemptedAt": "2027-01-02T18:40:33.774Z",
       "items": [],
       "note": "No validated titles were obtained from the platform public catalogue during this run."
     },
     "sonyliv": {
       "status": "ok",
-      "updatedAt": "2027-01-02T12:58:21.318Z",
-      "lastAttemptedAt": "2027-01-02T12:58:21.318Z",
+      "updatedAt": "2027-01-02T18:40:36.843Z",
+      "lastAttemptedAt": "2027-01-02T18:40:36.843Z",
       "items": [
         {
           "title": "Watch Haiwaan Full HD Movie Online - Sony LIV",
